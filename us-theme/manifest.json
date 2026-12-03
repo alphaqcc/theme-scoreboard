@@ -1,0 +1,71 @@
+{
+  "version": "v1.0.0",
+  "generated_at_cst": "2026-12-03 10:04:04 CST",
+  "data_asof": "20261127",
+  "panel_asof": "20261201",
+  "panel_rows": 161639,
+  "panel_themes": 36,
+  "files": [
+    {
+      "name": "triggers.csv",
+      "bytes": 119532,
+      "sha256": "3f4ff41fb81e1adcfef5b2a722b53d646536eeb7daa1196d8de9e801aefb8728",
+      "rows": 1582
+    },
+    {
+      "name": "outcomes.csv",
+      "bytes": 119415,
+      "sha256": "c558f35f6325b0eb93b734ef868414a4d70a699fd95a215f0386d1f8e0fd6bf0",
+      "rows": 1582
+    },
+    {
+      "name": "theme_library.csv",
+      "bytes": 7865,
+      "sha256": "68489918d1f0d790a691532bd7f0d3309bd6873d8b3d077208163aff108bb4c6",
+      "rows": 36
+    },
+    {
+      "name": "theme_groups.csv",
+      "bytes": 1759,
+      "sha256": "e834292afa8dbe0f15599b0c64dd158918a36bc98cc1c32510833bc748d1f23c",
+      "rows": 36
+    },
+    {
+      "name": "baskets.csv",
+      "bytes": 1611,
+      "sha256": "5ca87518b39f9c31eddfb94b3a32232b9309e96a8f6875ed3873f88584c75472",
+      "rows": 21
+    },
+    {
+      "name": "schema.md",
+      "bytes": 15219,
+      "sha256": "72c09e5f84a93b6c87c9cc116cd8d075fb8a9c9f072091bc2a7f238c822ecfa6"
+    },
+    {
+      "name": "README_FOR_OTHER_LLMS.md",
+      "bytes": 7783,
+      "sha256": "67ffb0c6c46f81e6abecd9405b14e97289ba736e2878cb0efa2667205d94f8dc"
+    },
+    {
+      "name": "panel_pointer.md",
+      "bytes": 2321,
+      "sha256": "3793748b6c69306204fcd7c9e97aa2a6c3e8717bc866f12d0bb87455964db24f"
+    },
+    {
+      "name": "fetch_theme_etfs.py",
+      "bytes": 5030,
+      "sha256": "82e44f345fae21a3a4b98529d397cd1ca5aabd35a42d085c330514111c5be80e"
+    },
+    {
+      "name": "build_panel_us.py",
+      "bytes": 16646,
+      "sha256": "967aeba67a1944612027c435dfcfc7b5cbb606211dad3c84bae1edd553de0b09"
+    },
+    {
+      "name": "monthly/2026-11.md",
+      "bytes": 4434,
+      "sha256": "94a168dac11659a81a66afe6845ecf9ae2ff0aff0ee4a8b160d912ab9498dd4f"
+    }
+  ],
+  "notes": "data_asof = latest trigger_date in triggers.csv; panel_asof = latest date in data/theme_panel.csv. Panel (161k+ rows) is NOT in this package, see panel_pointer.md. Version bumps patch on trigger/outcome content change; schema changes bump major/minor by hand."
+}

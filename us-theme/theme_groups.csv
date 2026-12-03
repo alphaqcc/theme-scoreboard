@@ -1,0 +1,37 @@
+theme_code,theme_name,group
+BSKT-QUANTUM,Junk quantum basket (equal-weight),垃圾动量
+BSKT-RARE,Junk rare-earth basket (equal-weight),垃圾动量
+BSKT-CRYPTO,Junk crypto basket (equal-weight),垃圾动量
+BSKT-SPACE,Junk space basket (equal-weight),垃圾动量
+QTUM,Defiance Quantum ETF,量子计算
+REMX,VanEck Rare Earth/Strategic Metals ETF,稀土与关键金属
+LIT,Global X Lithium & Battery Tech ETF,稀土与关键金属
+XME,SPDR S&P Metals & Mining ETF,稀土与关键金属
+BLOK,Amplify Blockchain ETF,加密与区块链
+UFO,Procure Space ETF,商业航天
+ARKX,ARK Space Exploration & Innovation ETF,商业航天
+XBI,SPDR S&P Biotech ETF,生物科技
+ARKG,ARK Genomic Revolution ETF,生物科技
+SMH,VanEck Semiconductor ETF,半导体
+TAN,Invesco Solar ETF,能源转型
+ICLN,iShares Global Clean Energy ETF,能源转型
+URA,Global X Uranium ETF,能源转型
+HACK,ETFMG Prime Cyber Security ETF,网络安全
+ARKK,ARK Innovation ETF,创新成长
+XOP,SPDR S&P Oil & Gas Exploration ETF,传统能源
+GDX,VanEck Gold Miners ETF,贵金属
+KRE,SPDR S&P Regional Banking ETF,金融
+XRT,SPDR S&P Retail ETF,消费与零售
+IYT,iShares Transportation Average ETF,运输
+BOTZ,Global X Robotics & AI ETF,机器人
+XLB,Materials Select Sector SPDR,基准对照
+XLC,Communication Services Select Sector SPDR,基准对照
+XLE,Energy Select Sector SPDR,基准对照
+XLF,Financial Select Sector SPDR,基准对照
+XLI,Industrial Select Sector SPDR,基准对照
+XLK,Technology Select Sector SPDR,基准对照
+XLP,Consumer Staples Select Sector SPDR,基准对照
+XLRE,Real Estate Select Sector SPDR,基准对照
+XLU,Utilities Select Sector SPDR,基准对照
+XLV,Health Care Select Sector SPDR,基准对照
+XLY,Consumer Discretionary Select Sector SPDR,基准对照

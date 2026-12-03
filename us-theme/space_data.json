@@ -1,0 +1,58 @@
+{
+  "generated_at_cst": "2026-12-03 10:04:05 CST",
+  "data_asof": "20261127",
+  "panel_asof": "20261201",
+  "panel_rows": 161639,
+  "panel_themes": 36,
+  "counts": {
+    "triggers_total": 1582,
+    "scored_total": 1579,
+    "pending_total": 3
+  },
+  "latest_trigger_date": "20261127",
+  "latest_triggers_top10_by_ret": [
+    {
+      "trigger_date": "20261127",
+      "theme_code": "TAN",
+      "theme_name": "Invesco Solar ETF",
+      "group": "能源转型",
+      "ret_1d": 5.38,
+      "rank_all": 5,
+      "is_broad_day": false
+    },
+    {
+      "trigger_date": "20261127",
+      "theme_code": "URA",
+      "theme_name": "Global X Uranium ETF",
+      "group": "能源转型",
+      "ret_1d": 5.27,
+      "rank_all": 6,
+      "is_broad_day": false
+    }
+  ],
+  "recent_30d": {
+    "n_triggers": 27,
+    "n_scored": 24,
+    "mean_excess5_pct": 0.24,
+    "win_rate_excess5_pct": 58.3
+  },
+  "latest_monthly": {
+    "month": "2026-11",
+    "n_triggers": 27,
+    "n_scored": 24,
+    "mean_excess5_pct": 0.24,
+    "win_rate_excess5_pct": 58.3
+  },
+  "broad_days_recent5": [
+    "20261123",
+    "20260611",
+    "20260331",
+    "20260206",
+    "20250409"
+  ],
+  "broad_day_rule": "triggers on the day >= 9 (25% of the 36-theme universe)",
+  "feature_coverage": {
+    "volume / leader / has_real_catalyst": "from 2026-12-03 only; empty before"
+  },
+  "disclaimer": "记录与评分，不构成买卖建议。公开页为静态快照，可能滞后；最新数据以工作区数据包为准。"
+}

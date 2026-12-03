@@ -1,0 +1,37 @@
+theme_code,theme_name,theme_name_cn,kind,group,source,start_date,inclusion_reason,members,catalyst_keywords
+QTUM,Defiance Quantum ETF,量子计算ETF,etf_proxy,量子计算,Yahoo v8 chart (adjClose),2018-09-05,唯一量子计算主题ETF；近60日均量34万股，通过流动性线,,量子|Quantum|QTUM
+REMX,VanEck Rare Earth/Strategic Metals ETF,稀土战略金属ETF,etf_proxy,稀土与关键金属,Yahoo v8 chart (adjClose),2010-10-28,稀土主题唯一ETF代理；近60日均量87万股,,稀土|REMX
+BLOK,Amplify Blockchain ETF,区块链ETF,etf_proxy,加密与区块链,Yahoo v8 chart (adjClose),2018-01-25,区块链/加密主题ETF；近60日均量23万股,,区块链|加密|比特币|BLOK
+UFO,Procure Space ETF,商业航天ETF,etf_proxy,商业航天,Yahoo v8 chart (adjClose),2019-04-11,商业航天主题ETF；近60日均量26万股,,航天|太空|火箭|卫星|UFO
+ARKX,ARK Space Exploration & Innovation ETF,ARK商业航天ETF,etf_proxy,商业航天,Yahoo v8 chart (adjClose),2021-03-30,ARK商业航天ETF；历史5.7年、近60日均量56万股,,航天|太空|ARKX
+XBI,SPDR S&P Biotech ETF,生物科技ETF,etf_proxy,生物科技,Yahoo v8 chart (adjClose),2006-02-06,等权小盘生物科技代表；近60日均量938万股,,生物科技|Biotech|XBI
+SMH,VanEck Semiconductor ETF,半导体ETF,etf_proxy,半导体,Yahoo v8 chart (adjClose),2000-06-05,半导体主题ETF；历史最长、近60日均量979万股,,半导体|芯片|SMH
+TAN,Invesco Solar ETF,太阳能ETF,etf_proxy,能源转型,Yahoo v8 chart (adjClose),2008-04-15,太阳能主题ETF；近60日均量146万股,,太阳能|光伏|TAN
+LIT,Global X Lithium & Battery Tech ETF,锂电池ETF,etf_proxy,稀土与关键金属,Yahoo v8 chart (adjClose),2010-07-23,锂电池主题ETF；近60日均量19万股（全宇宙最低，仍超10万股线）,,锂电|锂电池|锂|LIT
+URA,Global X Uranium ETF,铀ETF,etf_proxy,能源转型,Yahoo v8 chart (adjClose),2010-11-05,铀/核能主题ETF；近60日均量427万股,,铀|核能|URA
+HACK,ETFMG Prime Cyber Security ETF,网络安全ETF,etf_proxy,网络安全,Yahoo v8 chart (adjClose),2014-11-12,网络安全主题ETF；近60日均量44万股,,网络安全|黑客|HACK
+ICLN,iShares Global Clean Energy ETF,清洁能源ETF,etf_proxy,能源转型,Yahoo v8 chart (adjClose),2008-06-25,清洁能源主题ETF；近60日均量607万股,,清洁能源|新能源|ICLN
+ARKK,ARK Innovation ETF,ARK创新ETF,etf_proxy,创新成长,Yahoo v8 chart (adjClose),2014-10-31,创新成长主题ETF；近60日均量546万股,,创新|ARKK
+XOP,SPDR S&P Oil & Gas Exploration ETF,油气勘探ETF,etf_proxy,传统能源,Yahoo v8 chart (adjClose),2006-06-22,油气勘探主题ETF；近60日均量304万股,,油气|石油|页岩|XOP
+GDX,VanEck Gold Miners ETF,金矿ETF,etf_proxy,贵金属,Yahoo v8 chart (adjClose),2006-05-22,金矿主题ETF；近60日均量2306万股,,金矿|黄金|GDX
+KRE,SPDR S&P Regional Banking ETF,区域银行ETF,etf_proxy,金融,Yahoo v8 chart (adjClose),2006-06-22,区域银行主题ETF；近60日均量1529万股,,区域银行|银行|KRE
+XRT,SPDR S&P Retail ETF,零售ETF,etf_proxy,消费与零售,Yahoo v8 chart (adjClose),2006-06-22,零售主题ETF；近60日均量420万股,,零售|消费|XRT
+IYT,iShares Transportation Average ETF,运输ETF,etf_proxy,运输,Yahoo v8 chart (adjClose),2004-01-02,运输主题ETF；近60日均量88万股,,运输|物流|航空|IYT
+BOTZ,Global X Robotics & AI ETF,机器人ETF,etf_proxy,机器人,Yahoo v8 chart (adjClose),2016-09-13,机器人/AI主题ETF；近60日均量84万股,,机器人|BOTZ
+ARKG,ARK Genomic Revolution ETF,ARK基因ETF,etf_proxy,生物科技,Yahoo v8 chart (adjClose),2014-10-31,基因组学主题ETF；近60日均量495万股,,基因|Genomic|ARKG
+XME,SPDR S&P Metals & Mining ETF,金属矿业ETF,etf_proxy,稀土与关键金属,Yahoo v8 chart (adjClose),2006-06-22,金属矿业主题ETF；近60日均量160万股,,金属|矿业|XME
+BSKT-QUANTUM,Junk quantum basket (equal-weight),垃圾量子篮子,junk_basket,垃圾动量,junk-momentum pipeline: scripts/build_baskets.py -> basket_levels.csv (quantum),2021-10-04,等权垃圾动量篮子：RGTI/QBTS/IONQ/QUBT，成分按上市/首现日point-in-time进入，每日再平衡；读数须≥2只成分有收益,QUBT:2018-08-01|IONQ:2021-10-01|RGTI:2022-03-02|QBTS:2022-08-08,量子|Quantum
+BSKT-RARE,Junk rare-earth basket (equal-weight),垃圾稀土篮子,junk_basket,垃圾动量,"junk-momentum pipeline member_returns.csv, aggregated ex-REMX (single names only); see schema.md",2010-01-05,等权垃圾动量篮子：MP/UUUU/LYSCF（个股，不含REMX ETF）；读数须≥2只成分有收益,UUUU:2006-11-24|LYSCF:2010-01-04|MP:2020-11-18,稀土
+BSKT-CRYPTO,Junk crypto basket (equal-weight),垃圾加密篮子,junk_basket,垃圾动量,junk-momentum pipeline: scripts/build_baskets.py -> basket_levels.csv (crypto),2018-01-03,等权垃圾动量篮子：MSTR/COIN/MARA/RIOT/CLSK/HUT/CIFR/IREN/WULF；读数须≥2只成分有收益,RIOT:2017-10-04|MARA:2018-01-01|HUT:2018-03-08|MSTR:2020-08-11|CLSK:2020-12-01|COIN:2021-04-14|CIFR:2021-08-27|IREN:2021-11-17|WULF:2021-12-01,加密|区块链|比特币
+BSKT-SPACE,Junk space basket (equal-weight),垃圾商业航天篮子,junk_basket,垃圾动量,junk-momentum pipeline: scripts/build_baskets.py -> basket_levels.csv (space),2021-04-08,等权垃圾动量篮子：RKLB/ASTS/LUNR/PL/SPCE；读数须≥2只成分有收益,SPCE:2019-10-28|ASTS:2021-04-07|RKLB:2021-08-25|PL:2021-12-08|LUNR:2023-02-14,航天|太空|火箭|卫星
+XLB,Materials Select Sector SPDR,材料SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,1998-12-22,11只行业SPDR之一：材料基准对照,,材料|XLB
+XLC,Communication Services Select Sector SPDR,通信SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,2018-06-19,11只行业SPDR之一：通信基准对照,,通信|XLC
+XLE,Energy Select Sector SPDR,能源SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,1998-12-22,11只行业SPDR之一：能源基准对照,,能源|XLE
+XLF,Financial Select Sector SPDR,金融SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,1998-12-22,11只行业SPDR之一：金融基准对照,,金融|XLF
+XLI,Industrial Select Sector SPDR,工业SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,1998-12-22,11只行业SPDR之一：工业基准对照,,工业|XLI
+XLK,Technology Select Sector SPDR,科技SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,1998-12-22,11只行业SPDR之一：科技基准对照,,科技|XLK
+XLP,Consumer Staples Select Sector SPDR,必需消费SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,1998-12-22,11只行业SPDR之一：必需消费基准对照,,消费|XLP
+XLRE,Real Estate Select Sector SPDR,房地产SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,2015-10-08,11只行业SPDR之一：房地产基准对照,,房地产|XLRE
+XLU,Utilities Select Sector SPDR,公用事业SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,1998-12-22,11只行业SPDR之一：公用事业基准对照,,公用事业|XLU
+XLV,Health Care Select Sector SPDR,医疗SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,1998-12-22,11只行业SPDR之一：医疗基准对照,,医疗|XLV
+XLY,Consumer Discretionary Select Sector SPDR,可选消费SPDR,benchmark_spdr,基准对照,indices_etfs/data (local files to 2026-11-20) + Yahoo splice tail,1998-12-22,11只行业SPDR之一：可选消费基准对照,,消费|XLY
