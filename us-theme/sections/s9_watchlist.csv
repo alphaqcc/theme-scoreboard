@@ -1,0 +1,4 @@
+trigger_date,theme_code,theme_name,elapsed_trading_days,expiry_2d,expiry_3d,expiry_5d
+20261124,XBI,SPDR S&P Biotech ETF,4,20261127,20261130,
+20261127,TAN,Invesco Solar ETF,2,20261201,,
+20261127,URA,Global X Uranium ETF,2,20261201,,

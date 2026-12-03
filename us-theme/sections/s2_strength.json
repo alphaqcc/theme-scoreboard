@@ -1,0 +1,328 @@
+{
+  "asof": "20261201",
+  "n_triggers": 1582,
+  "note": "只报告、不推荐；分组按触发时点特征，超额直接复用 outcomes.csv，绝不重算。",
+  "features": {
+    "ret_2d_pct": {
+      "label": "触发前2日累计涨幅",
+      "windows": {
+        "excess2": {
+          "baseline": {
+            "n": 1578,
+            "mean_excess_pct": 0.25,
+            "win_rate_pct": 49.56
+          },
+          "split_edges": [
+            4.49,
+            7.6
+          ],
+          "groups": [
+            {
+              "group": "low_tertile",
+              "n": 527,
+              "mean_excess_pct": 0.29,
+              "win_rate_pct": 50.66,
+              "note": null
+            },
+            {
+              "group": "mid_tertile",
+              "n": 526,
+              "mean_excess_pct": 0.33,
+              "win_rate_pct": 52.09,
+              "note": null
+            },
+            {
+              "group": "high_tertile",
+              "n": 525,
+              "mean_excess_pct": 0.12,
+              "win_rate_pct": 45.9,
+              "note": null
+            }
+          ]
+        },
+        "excess3": {
+          "baseline": {
+            "n": 1576,
+            "mean_excess_pct": 0.29,
+            "win_rate_pct": 48.79
+          },
+          "split_edges": [
+            4.49,
+            7.6
+          ],
+          "groups": [
+            {
+              "group": "low_tertile",
+              "n": 525,
+              "mean_excess_pct": 0.36,
+              "win_rate_pct": 50.86,
+              "note": null
+            },
+            {
+              "group": "mid_tertile",
+              "n": 526,
+              "mean_excess_pct": 0.2,
+              "win_rate_pct": 50.57,
+              "note": null
+            },
+            {
+              "group": "high_tertile",
+              "n": 525,
+              "mean_excess_pct": 0.31,
+              "win_rate_pct": 44.95,
+              "note": null
+            }
+          ]
+        },
+        "excess5": {
+          "baseline": {
+            "n": 1575,
+            "mean_excess_pct": 0.39,
+            "win_rate_pct": 50.22
+          },
+          "split_edges": [
+            4.48,
+            7.6
+          ],
+          "groups": [
+            {
+              "group": "low_tertile",
+              "n": 525,
+              "mean_excess_pct": 0.34,
+              "win_rate_pct": 50.86,
+              "note": null
+            },
+            {
+              "group": "mid_tertile",
+              "n": 526,
+              "mean_excess_pct": 0.11,
+              "win_rate_pct": 51.14,
+              "note": null
+            },
+            {
+              "group": "high_tertile",
+              "n": 524,
+              "mean_excess_pct": 0.72,
+              "win_rate_pct": 48.66,
+              "note": null
+            }
+          ]
+        }
+      }
+    },
+    "n_members": {
+      "label": "篮子成分股数（仅篮子触发）",
+      "windows": {
+        "excess2": {
+          "baseline": {
+            "n": 466,
+            "mean_excess_pct": 0.64,
+            "win_rate_pct": 48.71
+          },
+          "split_edges": [
+            3.0,
+            5.0
+          ],
+          "groups": [
+            {
+              "group": "low_tertile",
+              "n": 174,
+              "mean_excess_pct": 0.69,
+              "win_rate_pct": 58.62,
+              "note": null
+            },
+            {
+              "group": "mid_tertile",
+              "n": 155,
+              "mean_excess_pct": 1.32,
+              "win_rate_pct": 43.23,
+              "note": null
+            },
+            {
+              "group": "high_tertile",
+              "n": 137,
+              "mean_excess_pct": -0.2,
+              "win_rate_pct": 42.34,
+              "note": null
+            }
+          ]
+        },
+        "excess3": {
+          "baseline": {
+            "n": 466,
+            "mean_excess_pct": 0.87,
+            "win_rate_pct": 46.78
+          },
+          "split_edges": [
+            3.0,
+            5.0
+          ],
+          "groups": [
+            {
+              "group": "low_tertile",
+              "n": 174,
+              "mean_excess_pct": 1.35,
+              "win_rate_pct": 51.15,
+              "note": null
+            },
+            {
+              "group": "mid_tertile",
+              "n": 155,
+              "mean_excess_pct": 1.18,
+              "win_rate_pct": 44.52,
+              "note": null
+            },
+            {
+              "group": "high_tertile",
+              "n": 137,
+              "mean_excess_pct": -0.07,
+              "win_rate_pct": 43.8,
+              "note": null
+            }
+          ]
+        },
+        "excess5": {
+          "baseline": {
+            "n": 466,
+            "mean_excess_pct": 1.0,
+            "win_rate_pct": 47.64
+          },
+          "split_edges": [
+            3.0,
+            5.0
+          ],
+          "groups": [
+            {
+              "group": "low_tertile",
+              "n": 174,
+              "mean_excess_pct": 1.35,
+              "win_rate_pct": 51.15,
+              "note": null
+            },
+            {
+              "group": "mid_tertile",
+              "n": 155,
+              "mean_excess_pct": 1.33,
+              "win_rate_pct": 46.45,
+              "note": null
+            },
+            {
+              "group": "high_tertile",
+              "n": 137,
+              "mean_excess_pct": 0.19,
+              "win_rate_pct": 44.53,
+              "note": null
+            }
+          ]
+        }
+      }
+    },
+    "vol_mult": {
+      "label": "触发日量比（当日量/前20日均量）",
+      "windows": {
+        "excess2": {
+          "baseline": {
+            "n": 1570,
+            "mean_excess_pct": 0.24,
+            "win_rate_pct": 49.49
+          },
+          "split_edges": [
+            1.05,
+            1.65
+          ],
+          "groups": [
+            {
+              "group": "low_tertile",
+              "n": 523,
+              "mean_excess_pct": 0.18,
+              "win_rate_pct": 51.24,
+              "note": null
+            },
+            {
+              "group": "mid_tertile",
+              "n": 524,
+              "mean_excess_pct": 0.14,
+              "win_rate_pct": 48.28,
+              "note": null
+            },
+            {
+              "group": "high_tertile",
+              "n": 523,
+              "mean_excess_pct": 0.42,
+              "win_rate_pct": 48.95,
+              "note": null
+            }
+          ]
+        },
+        "excess3": {
+          "baseline": {
+            "n": 1568,
+            "mean_excess_pct": 0.28,
+            "win_rate_pct": 48.72
+          },
+          "split_edges": [
+            1.05,
+            1.65
+          ],
+          "groups": [
+            {
+              "group": "low_tertile",
+              "n": 524,
+              "mean_excess_pct": 0.24,
+              "win_rate_pct": 49.43,
+              "note": null
+            },
+            {
+              "group": "mid_tertile",
+              "n": 521,
+              "mean_excess_pct": 0.06,
+              "win_rate_pct": 47.22,
+              "note": null
+            },
+            {
+              "group": "high_tertile",
+              "n": 523,
+              "mean_excess_pct": 0.55,
+              "win_rate_pct": 49.52,
+              "note": null
+            }
+          ]
+        },
+        "excess5": {
+          "baseline": {
+            "n": 1567,
+            "mean_excess_pct": 0.39,
+            "win_rate_pct": 50.16
+          },
+          "split_edges": [
+            1.05,
+            1.65
+          ],
+          "groups": [
+            {
+              "group": "low_tertile",
+              "n": 522,
+              "mean_excess_pct": 0.19,
+              "win_rate_pct": 49.81,
+              "note": null
+            },
+            {
+              "group": "mid_tertile",
+              "n": 523,
+              "mean_excess_pct": 0.07,
+              "win_rate_pct": 49.33,
+              "note": null
+            },
+            {
+              "group": "high_tertile",
+              "n": 522,
+              "mean_excess_pct": 0.9,
+              "win_rate_pct": 51.34,
+              "note": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

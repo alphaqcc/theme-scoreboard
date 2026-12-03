@@ -1,0 +1,3 @@
+scope,trigger_date,n,with_catalyst,without_catalyst,unrecorded,with_catalyst_pct,without_catalyst_pct,unrecorded_pct
+latest_trigger_day,20261127,2,0,0,2,0.0,0.0,100.0
+all_history,,1582,0,0,1582,0.0,0.0,100.0

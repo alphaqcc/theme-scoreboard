@@ -1,0 +1,6 @@
+rank,ticker,company,mentions_24h,mentions_change_pct,sentiment,price,price_change_pct,ai_score,sa_quant_rating,sa_quant_source
+1,NVDA,NVIDIA,1083,3.3,Neutral,151.72,3.0,72,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+2,ANT,Anthropic,398,35.1,Neutral,111.78,0.9,74,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+3,GOOG,Google,248,1.2,Neutral,288.49,2.7,58,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+4,BRK.B,Berkshire Hathaway,167,68.7,Bullish,575.96,0.4,52,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+5,MU,Micron Technology,154,0.7,Neutral,719.51,1.7,59,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
