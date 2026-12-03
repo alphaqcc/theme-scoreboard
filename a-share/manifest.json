@@ -1,0 +1,65 @@
+{
+  "version": "v1.0.0",
+  "generated_at_cst": "2026-12-03 01:02:52 CST",
+  "data_asof": "20261127",
+  "panel_asof": "20261202",
+  "panel_rows": 700743,
+  "panel_concepts": 385,
+  "files": [
+    {
+      "name": "triggers.csv",
+      "bytes": 310906,
+      "sha256": "2ee5650632bf6e4cf53ef39765d09dd577bc8951d45c5e1f80e01f164935dcb9",
+      "rows": 4723
+    },
+    {
+      "name": "outcomes.csv",
+      "bytes": 351452,
+      "sha256": "a98f2345e9111c6630d78bfe5b52685a8b245560ad4df779994671976fc487ef",
+      "rows": 4723
+    },
+    {
+      "name": "theme_library.csv",
+      "bytes": 141711,
+      "sha256": "c6e389873fb06956e41cf6406bdafe77f8479598e1c3eff6b83f962ddddd0c6f",
+      "rows": 436
+    },
+    {
+      "name": "theme_families.csv",
+      "bytes": 48495,
+      "sha256": "d153ca1233ef3fd5d5dc201f439f5d024514fd3db692f3f7f22f2fb5327a0889",
+      "rows": 434
+    },
+    {
+      "name": "schema.md",
+      "bytes": 7796,
+      "sha256": "76a9adb38c34209216d4b2b54dc4a592e6ef650e80d71472038b6da44ef261e4"
+    },
+    {
+      "name": "README_FOR_OTHER_LLMS.md",
+      "bytes": 4998,
+      "sha256": "23a9383e68c7ac9b11ea2228889ad1780a37978f45e10e27fe3d27b5366f1330"
+    },
+    {
+      "name": "panel_pointer.md",
+      "bytes": 1904,
+      "sha256": "5798a5813c16d2f51e8646fe7a16cbd87f682a1e4a3c33a0a77dcfa03b50c560"
+    },
+    {
+      "name": "download_ths_years.py",
+      "bytes": 3375,
+      "sha256": "4e7690e6a6e42d552bf762674fae41dcdbebb899521208d842706bbcadebc462"
+    },
+    {
+      "name": "parse_ths_panel.py",
+      "bytes": 3752,
+      "sha256": "878479bef722a0084ad051c86050e6c0d0eb1fc6b71d8c47fb3715318c90ec0e"
+    },
+    {
+      "name": "monthly/2026-11.md",
+      "bytes": 4369,
+      "sha256": "a33f7f721ca89e22ec5441af27025af9e4cc0513b507f25d3b0fa67842756674"
+    }
+  ],
+  "notes": "data_asof = latest trigger_date in triggers.csv; panel_asof = latest date in ths_concept_panel.csv. Version bumps patch on trigger/outcome content change; schema changes bump major/minor by hand."
+}

@@ -1,0 +1,129 @@
+{
+  "generated_at_cst": "2026-12-03 01:02:57 CST",
+  "data_asof": "20261127",
+  "panel_asof": "20261202",
+  "panel_rows": 700743,
+  "counts": {
+    "triggers_total": 4723,
+    "scored_total": 4416,
+    "pending_total": 307
+  },
+  "latest_trigger_date": "20261127",
+  "latest_triggers_top10_by_ret": [
+    {
+      "trigger_date": "20261127",
+      "bk_code": "885907",
+      "concept_name": "科创次新股",
+      "family": "国企改革与指数",
+      "ret_1d": 15.52,
+      "rank_all": 1,
+      "is_broad_day": true
+    },
+    {
+      "trigger_date": "20261127",
+      "bk_code": "885893",
+      "concept_name": "国家大基金持股",
+      "family": "半导体与芯片",
+      "ret_1d": 15.05,
+      "rank_all": 2,
+      "is_broad_day": true
+    },
+    {
+      "trigger_date": "20261127",
+      "bk_code": "886054",
+      "concept_name": "光刻机",
+      "family": "半导体与芯片",
+      "ret_1d": 14.29,
+      "rank_all": 3,
+      "is_broad_day": true
+    },
+    {
+      "trigger_date": "20261127",
+      "bk_code": "885897",
+      "concept_name": "中芯国际概念",
+      "family": "半导体与芯片",
+      "ret_1d": 13.91,
+      "rank_all": 4,
+      "is_broad_day": true
+    },
+    {
+      "trigger_date": "20261127",
+      "bk_code": "886042",
+      "concept_name": "存储芯片",
+      "family": "半导体与芯片",
+      "ret_1d": 13.66,
+      "rank_all": 5,
+      "is_broad_day": true
+    },
+    {
+      "trigger_date": "20261127",
+      "bk_code": "885982",
+      "concept_name": "华为欧拉",
+      "family": "华为链",
+      "ret_1d": 13.25,
+      "rank_all": 6,
+      "is_broad_day": true
+    },
+    {
+      "trigger_date": "20261127",
+      "bk_code": "886009",
+      "concept_name": "先进封装",
+      "family": "半导体与芯片",
+      "ret_1d": 12.99,
+      "rank_all": 7,
+      "is_broad_day": true
+    },
+    {
+      "trigger_date": "20261127",
+      "bk_code": "886058",
+      "concept_name": "华为昇腾",
+      "family": "华为链",
+      "ret_1d": 12.66,
+      "rank_all": 8,
+      "is_broad_day": true
+    },
+    {
+      "trigger_date": "20261127",
+      "bk_code": "886033",
+      "concept_name": "共封装光学(CPO)",
+      "family": "算力基础设施",
+      "ret_1d": 12.43,
+      "rank_all": 9,
+      "is_broad_day": true
+    },
+    {
+      "trigger_date": "20261127",
+      "bk_code": "885945",
+      "concept_name": "汽车芯片",
+      "family": "半导体与芯片",
+      "ret_1d": 12.07,
+      "rank_all": 10,
+      "is_broad_day": true
+    }
+  ],
+  "recent_30d": {
+    "n_triggers": 419,
+    "n_scored": 112,
+    "mean_excess5_pct": 1.19,
+    "win_rate_excess5_pct": 69.6
+  },
+  "latest_monthly": {
+    "month": "2026-11",
+    "n_triggers": 418,
+    "n_scored": 111,
+    "mean_excess5_pct": 1.23,
+    "win_rate_excess5_pct": 70.3
+  },
+  "broad_days_recent5": [
+    "20261127",
+    "20260408",
+    "20250114",
+    "20240930",
+    "20240927"
+  ],
+  "feature_coverage": {
+    "limit_up_count / main_net_inflow / leader / has_real_catalyst": "from 2026-12-03 only; empty before",
+    "turnover_amt": "from panel amount, from 2026-12-03 only"
+  },
+  "disclaimer": "记录与评分，不构成买卖建议。公开链接为静态快照，可能滞后；最新数据以工作区数据包为准。"
+}
