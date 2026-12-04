@@ -1,12 +1,12 @@
 {
-  "generated_at_cst": "2026-12-03 01:02:57 CST",
+  "generated_at_cst": "2026-12-04 21:49:30 CST",
   "data_asof": "20261127",
-  "panel_asof": "20261202",
-  "panel_rows": 700743,
+  "panel_asof": "20261204",
+  "panel_rows": 701349,
   "counts": {
     "triggers_total": 4723,
-    "scored_total": 4416,
-    "pending_total": 307
+    "scored_total": 4723,
+    "pending_total": 0
   },
   "latest_trigger_date": "20261127",
   "latest_triggers_top10_by_ret": [
@@ -103,16 +103,16 @@
   ],
   "recent_30d": {
     "n_triggers": 419,
-    "n_scored": 112,
-    "mean_excess5_pct": 1.19,
-    "win_rate_excess5_pct": 69.6
+    "n_scored": 419,
+    "mean_excess5_pct": 1.03,
+    "win_rate_excess5_pct": 62.5
   },
   "latest_monthly": {
     "month": "2026-11",
     "n_triggers": 418,
-    "n_scored": 111,
-    "mean_excess5_pct": 1.23,
-    "win_rate_excess5_pct": 70.3
+    "n_scored": 418,
+    "mean_excess5_pct": 1.04,
+    "win_rate_excess5_pct": 62.7
   },
   "broad_days_recent5": [
     "20261127",

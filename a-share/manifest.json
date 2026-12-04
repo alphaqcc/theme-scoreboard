@@ -1,9 +1,9 @@
 {
-  "version": "v1.0.0",
-  "generated_at_cst": "2026-12-03 01:02:52 CST",
+  "version": "v1.0.1",
+  "generated_at_cst": "2026-12-04 21:49:27 CST",
   "data_asof": "20261127",
-  "panel_asof": "20261202",
-  "panel_rows": 700743,
+  "panel_asof": "20261204",
+  "panel_rows": 701349,
   "panel_concepts": 385,
   "files": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "name": "outcomes.csv",
-      "bytes": 351452,
-      "sha256": "a98f2345e9111c6630d78bfe5b52685a8b245560ad4df779994671976fc487ef",
+      "bytes": 355611,
+      "sha256": "a90f707390f6c50e9b36aec77f5f5150ba0325aeac6105adbd37a250dc7667c4",
       "rows": 4723
     },
     {
@@ -37,8 +37,8 @@
     },
     {
       "name": "README_FOR_OTHER_LLMS.md",
-      "bytes": 4998,
-      "sha256": "23a9383e68c7ac9b11ea2228889ad1780a37978f45e10e27fe3d27b5366f1330"
+      "bytes": 4995,
+      "sha256": "327b00e51b5c9f053c5c60759840d4f5c402fdad06a461d0d5e60b2b0bd15217"
     },
     {
       "name": "panel_pointer.md",
