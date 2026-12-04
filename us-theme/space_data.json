@@ -1,16 +1,25 @@
 {
-  "generated_at_cst": "2026-12-03 10:04:05 CST",
+  "generated_at_cst": "2026-12-04 21:49:32 CST",
   "data_asof": "20261127",
-  "panel_asof": "20261201",
-  "panel_rows": 161639,
-  "panel_themes": 36,
+  "panel_asof": "20261203",
+  "panel_rows": 162564,
+  "panel_themes": 37,
   "counts": {
-    "triggers_total": 1582,
-    "scored_total": 1579,
+    "triggers_total": 1606,
+    "scored_total": 1603,
     "pending_total": 3
   },
   "latest_trigger_date": "20261127",
   "latest_triggers_top10_by_ret": [
+    {
+      "trigger_date": "20261127",
+      "theme_code": "BSKT-PQC-HW",
+      "theme_name": "PQC Hardware Basket (equal-weight)",
+      "group": "后量子硬件",
+      "ret_1d": 7.65,
+      "rank_all": 1,
+      "is_broad_day": false
+    },
     {
       "trigger_date": "20261127",
       "theme_code": "TAN",
@@ -31,17 +40,17 @@
     }
   ],
   "recent_30d": {
-    "n_triggers": 27,
-    "n_scored": 24,
-    "mean_excess5_pct": 0.24,
-    "win_rate_excess5_pct": 58.3
+    "n_triggers": 29,
+    "n_scored": 26,
+    "mean_excess5_pct": 0.11,
+    "win_rate_excess5_pct": 53.8
   },
   "latest_monthly": {
     "month": "2026-11",
-    "n_triggers": 27,
-    "n_scored": 24,
-    "mean_excess5_pct": 0.24,
-    "win_rate_excess5_pct": 58.3
+    "n_triggers": 29,
+    "n_scored": 26,
+    "mean_excess5_pct": 0.11,
+    "win_rate_excess5_pct": 53.8
   },
   "broad_days_recent5": [
     "20261123",
@@ -50,7 +59,7 @@
     "20260206",
     "20250409"
   ],
-  "broad_day_rule": "triggers on the day >= 9 (25% of the 36-theme universe)",
+  "broad_day_rule": "triggers on the day >= 10 from 2026-12-04 (25% of the 37-theme universe); >= 9 before (36-theme universe)",
   "feature_coverage": {
     "volume / leader / has_real_catalyst": "from 2026-12-03 only; empty before"
   },

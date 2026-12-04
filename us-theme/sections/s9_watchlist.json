@@ -1,179 +1,35 @@
 {
-  "asof": "20261201",
+  "asof": "20261203",
   "n_pending": 3,
   "pending": [
     {
-      "trigger_date": "20261124",
-      "theme_code": "XBI",
-      "theme_name": "SPDR S&P Biotech ETF",
+      "trigger_date": "20261127",
+      "theme_code": "BSKT-PQC-HW",
+      "theme_name": "PQC Hardware Basket (equal-weight)",
       "elapsed_trading_days": 4,
-      "expiry_2d": "20261127",
-      "expiry_3d": "20261130",
+      "expiry_2d": "20261201",
+      "expiry_3d": "20261202",
       "expiry_5d": null
     },
     {
       "trigger_date": "20261127",
       "theme_code": "TAN",
       "theme_name": "Invesco Solar ETF",
-      "elapsed_trading_days": 2,
+      "elapsed_trading_days": 4,
       "expiry_2d": "20261201",
-      "expiry_3d": null,
+      "expiry_3d": "20261202",
       "expiry_5d": null
     },
     {
       "trigger_date": "20261127",
       "theme_code": "URA",
       "theme_name": "Global X Uranium ETF",
-      "elapsed_trading_days": 2,
+      "elapsed_trading_days": 4,
       "expiry_2d": "20261201",
-      "expiry_3d": null,
+      "expiry_3d": "20261202",
       "expiry_5d": null
     }
   ],
-  "just_completed_5d": [
-    {
-      "trigger_date": "20261123",
-      "theme_code": "ARKG",
-      "theme_name": "ARK Genomic Revolution ETF",
-      "excess2": 0.12,
-      "excess3": -0.79,
-      "excess5": 2.32,
-      "win2": true,
-      "win3": false,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "ARKK",
-      "theme_name": "ARK Innovation ETF",
-      "excess2": -2.76,
-      "excess3": -2.59,
-      "excess5": 0.69,
-      "win2": false,
-      "win3": false,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "ARKX",
-      "theme_name": "ARK Space Exploration & Innovation ETF",
-      "excess2": -1.95,
-      "excess3": -0.98,
-      "excess5": 0.75,
-      "win2": false,
-      "win3": false,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "BLOK",
-      "theme_name": "Amplify Blockchain ETF",
-      "excess2": -3.1,
-      "excess3": -3.28,
-      "excess5": -1.21,
-      "win2": false,
-      "win3": false,
-      "win5": false
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "BOTZ",
-      "theme_name": "Global X Robotics & AI ETF",
-      "excess2": -0.49,
-      "excess3": 0.1,
-      "excess5": 0.56,
-      "win2": false,
-      "win3": true,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "BSKT-CRYPTO",
-      "theme_name": "Junk crypto basket (equal-weight)",
-      "excess2": -6.38,
-      "excess3": -5.38,
-      "excess5": 3.95,
-      "win2": false,
-      "win3": false,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "BSKT-QUANTUM",
-      "theme_name": "Junk quantum basket (equal-weight)",
-      "excess2": -2.2,
-      "excess3": 1.79,
-      "excess5": 13.08,
-      "win2": false,
-      "win3": true,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "BSKT-RARE",
-      "theme_name": "Junk rare-earth basket (equal-weight)",
-      "excess2": 0.01,
-      "excess3": 3.07,
-      "excess5": 9.57,
-      "win2": true,
-      "win3": true,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "BSKT-SPACE",
-      "theme_name": "Junk space basket (equal-weight)",
-      "excess2": -2.59,
-      "excess3": 0.53,
-      "excess5": 7.66,
-      "win2": false,
-      "win3": true,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "GDX",
-      "theme_name": "VanEck Gold Miners ETF",
-      "excess2": 1.62,
-      "excess3": 5.97,
-      "excess5": 1.61,
-      "win2": true,
-      "win3": true,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "LIT",
-      "theme_name": "Global X Lithium & Battery Tech ETF",
-      "excess2": -3.24,
-      "excess3": -1.75,
-      "excess5": -1.87,
-      "win2": false,
-      "win3": false,
-      "win5": false
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "REMX",
-      "theme_name": "VanEck Rare Earth/Strategic Metals ETF",
-      "excess2": -2.48,
-      "excess3": -1.79,
-      "excess5": 0.99,
-      "win2": false,
-      "win3": false,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261123",
-      "theme_code": "XLK",
-      "theme_name": "Technology Select Sector SPDR",
-      "excess2": -3.94,
-      "excess3": -4.16,
-      "excess5": -3.78,
-      "win2": false,
-      "win3": false,
-      "win5": false
-    }
-  ],
+  "just_completed_5d": [],
   "note": "elapsed_trading_days 按面板交易日历计；expiry_* 为触发日后第 2/3/5 个面板交易日；胜负以 excess>0 计。"
 }

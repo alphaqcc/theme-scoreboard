@@ -1,73 +1,75 @@
 theme_code,theme_name,window,ann_ret_pct,ann_vol_pct,max_dd_pct,up_day_pct,beta_vs_spy,avg_turnover_pct,n_days
-ARKG,ARK Genomic Revolution ETF,full,7.43,40.2,-83.59,51.93,1.43,,3038
-ARKG,ARK Genomic Revolution ETF,5y,-5.93,47.82,-71.65,48.41,1.78,,1255
-ARKK,ARK Innovation ETF,full,12.19,38.5,-80.91,53.14,1.58,,3038
-ARKK,ARK Innovation ETF,5y,-5.32,47.37,-71.05,49.52,2.08,,1255
-ARKX,ARK Space Exploration & Innovation ETF,full,6.0,28.34,-43.61,49.61,1.31,,1426
-ARKX,ARK Space Exploration & Innovation ETF,5y,8.64,29.58,-38.47,50.24,1.32,,1255
-BLOK,Amplify Blockchain ETF,full,12.94,39.35,-73.33,52.56,1.39,,2225
-BLOK,Amplify Blockchain ETF,5y,1.6,42.84,-68.86,50.64,1.79,,1255
-BOTZ,Global X Robotics & AI ETF,full,8.06,26.09,-55.54,52.14,1.24,,2569
-BOTZ,Global X Robotics & AI ETF,5y,-2.21,27.86,-52.47,50.08,1.38,,1255
-BSKT-CRYPTO,Junk crypto basket (equal-weight),full,17.5,94.41,-94.44,47.25,2.12,,2240
-BSKT-CRYPTO,Junk crypto basket (equal-weight),5y,6.74,86.45,-90.08,48.64,2.78,,1255
-BSKT-QUANTUM,Junk quantum basket (equal-weight),full,30.74,104.03,-93.0,46.25,2.43,,1296
-BSKT-QUANTUM,Junk quantum basket (equal-weight),5y,20.22,103.61,-90.16,46.09,2.42,,1255
-BSKT-RARE,Junk rare-earth basket (equal-weight),full,16.12,63.91,-94.35,48.54,1.42,,4253
-BSKT-RARE,Junk rare-earth basket (equal-weight),5y,8.29,51.5,-63.93,50.0,1.47,,1255
-BSKT-SPACE,Junk space basket (equal-weight),full,12.05,74.93,-79.0,48.77,2.01,,1420
-BSKT-SPACE,Junk space basket (equal-weight),5y,14.41,74.19,-76.56,48.72,2.09,,1255
-GDX,VanEck Gold Miners ETF,full,4.51,41.53,-80.57,49.92,0.6,,5165
-GDX,VanEck Gold Miners ETF,5y,22.13,39.16,-46.51,51.44,0.76,,1255
-HACK,ETFMG Prime Cyber Security ETF,full,14.87,24.19,-42.68,54.18,1.03,,3030
-HACK,ETFMG Prime Cyber Security ETF,5y,16.77,26.62,-33.13,53.99,1.09,,1255
-ICLN,iShares Global Clean Energy ETF,full,-4.61,32.52,-87.19,49.17,1.17,,4638
-ICLN,iShares Global Clean Energy ETF,5y,-6.3,28.36,-53.79,47.53,0.95,,1255
-IYT,iShares Transportation Average ETF,full,9.45,23.74,-60.39,52.74,1.04,,5765
-IYT,iShares Transportation Average ETF,5y,6.86,22.58,-29.15,50.88,0.98,,1255
-KRE,SPDR S&P Regional Banking ETF,full,4.28,33.18,-68.54,50.7,1.25,,5143
-KRE,SPDR S&P Regional Banking ETF,5y,2.78,29.27,-52.69,48.56,1.0,,1255
-LIT,Global X Lithium & Battery Tech ETF,full,4.81,28.55,-65.91,50.73,1.14,,4115
-LIT,Global X Lithium & Battery Tech ETF,5y,-8.3,31.78,-64.3,48.88,1.06,,1255
-QTUM,Defiance Quantum ETF,full,23.04,28.42,-38.45,53.91,1.23,,2071
-QTUM,Defiance Quantum ETF,5y,19.77,29.44,-38.09,53.03,1.39,,1255
-REMX,VanEck Rare Earth/Strategic Metals ETF,full,-6.82,34.96,-90.21,48.44,1.24,,4047
-REMX,VanEck Rare Earth/Strategic Metals ETF,5y,-14.8,40.7,-73.34,47.45,1.28,,1255
-SMH,VanEck Semiconductor ETF,full,9.53,35.37,-85.92,51.79,1.38,,6663
-SMH,VanEck Semiconductor ETF,5y,25.95,38.79,-45.3,53.35,1.8,,1255
-TAN,Invesco Solar ETF,full,-8.22,44.5,-95.29,49.54,1.44,,4688
-TAN,Invesco Solar ETF,5y,-14.7,40.46,-70.95,46.65,1.23,,1255
-UFO,Procure Space ETF,full,7.8,31.42,-50.33,50.31,1.12,,1921
-UFO,Procure Space ETF,5y,10.52,31.85,-47.03,49.52,1.2,,1255
-URA,Global X Uranium ETF,full,-4.76,36.94,-93.54,47.9,1.18,,4041
-URA,Global X Uranium ETF,5y,8.8,43.26,-56.66,51.44,1.39,,1255
-XBI,SPDR S&P Biotech ETF,full,11.87,30.64,-63.89,52.07,1.02,,5238
-XBI,SPDR S&P Biotech ETF,5y,7.55,32.9,-46.87,52.23,1.14,,1255
-XLB,Materials Select Sector SPDR,full,8.23,23.52,-59.82,52.08,0.95,,7028
-XLB,Materials Select Sector SPDR,5y,6.39,19.3,-24.72,51.36,0.84,,1255
-XLC,Communication Services Select Sector SPDR,full,10.96,22.15,-46.65,54.19,0.98,,2125
-XLC,Communication Services Select Sector SPDR,5y,9.69,21.27,-42.02,53.35,0.99,,1255
-XLE,Energy Select Sector SPDR,full,9.01,28.54,-71.26,52.1,0.95,,7028
-XLE,Energy Select Sector SPDR,5y,22.74,25.53,-26.04,55.34,0.53,,1255
-XLF,Financial Select Sector SPDR,full,6.02,28.15,-82.69,51.37,1.2,,7028
-XLF,Financial Select Sector SPDR,5y,10.53,18.39,-25.81,51.99,0.83,,1255
-XLI,Industrial Select Sector SPDR,full,9.25,21.07,-62.26,53.39,0.96,,7028
-XLI,Industrial Select Sector SPDR,5y,13.02,17.96,-21.64,52.95,0.87,,1255
-XLK,Technology Select Sector SPDR,full,9.88,26.17,-82.05,53.96,1.18,,7028
-XLK,Technology Select Sector SPDR,5y,15.6,27.13,-33.56,55.26,1.41,,1255
-XLP,Consumer Staples Select Sector SPDR,full,6.96,15.26,-35.89,52.01,0.52,,7028
-XLP,Consumer Staples Select Sector SPDR,5y,8.12,14.05,-16.3,51.67,0.34,,1255
-XLRE,Real Estate Select Sector SPDR,full,6.91,20.14,-38.82,52.93,0.77,,2803
-XLRE,Real Estate Select Sector SPDR,5y,2.0,19.22,-34.11,50.72,0.68,,1255
-XLU,Utilities Select Sector SPDR,full,7.54,19.2,-52.27,53.12,0.6,,7028
-XLU,Utilities Select Sector SPDR,5y,9.14,17.38,-25.26,53.19,0.43,,1255
-XLV,Health Care Select Sector SPDR,full,8.91,17.87,-39.17,52.06,0.71,,7028
-XLV,Health Care Select Sector SPDR,5y,8.66,15.52,-17.11,50.56,0.52,,1255
-XLY,Consumer Discretionary Select Sector SPDR,full,9.61,22.66,-59.05,52.84,1.01,,7028
-XLY,Consumer Discretionary Select Sector SPDR,5y,4.75,24.35,-39.44,52.23,1.21,,1255
-XME,SPDR S&P Metals & Mining ETF,full,4.76,38.29,-85.94,51.23,1.39,,5143
-XME,SPDR S&P Metals & Mining ETF,5y,18.7,33.27,-39.46,53.19,1.22,,1255
-XOP,SPDR S&P Oil & Gas Exploration ETF,full,2.58,39.81,-90.27,51.81,1.31,,5143
-XOP,SPDR S&P Oil & Gas Exploration ETF,5y,16.13,32.72,-34.98,54.94,0.77,,1255
-XRT,SPDR S&P Retail ETF,full,9.35,26.85,-65.82,51.5,1.04,,5143
-XRT,SPDR S&P Retail ETF,5y,1.07,26.88,-39.01,48.56,1.08,,1255
+ARKG,ARK Genomic Revolution ETF,full,7.76,40.21,-83.59,51.92,1.43,,3040
+ARKG,ARK Genomic Revolution ETF,5y,-4.56,47.8,-71.65,48.41,1.78,,1255
+ARKK,ARK Innovation ETF,full,12.28,38.48,-80.91,53.14,1.58,,3040
+ARKK,ARK Innovation ETF,5y,-4.1,47.31,-71.05,49.52,2.08,,1255
+ARKX,ARK Space Exploration & Innovation ETF,full,6.23,28.32,-43.61,49.68,1.31,,1428
+ARKX,ARK Space Exploration & Innovation ETF,5y,8.89,29.56,-38.47,50.32,1.32,,1255
+BLOK,Amplify Blockchain ETF,full,12.61,39.34,-73.33,52.56,1.39,,2227
+BLOK,Amplify Blockchain ETF,5y,2.68,42.76,-67.49,50.72,1.79,,1255
+BOTZ,Global X Robotics & AI ETF,full,8.11,26.08,-55.54,52.14,1.24,,2571
+BOTZ,Global X Robotics & AI ETF,5y,-2.14,27.85,-52.47,50.08,1.38,,1255
+BSKT-CRYPTO,Junk crypto basket (equal-weight),full,17.24,94.38,-94.44,47.26,2.12,,2242
+BSKT-CRYPTO,Junk crypto basket (equal-weight),5y,9.74,86.34,-88.96,48.72,2.78,,1255
+BSKT-PQC-HW,PQC Hardware Basket (equal-weight),full,16.04,49.01,-49.67,53.29,2.19,,853
+BSKT-PQC-HW,PQC Hardware Basket (equal-weight),5y,16.04,49.01,-49.67,53.29,2.19,,853
+BSKT-QUANTUM,Junk quantum basket (equal-weight),full,35.57,104.18,-93.0,46.34,2.43,,1298
+BSKT-QUANTUM,Junk quantum basket (equal-weight),5y,27.18,103.66,-90.16,46.17,2.41,,1255
+BSKT-RARE,Junk rare-earth basket (equal-weight),full,16.36,63.9,-94.35,48.57,1.42,,4255
+BSKT-RARE,Junk rare-earth basket (equal-weight),5y,9.68,51.46,-63.93,50.08,1.47,,1255
+BSKT-SPACE,Junk space basket (equal-weight),full,12.85,74.88,-79.0,48.84,2.01,,1422
+BSKT-SPACE,Junk space basket (equal-weight),5y,16.99,74.14,-76.56,48.88,2.09,,1255
+GDX,VanEck Gold Miners ETF,full,4.7,41.52,-80.57,49.94,0.6,,5167
+GDX,VanEck Gold Miners ETF,5y,23.14,39.17,-46.51,51.52,0.76,,1255
+HACK,ETFMG Prime Cyber Security ETF,full,15.84,24.35,-42.68,54.21,1.03,,3032
+HACK,ETFMG Prime Cyber Security ETF,5y,19.31,26.95,-33.13,54.07,1.09,,1255
+ICLN,iShares Global Clean Energy ETF,full,-4.6,32.51,-87.19,49.17,1.17,,4640
+ICLN,iShares Global Clean Energy ETF,5y,-5.58,28.32,-53.79,47.61,0.95,,1255
+IYT,iShares Transportation Average ETF,full,9.49,23.74,-60.39,52.76,1.04,,5767
+IYT,iShares Transportation Average ETF,5y,6.41,22.53,-29.15,50.96,0.98,,1255
+KRE,SPDR S&P Regional Banking ETF,full,4.14,33.18,-68.54,50.68,1.25,,5145
+KRE,SPDR S&P Regional Banking ETF,5y,2.1,29.22,-52.69,48.48,1.0,,1255
+LIT,Global X Lithium & Battery Tech ETF,full,4.88,28.55,-65.91,50.73,1.14,,4117
+LIT,Global X Lithium & Battery Tech ETF,5y,-7.61,31.76,-64.3,48.88,1.06,,1255
+QTUM,Defiance Quantum ETF,full,23.69,28.45,-38.45,53.91,1.23,,2073
+QTUM,Defiance Quantum ETF,5y,21.03,29.51,-38.09,53.03,1.39,,1255
+REMX,VanEck Rare Earth/Strategic Metals ETF,full,-6.68,34.95,-90.21,48.47,1.24,,4049
+REMX,VanEck Rare Earth/Strategic Metals ETF,5y,-13.74,40.66,-73.34,47.53,1.28,,1255
+SMH,VanEck Semiconductor ETF,full,9.55,35.37,-85.92,51.79,1.38,,6665
+SMH,VanEck Semiconductor ETF,5y,26.28,38.82,-45.3,53.35,1.81,,1255
+TAN,Invesco Solar ETF,full,-8.15,44.49,-95.29,49.54,1.44,,4690
+TAN,Invesco Solar ETF,5y,-13.59,40.41,-70.95,46.73,1.23,,1255
+UFO,Procure Space ETF,full,7.98,31.4,-50.33,50.36,1.12,,1923
+UFO,Procure Space ETF,5y,10.61,31.83,-47.03,49.6,1.2,,1255
+URA,Global X Uranium ETF,full,-4.6,36.93,-93.54,47.92,1.18,,4043
+URA,Global X Uranium ETF,5y,9.69,43.2,-56.66,51.52,1.38,,1255
+XBI,SPDR S&P Biotech ETF,full,12.01,30.64,-63.89,52.09,1.02,,5240
+XBI,SPDR S&P Biotech ETF,5y,8.63,32.84,-46.87,52.31,1.14,,1255
+XLB,Materials Select Sector SPDR,full,8.27,23.51,-59.82,52.08,0.95,,7030
+XLB,Materials Select Sector SPDR,5y,6.21,19.29,-24.72,51.36,0.84,,1255
+XLC,Communication Services Select Sector SPDR,full,10.68,22.15,-46.65,54.14,0.98,,2127
+XLC,Communication Services Select Sector SPDR,5y,8.93,21.27,-42.02,53.27,0.99,,1255
+XLE,Energy Select Sector SPDR,full,8.99,28.54,-71.26,52.1,0.95,,7030
+XLE,Energy Select Sector SPDR,5y,22.13,25.51,-26.04,55.34,0.53,,1255
+XLF,Financial Select Sector SPDR,full,6.01,28.15,-82.69,51.37,1.2,,7030
+XLF,Financial Select Sector SPDR,5y,10.15,18.33,-25.81,51.99,0.82,,1255
+XLI,Industrial Select Sector SPDR,full,9.3,21.07,-62.26,53.41,0.96,,7030
+XLI,Industrial Select Sector SPDR,5y,12.69,17.92,-21.64,53.03,0.87,,1255
+XLK,Technology Select Sector SPDR,full,9.92,26.17,-82.05,53.96,1.18,,7030
+XLK,Technology Select Sector SPDR,5y,16.0,27.13,-33.56,55.26,1.41,,1255
+XLP,Consumer Staples Select Sector SPDR,full,7.01,15.26,-35.89,52.03,0.52,,7030
+XLP,Consumer Staples Select Sector SPDR,5y,7.9,14.04,-16.3,51.67,0.34,,1255
+XLRE,Real Estate Select Sector SPDR,full,6.98,20.14,-38.82,52.96,0.77,,2805
+XLRE,Real Estate Select Sector SPDR,5y,1.7,19.18,-34.11,50.8,0.68,,1255
+XLU,Utilities Select Sector SPDR,full,7.61,19.19,-52.27,53.14,0.6,,7030
+XLU,Utilities Select Sector SPDR,5y,9.02,17.38,-25.26,53.19,0.43,,1255
+XLV,Health Care Select Sector SPDR,full,8.94,17.87,-39.17,52.06,0.71,,7030
+XLV,Health Care Select Sector SPDR,5y,8.72,15.54,-17.11,50.48,0.52,,1255
+XLY,Consumer Discretionary Select Sector SPDR,full,9.59,22.66,-59.05,52.82,1.01,,7030
+XLY,Consumer Discretionary Select Sector SPDR,5y,4.76,24.32,-39.44,52.15,1.21,,1255
+XME,SPDR S&P Metals & Mining ETF,full,4.78,38.28,-85.94,51.22,1.39,,5145
+XME,SPDR S&P Metals & Mining ETF,5y,18.43,33.25,-39.46,53.19,1.22,,1255
+XOP,SPDR S&P Oil & Gas Exploration ETF,full,2.49,39.8,-90.27,51.81,1.31,,5145
+XOP,SPDR S&P Oil & Gas Exploration ETF,5y,15.32,32.7,-34.98,54.94,0.77,,1255
+XRT,SPDR S&P Retail ETF,full,9.26,26.85,-65.82,51.48,1.04,,5145
+XRT,SPDR S&P Retail ETF,5y,0.7,26.86,-39.01,48.48,1.08,,1255

@@ -1,330 +1,339 @@
 {
-  "asof": "20261201",
-  "n_themes": 36,
+  "asof": "20261203",
+  "n_themes": 37,
   "rows": [
     {
       "theme_code": "BSKT-QUANTUM",
       "theme_name": "Junk quantum basket (equal-weight)",
       "group": "垃圾动量",
-      "ret_1d_pct": 7.76,
+      "ret_1d_pct": 15.44,
       "rank": 1,
       "triggered": true,
-      "volume": 73560500
+      "volume": 228524200
     },
     {
-      "theme_code": "BSKT-CRYPTO",
-      "theme_name": "Junk crypto basket (equal-weight)",
-      "group": "垃圾动量",
-      "ret_1d_pct": 7.56,
+      "theme_code": "BSKT-PQC-HW",
+      "theme_name": "PQC Hardware Basket (equal-weight)",
+      "group": "后量子硬件",
+      "ret_1d_pct": 10.01,
       "rank": 2,
       "triggered": true,
-      "volume": 351140700
-    },
-    {
-      "theme_code": "BSKT-RARE",
-      "theme_name": "Junk rare-earth basket (equal-weight)",
-      "group": "垃圾动量",
-      "ret_1d_pct": 6.1,
-      "rank": 3,
-      "triggered": true,
-      "volume": 19279700
-    },
-    {
-      "theme_code": "REMX",
-      "theme_name": "VanEck Rare Earth/Strategic Metals ETF",
-      "group": "稀土与关键金属",
-      "ret_1d_pct": 4.53,
-      "rank": 4,
-      "triggered": false,
-      "volume": 952700
-    },
-    {
-      "theme_code": "TAN",
-      "theme_name": "Invesco Solar ETF",
-      "group": "能源转型",
-      "ret_1d_pct": 4.25,
-      "rank": 5,
-      "triggered": false,
-      "volume": 1638000
-    },
-    {
-      "theme_code": "SMH",
-      "theme_name": "VanEck Semiconductor ETF",
-      "group": "半导体",
-      "ret_1d_pct": 3.99,
-      "rank": 6,
-      "triggered": false,
-      "volume": 9533000
-    },
-    {
-      "theme_code": "BSKT-SPACE",
-      "theme_name": "Junk space basket (equal-weight)",
-      "group": "垃圾动量",
-      "ret_1d_pct": 3.83,
-      "rank": 7,
-      "triggered": false,
-      "volume": 51967600
-    },
-    {
-      "theme_code": "BLOK",
-      "theme_name": "Amplify Blockchain ETF",
-      "group": "加密与区块链",
-      "ret_1d_pct": 3.72,
-      "rank": 8,
-      "triggered": false,
-      "volume": 143900
-    },
-    {
-      "theme_code": "ICLN",
-      "theme_name": "iShares Global Clean Energy ETF",
-      "group": "能源转型",
-      "ret_1d_pct": 3.36,
-      "rank": 9,
-      "triggered": false,
-      "volume": 3576800
-    },
-    {
-      "theme_code": "ARKK",
-      "theme_name": "ARK Innovation ETF",
-      "group": "创新成长",
-      "ret_1d_pct": 3.27,
-      "rank": 10,
-      "triggered": false,
-      "volume": 4699100
-    },
-    {
-      "theme_code": "QTUM",
-      "theme_name": "Defiance Quantum ETF",
-      "group": "量子计算",
-      "ret_1d_pct": 2.97,
-      "rank": 11,
-      "triggered": false,
-      "volume": 284700
-    },
-    {
-      "theme_code": "ARKX",
-      "theme_name": "ARK Space Exploration & Innovation ETF",
-      "group": "商业航天",
-      "ret_1d_pct": 2.28,
-      "rank": 12,
-      "triggered": false,
-      "volume": 434100
-    },
-    {
-      "theme_code": "XLK",
-      "theme_name": "Technology Select Sector SPDR",
-      "group": "基准对照",
-      "ret_1d_pct": 2.28,
-      "rank": 13,
-      "triggered": false,
-      "volume": 14427300
-    },
-    {
-      "theme_code": "URA",
-      "theme_name": "Global X Uranium ETF",
-      "group": "能源转型",
-      "ret_1d_pct": 2.18,
-      "rank": 14,
-      "triggered": false,
-      "volume": 4019600
-    },
-    {
-      "theme_code": "XME",
-      "theme_name": "SPDR S&P Metals & Mining ETF",
-      "group": "稀土与关键金属",
-      "ret_1d_pct": 2.01,
-      "rank": 15,
-      "triggered": false,
-      "volume": 1711200
-    },
-    {
-      "theme_code": "XOP",
-      "theme_name": "SPDR S&P Oil & Gas Exploration ETF",
-      "group": "传统能源",
-      "ret_1d_pct": 1.86,
-      "rank": 16,
-      "triggered": false,
-      "volume": 2800600
-    },
-    {
-      "theme_code": "XLI",
-      "theme_name": "Industrial Select Sector SPDR",
-      "group": "基准对照",
-      "ret_1d_pct": 1.84,
-      "rank": 17,
-      "triggered": false,
-      "volume": 8368100
-    },
-    {
-      "theme_code": "ARKG",
-      "theme_name": "ARK Genomic Revolution ETF",
-      "group": "生物科技",
-      "ret_1d_pct": 1.77,
-      "rank": 18,
-      "triggered": false,
-      "volume": 3581500
-    },
-    {
-      "theme_code": "UFO",
-      "theme_name": "Procure Space ETF",
-      "group": "商业航天",
-      "ret_1d_pct": 1.72,
-      "rank": 19,
-      "triggered": false,
-      "volume": 130500
-    },
-    {
-      "theme_code": "XLC",
-      "theme_name": "Communication Services Select Sector SPDR",
-      "group": "基准对照",
-      "ret_1d_pct": 1.49,
-      "rank": 20,
-      "triggered": false,
-      "volume": 7914600
-    },
-    {
-      "theme_code": "XLE",
-      "theme_name": "Energy Select Sector SPDR",
-      "group": "基准对照",
-      "ret_1d_pct": 1.4,
-      "rank": 21,
-      "triggered": false,
-      "volume": 26788900
-    },
-    {
-      "theme_code": "IYT",
-      "theme_name": "iShares Transportation Average ETF",
-      "group": "运输",
-      "ret_1d_pct": 1.38,
-      "rank": 22,
-      "triggered": false,
-      "volume": 522700
-    },
-    {
-      "theme_code": "LIT",
-      "theme_name": "Global X Lithium & Battery Tech ETF",
-      "group": "稀土与关键金属",
-      "ret_1d_pct": 1.16,
-      "rank": 23,
-      "triggered": false,
-      "volume": 169600
-    },
-    {
-      "theme_code": "XLY",
-      "theme_name": "Consumer Discretionary Select Sector SPDR",
-      "group": "基准对照",
-      "ret_1d_pct": 0.93,
-      "rank": 24,
-      "triggered": false,
-      "volume": 14367900
-    },
-    {
-      "theme_code": "XLU",
-      "theme_name": "Utilities Select Sector SPDR",
-      "group": "基准对照",
-      "ret_1d_pct": 0.76,
-      "rank": 25,
-      "triggered": false,
-      "volume": 17710700
-    },
-    {
-      "theme_code": "BOTZ",
-      "theme_name": "Global X Robotics & AI ETF",
-      "group": "机器人",
-      "ret_1d_pct": 0.19,
-      "rank": 26,
-      "triggered": false,
-      "volume": 1050000
-    },
-    {
-      "theme_code": "GDX",
-      "theme_name": "VanEck Gold Miners ETF",
-      "group": "贵金属",
-      "ret_1d_pct": 0.19,
-      "rank": 27,
-      "triggered": false,
-      "volume": 14799400
-    },
-    {
-      "theme_code": "XBI",
-      "theme_name": "SPDR S&P Biotech ETF",
-      "group": "生物科技",
-      "ret_1d_pct": 0.06,
-      "rank": 28,
-      "triggered": false,
-      "volume": 6989500
-    },
-    {
-      "theme_code": "XLF",
-      "theme_name": "Financial Select Sector SPDR",
-      "group": "基准对照",
-      "ret_1d_pct": -0.05,
-      "rank": 29,
-      "triggered": false,
-      "volume": 27214800
-    },
-    {
-      "theme_code": "XLB",
-      "theme_name": "Materials Select Sector SPDR",
-      "group": "基准对照",
-      "ret_1d_pct": -0.27,
-      "rank": 30,
-      "triggered": false,
-      "volume": 11121800
-    },
-    {
-      "theme_code": "XLRE",
-      "theme_name": "Real Estate Select Sector SPDR",
-      "group": "基准对照",
-      "ret_1d_pct": -0.3,
-      "rank": 31,
-      "triggered": false,
-      "volume": 10558800
+      "volume": 231698800
     },
     {
       "theme_code": "HACK",
       "theme_name": "ETFMG Prime Cyber Security ETF",
       "group": "网络安全",
-      "ret_1d_pct": -0.63,
-      "rank": 32,
-      "triggered": false,
-      "volume": 551100
+      "ret_1d_pct": 9.84,
+      "rank": 3,
+      "triggered": true,
+      "volume": 1475600
     },
     {
-      "theme_code": "KRE",
-      "theme_name": "SPDR S&P Regional Banking ETF",
-      "group": "金融",
-      "ret_1d_pct": -0.76,
-      "rank": 33,
+      "theme_code": "QTUM",
+      "theme_name": "Defiance Quantum ETF",
+      "group": "量子计算",
+      "ret_1d_pct": 4.66,
+      "rank": 4,
       "triggered": false,
-      "volume": 18980100
+      "volume": 697700
+    },
+    {
+      "theme_code": "SMH",
+      "theme_name": "VanEck Semiconductor ETF",
+      "group": "半导体",
+      "ret_1d_pct": 3.02,
+      "rank": 5,
+      "triggered": false,
+      "volume": 8322800
+    },
+    {
+      "theme_code": "BSKT-SPACE",
+      "theme_name": "Junk space basket (equal-weight)",
+      "group": "垃圾动量",
+      "ret_1d_pct": 2.33,
+      "rank": 6,
+      "triggered": false,
+      "volume": 42546600
+    },
+    {
+      "theme_code": "URA",
+      "theme_name": "Global X Uranium ETF",
+      "group": "能源转型",
+      "ret_1d_pct": 2.05,
+      "rank": 7,
+      "triggered": false,
+      "volume": 3757200
+    },
+    {
+      "theme_code": "GDX",
+      "theme_name": "VanEck Gold Miners ETF",
+      "group": "贵金属",
+      "ret_1d_pct": 1.87,
+      "rank": 8,
+      "triggered": false,
+      "volume": 27868600
+    },
+    {
+      "theme_code": "XLK",
+      "theme_name": "Technology Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d_pct": 1.84,
+      "rank": 9,
+      "triggered": false,
+      "volume": 12845400
+    },
+    {
+      "theme_code": "TAN",
+      "theme_name": "Invesco Solar ETF",
+      "group": "能源转型",
+      "ret_1d_pct": 1.78,
+      "rank": 10,
+      "triggered": false,
+      "volume": 403700
+    },
+    {
+      "theme_code": "LIT",
+      "theme_name": "Global X Lithium & Battery Tech ETF",
+      "group": "稀土与关键金属",
+      "ret_1d_pct": 1.57,
+      "rank": 11,
+      "triggered": false,
+      "volume": 110300
+    },
+    {
+      "theme_code": "ARKX",
+      "theme_name": "ARK Space Exploration & Innovation ETF",
+      "group": "商业航天",
+      "ret_1d_pct": 1.24,
+      "rank": 12,
+      "triggered": false,
+      "volume": 403000
+    },
+    {
+      "theme_code": "XLB",
+      "theme_name": "Materials Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d_pct": 1.24,
+      "rank": 13,
+      "triggered": false,
+      "volume": 11380500
+    },
+    {
+      "theme_code": "BOTZ",
+      "theme_name": "Global X Robotics & AI ETF",
+      "group": "机器人",
+      "ret_1d_pct": 0.87,
+      "rank": 14,
+      "triggered": false,
+      "volume": 2109200
+    },
+    {
+      "theme_code": "UFO",
+      "theme_name": "Procure Space ETF",
+      "group": "商业航天",
+      "ret_1d_pct": 0.87,
+      "rank": 15,
+      "triggered": false,
+      "volume": 71600
+    },
+    {
+      "theme_code": "XLI",
+      "theme_name": "Industrial Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d_pct": 0.83,
+      "rank": 16,
+      "triggered": false,
+      "volume": 8327000
+    },
+    {
+      "theme_code": "REMX",
+      "theme_name": "VanEck Rare Earth/Strategic Metals ETF",
+      "group": "稀土与关键金属",
+      "ret_1d_pct": 0.8,
+      "rank": 17,
+      "triggered": false,
+      "volume": 782700
+    },
+    {
+      "theme_code": "XME",
+      "theme_name": "SPDR S&P Metals & Mining ETF",
+      "group": "稀土与关键金属",
+      "ret_1d_pct": 0.65,
+      "rank": 18,
+      "triggered": false,
+      "volume": 1214800
+    },
+    {
+      "theme_code": "ICLN",
+      "theme_name": "iShares Global Clean Energy ETF",
+      "group": "能源转型",
+      "ret_1d_pct": 0.46,
+      "rank": 19,
+      "triggered": false,
+      "volume": 3336700
+    },
+    {
+      "theme_code": "IYT",
+      "theme_name": "iShares Transportation Average ETF",
+      "group": "运输",
+      "ret_1d_pct": 0.38,
+      "rank": 20,
+      "triggered": false,
+      "volume": 444700
+    },
+    {
+      "theme_code": "XLU",
+      "theme_name": "Utilities Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d_pct": 0.34,
+      "rank": 21,
+      "triggered": false,
+      "volume": 23435700
+    },
+    {
+      "theme_code": "XLRE",
+      "theme_name": "Real Estate Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d_pct": 0.23,
+      "rank": 22,
+      "triggered": false,
+      "volume": 5947100
+    },
+    {
+      "theme_code": "XBI",
+      "theme_name": "SPDR S&P Biotech ETF",
+      "group": "生物科技",
+      "ret_1d_pct": 0.2,
+      "rank": 23,
+      "triggered": false,
+      "volume": 4572100
     },
     {
       "theme_code": "XLP",
       "theme_name": "Consumer Staples Select Sector SPDR",
       "group": "基准对照",
-      "ret_1d_pct": -0.76,
-      "rank": 34,
+      "ret_1d_pct": 0.03,
+      "rank": 24,
       "triggered": false,
-      "volume": 21696500
+      "volume": 16376100
     },
     {
-      "theme_code": "XRT",
-      "theme_name": "SPDR S&P Retail ETF",
-      "group": "消费与零售",
-      "ret_1d_pct": -0.77,
-      "rank": 35,
+      "theme_code": "BSKT-RARE",
+      "theme_name": "Junk rare-earth basket (equal-weight)",
+      "group": "垃圾动量",
+      "ret_1d_pct": 0.02,
+      "rank": 25,
       "triggered": false,
-      "volume": 3491400
+      "volume": 15376300
+    },
+    {
+      "theme_code": "ARKK",
+      "theme_name": "ARK Innovation ETF",
+      "group": "创新成长",
+      "ret_1d_pct": -0.24,
+      "rank": 26,
+      "triggered": false,
+      "volume": 3041100
+    },
+    {
+      "theme_code": "XLY",
+      "theme_name": "Consumer Discretionary Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d_pct": -0.49,
+      "rank": 27,
+      "triggered": false,
+      "volume": 6236900
+    },
+    {
+      "theme_code": "ARKG",
+      "theme_name": "ARK Genomic Revolution ETF",
+      "group": "生物科技",
+      "ret_1d_pct": -0.58,
+      "rank": 28,
+      "triggered": false,
+      "volume": 2297600
     },
     {
       "theme_code": "XLV",
       "theme_name": "Health Care Select Sector SPDR",
       "group": "基准对照",
-      "ret_1d_pct": -1.37,
+      "ret_1d_pct": -0.72,
+      "rank": 29,
+      "triggered": false,
+      "volume": 10808300
+    },
+    {
+      "theme_code": "XRT",
+      "theme_name": "SPDR S&P Retail ETF",
+      "group": "消费与零售",
+      "ret_1d_pct": -1.06,
+      "rank": 30,
+      "triggered": false,
+      "volume": 6516700
+    },
+    {
+      "theme_code": "XLF",
+      "theme_name": "Financial Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d_pct": -1.07,
+      "rank": 31,
+      "triggered": false,
+      "volume": 38697200
+    },
+    {
+      "theme_code": "XLE",
+      "theme_name": "Energy Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d_pct": -1.27,
+      "rank": 32,
+      "triggered": false,
+      "volume": 22509000
+    },
+    {
+      "theme_code": "XLC",
+      "theme_name": "Communication Services Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d_pct": -1.75,
+      "rank": 33,
+      "triggered": false,
+      "volume": 4186300
+    },
+    {
+      "theme_code": "KRE",
+      "theme_name": "SPDR S&P Regional Banking ETF",
+      "group": "金融",
+      "ret_1d_pct": -2.09,
+      "rank": 34,
+      "triggered": false,
+      "volume": 47815700
+    },
+    {
+      "theme_code": "XOP",
+      "theme_name": "SPDR S&P Oil & Gas Exploration ETF",
+      "group": "传统能源",
+      "ret_1d_pct": -2.11,
+      "rank": 35,
+      "triggered": false,
+      "volume": 2441400
+    },
+    {
+      "theme_code": "BLOK",
+      "theme_name": "Amplify Blockchain ETF",
+      "group": "加密与区块链",
+      "ret_1d_pct": -2.88,
       "rank": 36,
       "triggered": false,
-      "volume": 15048600
+      "volume": 266000
+    },
+    {
+      "theme_code": "BSKT-CRYPTO",
+      "theme_name": "Junk crypto basket (equal-weight)",
+      "group": "垃圾动量",
+      "ret_1d_pct": -4.53,
+      "rank": 37,
+      "triggered": false,
+      "volume": 403024600
     }
   ]
 }

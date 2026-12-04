@@ -1,65 +1,65 @@
 {
-  "version": "v1.0.0",
-  "generated_at_cst": "2026-12-03 10:04:04 CST",
+  "version": "v1.1.1",
+  "generated_at_cst": "2026-12-04 21:49:31 CST",
   "data_asof": "20261127",
-  "panel_asof": "20261201",
-  "panel_rows": 161639,
-  "panel_themes": 36,
+  "panel_asof": "20261203",
+  "panel_rows": 162564,
+  "panel_themes": 37,
   "files": [
     {
       "name": "triggers.csv",
-      "bytes": 119532,
-      "sha256": "3f4ff41fb81e1adcfef5b2a722b53d646536eeb7daa1196d8de9e801aefb8728",
-      "rows": 1582
+      "bytes": 121663,
+      "sha256": "9c40cdb102d13e9570cdd03eef1d9362dded00ca3050e37fe0ed3ec4dfd4a18d",
+      "rows": 1606
     },
     {
       "name": "outcomes.csv",
-      "bytes": 119415,
-      "sha256": "c558f35f6325b0eb93b734ef868414a4d70a699fd95a215f0386d1f8e0fd6bf0",
-      "rows": 1582
+      "bytes": 121360,
+      "sha256": "919a6eb264b4b1a703d3e7acc51145249dbe392a1f1d10ddb369f71aa5a13f77",
+      "rows": 1606
     },
     {
       "name": "theme_library.csv",
-      "bytes": 7865,
-      "sha256": "68489918d1f0d790a691532bd7f0d3309bd6873d8b3d077208163aff108bb4c6",
-      "rows": 36
+      "bytes": 8527,
+      "sha256": "fdd74bd49ef6e85f1a9adfa51220cc783bd427b9e291dc52d86a4ee06f530b0d",
+      "rows": 37
     },
     {
       "name": "theme_groups.csv",
-      "bytes": 1759,
-      "sha256": "e834292afa8dbe0f15599b0c64dd158918a36bc98cc1c32510833bc748d1f23c",
-      "rows": 36
+      "bytes": 1860,
+      "sha256": "db2badeebc8242f60e1c47804d3120c0577088fc0192a2413f9fb21ec03fe992",
+      "rows": 37
     },
     {
       "name": "baskets.csv",
-      "bytes": 1611,
-      "sha256": "5ca87518b39f9c31eddfb94b3a32232b9309e96a8f6875ed3873f88584c75472",
-      "rows": 21
+      "bytes": 2279,
+      "sha256": "279761347699c1aa89d230c5f592654f2404cd20a463d5f45bd327106f90ec81",
+      "rows": 28
     },
     {
       "name": "schema.md",
-      "bytes": 15219,
-      "sha256": "72c09e5f84a93b6c87c9cc116cd8d075fb8a9c9f072091bc2a7f238c822ecfa6"
+      "bytes": 18834,
+      "sha256": "4f18b993e4e3f3519544fa9bc2a0412a9eb1988c550b0695509e1eeb3effb6c5"
     },
     {
       "name": "README_FOR_OTHER_LLMS.md",
-      "bytes": 7783,
-      "sha256": "67ffb0c6c46f81e6abecd9405b14e97289ba736e2878cb0efa2667205d94f8dc"
+      "bytes": 8563,
+      "sha256": "97adb530399cc485772165e7dec992aacba47800c4b160b7572c8ba3e5ab0acc"
     },
     {
       "name": "panel_pointer.md",
-      "bytes": 2321,
-      "sha256": "3793748b6c69306204fcd7c9e97aa2a6c3e8717bc866f12d0bb87455964db24f"
+      "bytes": 2668,
+      "sha256": "63ad387da03e21cd0b774923ed8fe78c819192bee94348c059d9bb1c09e345e8"
     },
     {
       "name": "fetch_theme_etfs.py",
-      "bytes": 5030,
-      "sha256": "82e44f345fae21a3a4b98529d397cd1ca5aabd35a42d085c330514111c5be80e"
+      "bytes": 5200,
+      "sha256": "823966208aaf019f659677d0b89f56d0d204b547980526f64ec60bb0ab1c9134"
     },
     {
       "name": "build_panel_us.py",
-      "bytes": 16646,
-      "sha256": "967aeba67a1944612027c435dfcfc7b5cbb606211dad3c84bae1edd553de0b09"
+      "bytes": 22790,
+      "sha256": "db70ec8a460f7bd46327b0be516d5e60612ba26232eee82407c8bc757858866e"
     },
     {
       "name": "monthly/2026-11.md",

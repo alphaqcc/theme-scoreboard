@@ -3,20 +3,27 @@ QUBT,quantum,2018-08-01,dataset,"Quantum Computing Inc, direct listing"
 IONQ,quantum,2021-10-01,dataset,"de-SPAC dMY III, first trade 2021-10-01"
 RGTI,quantum,2022-03-02,dataset,"de-SPAC Supernova II, first trade 2022-03-02"
 QBTS,quantum,2022-08-08,dataset,"D-Wave, de-SPAC DPCM, first trade 2022-08-08"
-UUUU,rare_earth,2006-11-24,dataset,"Energy Fuels; uranium + rare earths"
+UUUU,rare_earth,2006-11-24,dataset,Energy Fuels; uranium + rare earths
 LYSCF,rare_earth,2010-01-04,yahoo,"Lynas Rare Earths, OTC; low liquidity"
 MP,rare_earth,2020-11-18,dataset,"de-SPAC Fortress Value, first trade 2020-11-18"
-RIOT,crypto,2017-10-04,dataset,"renamed Riot Blockchain 2017-10"
-MARA,crypto,2018-01-01,dataset,"mining pivot 2017; crypto identity from 2018"
+RIOT,crypto,2017-10-04,dataset,renamed Riot Blockchain 2017-10
+MARA,crypto,2018-01-01,dataset,mining pivot 2017; crypto identity from 2018
 HUT,crypto,2018-03-08,dataset,"Hut 8 Mining, miner since inception"
-MSTR,crypto,2020-08-11,dataset,"first BTC purchase announced 2020-08-11"
-CLSK,crypto,2020-12-01,dataset,"CleanSpark mining from Dec 2020 (ATL acquisition)"
-COIN,crypto,2021-04-14,dataset,"Coinbase IPO 2021-04-14"
+MSTR,crypto,2020-08-11,dataset,first BTC purchase announced 2020-08-11
+CLSK,crypto,2020-12-01,dataset,CleanSpark mining from Dec 2020 (ATL acquisition)
+COIN,crypto,2021-04-14,dataset,Coinbase IPO 2021-04-14
 CIFR,crypto,2021-08-27,dataset,"Cipher Mining, de-SPAC Good Works, first trade 2021-08-27"
-IREN,crypto,2021-11-17,dataset,"Iris Energy IPO 2021-11-17"
+IREN,crypto,2021-11-17,dataset,Iris Energy IPO 2021-11-17
 WULF,crypto,2021-12-01,dataset,"TeraWulf, merger with IKONICS closed Dec 2021"
 SPCE,space,2019-10-28,yahoo,"Virgin Galactic, de-SPAC SCH, first trade 2019-10-28"
 ASTS,space,2021-04-07,dataset,"de-SPAC New Providence, first trade 2021-04-07"
 RKLB,space,2021-08-25,dataset,"de-SPAC Vector, first trade 2021-08-25"
 PL,space,2021-12-08,dataset,"de-SPAC dMY IV, first trade 2021-12-08"
 LUNR,space,2023-02-14,dataset,"de-SPAC Inflection Point, first trade 2023-02-14"
+LSCC,pqc_hw,2023-07-12,dataset,"Lattice Mach-N2 secure control FPGA, CNSA 2.0 PQC suite"
+RMBS,pqc_hw,2023-07-12,dataset,Rambus Quantum Safe Root of Trust IP (announced 2023-07-12)
+MCHP,pqc_hw,2023-07-12,dataset,"Microchip MEC175xB embedded controller, CNSA 2.0 PQC"
+NXPI,pqc_hw,2023-07-12,dataset,NXP MCX / i.MX EdgeLock PQC root of trust
+STM,pqc_hw,2023-07-12,dataset,STMicroelectronics X-CUBE-PQC / ST54M PQC accelerator
+IFNNY,pqc_hw,2023-07-12,yahoo,"Infineon ADR (OTC); AURIX / OPTIGA TPM PQC; Yahoo only, not in dataset"
+LAES,pqc_hw,2023-07-12,yahoo,"SEALSQ QS7001 PQC secure element; Yahoo only, not in dataset; small-cap, see schema hijack note"

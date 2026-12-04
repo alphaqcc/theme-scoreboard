@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-01",
-  "n_themes": 36,
+  "asof": "2026-12-03",
+  "n_themes": 37,
   "coverage": {
     "themes_with_short_float_pct": 6,
     "themes_with_si_absolute_only": 3,
-    "themes_with_no_short_data": 27,
+    "themes_with_no_short_data": 28,
     "history_start": "2025-12-15",
     "latest_settlement_date": "2026-11-13",
     "prev_settlement_date": "2026-10-15",
@@ -585,6 +585,22 @@
       "n_members": 1,
       "source": "none",
       "coverage_note": "Nasdaq API returns no short-interest rows for this ETF (only Nasdaq-listed ETFs are covered; NYSE Arca-listed ETFs return 'Short interest is not available'); stockanalysis ETF pages publish no short interest",
+      "short_interest_m": NaN,
+      "days_to_cover": NaN
+    },
+    {
+      "theme_code": "BSKT-PQC-HW",
+      "theme_name": "PQC Hardware Basket (equal-weight)",
+      "kind": "theme_basket",
+      "short_float_pct": NaN,
+      "short_float_1m_pct": NaN,
+      "change_pp": NaN,
+      "latest_settlement_date": null,
+      "prev_settlement_date": null,
+      "n_covered": 0,
+      "n_members": 7,
+      "source": "none",
+      "coverage_note": "LSCC: no short-interest data in attention files; RMBS: no short-interest data in attention files; MCHP: no short-interest data in attention files; NXPI: no short-interest data in attention files; STM: no short-interest data in attention files; IFNNY: no short-interest data in attention files; LAES: no short-interest data in attention files",
       "short_interest_m": NaN,
       "days_to_cover": NaN
     }
