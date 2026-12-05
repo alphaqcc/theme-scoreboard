@@ -1,11 +1,13 @@
 {
-  "generated_at_cst": "2026-12-04 21:49:30 CST",
-  "data_asof": "20261127",
+  "generated_at_cst": "2026-12-05 21:44:30 CST",
+  "data_asof": "20261204",
   "panel_asof": "20261204",
-  "panel_rows": 701349,
+  "last_trigger_date": "20261127",
+  "panel_rows": 702484,
+  "panel_concepts": 385,
   "counts": {
-    "triggers_total": 4723,
-    "scored_total": 4723,
+    "triggers_total": 4721,
+    "scored_total": 4721,
     "pending_total": 0
   },
   "latest_trigger_date": "20261127",
@@ -102,10 +104,10 @@
     }
   ],
   "recent_30d": {
-    "n_triggers": 419,
-    "n_scored": 419,
-    "mean_excess5_pct": 1.03,
-    "win_rate_excess5_pct": 62.5
+    "n_triggers": 371,
+    "n_scored": 371,
+    "mean_excess5_pct": 1.15,
+    "win_rate_excess5_pct": 64.7
   },
   "latest_monthly": {
     "month": "2026-11",
@@ -122,8 +124,22 @@
     "20240927"
   ],
   "feature_coverage": {
-    "limit_up_count / main_net_inflow / leader / has_real_catalyst": "from 2026-12-03 only; empty before",
-    "turnover_amt": "from panel amount, from 2026-12-03 only"
+    "main_net_inflow": {
+      "first_filled": null,
+      "n_filled": 0
+    },
+    "leader": {
+      "first_filled": null,
+      "n_filled": 0
+    },
+    "has_real_catalyst": {
+      "first_filled": "20261123",
+      "n_filled": 318
+    },
+    "turnover_amt": {
+      "first_filled": null,
+      "n_filled": 0
+    }
   },
   "disclaimer": "记录与评分，不构成买卖建议。公开链接为静态快照，可能滞后；最新数据以工作区数据包为准。"
 }

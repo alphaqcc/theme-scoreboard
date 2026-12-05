@@ -1,27 +1,28 @@
 {
-  "version": "v1.0.1",
-  "generated_at_cst": "2026-12-04 21:49:27 CST",
-  "data_asof": "20261127",
+  "version": "v1.0.3",
+  "generated_at_cst": "2026-12-05 21:44:27 CST",
+  "data_asof": "20261204",
   "panel_asof": "20261204",
-  "panel_rows": 701349,
+  "last_trigger_date": "20261127",
+  "panel_rows": 702484,
   "panel_concepts": 385,
   "files": [
     {
       "name": "triggers.csv",
-      "bytes": 310906,
-      "sha256": "2ee5650632bf6e4cf53ef39765d09dd577bc8951d45c5e1f80e01f164935dcb9",
-      "rows": 4723
+      "bytes": 322994,
+      "sha256": "8c4db0a62c2a3980c3556b75bccbb850f6f999cdcdf3334da71847611118f3fb",
+      "rows": 4721
     },
     {
       "name": "outcomes.csv",
-      "bytes": 355611,
-      "sha256": "a90f707390f6c50e9b36aec77f5f5150ba0325aeac6105adbd37a250dc7667c4",
-      "rows": 4723
+      "bytes": 355448,
+      "sha256": "b43ed5eb144ac521294fd8ec34a18ead87ace2136079da52b1e08614e5cd7c2c",
+      "rows": 4721
     },
     {
       "name": "theme_library.csv",
-      "bytes": 141711,
-      "sha256": "c6e389873fb06956e41cf6406bdafe77f8479598e1c3eff6b83f962ddddd0c6f",
+      "bytes": 141709,
+      "sha256": "ebc9fa9e1ad6ba28889c0e279c077f3bd85bf3e7317f034ef49cb4075a70b83f",
       "rows": 436
     },
     {
@@ -32,8 +33,8 @@
     },
     {
       "name": "schema.md",
-      "bytes": 7796,
-      "sha256": "76a9adb38c34209216d4b2b54dc4a592e6ef650e80d71472038b6da44ef261e4"
+      "bytes": 9891,
+      "sha256": "0f8a469e6556f263cfdb759504a9eaf8e8af9e02f542bc662ec307fa0702a618"
     },
     {
       "name": "README_FOR_OTHER_LLMS.md",
@@ -47,13 +48,13 @@
     },
     {
       "name": "download_ths_years.py",
-      "bytes": 3375,
-      "sha256": "4e7690e6a6e42d552bf762674fae41dcdbebb899521208d842706bbcadebc462"
+      "bytes": 3613,
+      "sha256": "8312219ed37a3f027113ae5d42e35bbebd7e8ed8015b253a4e00ff800bf3f1d1"
     },
     {
       "name": "parse_ths_panel.py",
-      "bytes": 3752,
-      "sha256": "878479bef722a0084ad051c86050e6c0d0eb1fc6b71d8c47fb3715318c90ec0e"
+      "bytes": 6969,
+      "sha256": "1cecd733b851612b482d2d27abd1238df45cea693d7c54d9b2ae13baf3230cad"
     },
     {
       "name": "monthly/2026-11.md",
@@ -61,5 +62,5 @@
       "sha256": "a33f7f721ca89e22ec5441af27025af9e4cc0513b507f25d3b0fa67842756674"
     }
   ],
-  "notes": "data_asof = latest trigger_date in triggers.csv; panel_asof = latest date in ths_concept_panel.csv. Version bumps patch on trigger/outcome content change; schema changes bump major/minor by hand."
+  "notes": "data_asof = panel_asof = latest date in ths_concept_panel.csv (行情截至); last_trigger_date = latest trigger_date in triggers.csv (最近一次触发; v1 called this data_asof). Version bumps patch on trigger/outcome content change; schema changes bump major/minor by hand."
 }

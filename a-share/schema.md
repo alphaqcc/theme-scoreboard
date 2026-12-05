@@ -113,3 +113,19 @@ major/minor 手动升级并在此文件记录。
 供静态空间页面嵌入的紧凑 JSON：最新触发（按涨幅前 10）、最近 30 天
 评分统计、最新月度小结摘要、数据截至日、普涨日列表。每次每日脚本
 运行后刷新。
+
+## A股 `data_package/schema.md` 追加
+
+### v2 变更（2026-12-05）
+- triggers.csv 新增两列（追加在最后，旧列不变）：
+  - `recorded_at`：这一行写入账本的时间（北京时间 ISO 格式）；v2 之前的行为空。
+  - `detect_lag_sessions`：触发日到写入当晚面板最新日之间隔了几个交易日。0 = 当天就记录；>0 = 迟到补录（例如那晚该概念下载失败、次日补上）；`history_fix` = 人工确认后的历史修正。
+- 账本更新方式改为“全量重算 + 只追加最近 15 个交易日内缺的触发”；更早的差异写入 `scoreboard/reconcile_latest.csv`，不自动改。
+- `main_net_inflow`（元）、`leader`：来自当晚通过校验的同花顺资金榜快照（按概念名对代码），自快照可用之日起有值；`limit_up_count` 暂无可靠来源，保持为空。
+- `has_real_catalyst`：概念名或别名（去“概念/概念股”、括号内外）出现在当日 news/A股 文件中即为 1。
+- manifest.json / space_data.json：`data_asof` 改为等于 `panel_asof`（行情截至）；新增 `last_trigger_date`（最近一次触发，v1 的 data_asof 就是它）；`panel_concepts` 改为实际计数。
+- sections：第 1 栏 `triggered` 只认账本（含 10 日静默期），新增 `ge5_raw`（当日 ≥+5%，不管静默期）；第 8 栏 `net_inflow_latest` 单位为亿元；第 9 栏新增 `matched_alias`；`meta.json` 新增 `sections_version: 2` 及各栏统计。
+- 面板缺口：相邻两根 K 线间隔 > 20 个自然日不计收益、不计触发、窗口跨缺口留空。
+- 若执行了 `tools/reconcile_apply.py --apply`：在此记一行（日期、作废 4 条、补录 2 条、原因：回测时缺年文件造成的跨年假触发）。作废行保存在 `scoreboard/voided_triggers.csv`。
+
+- 2026-12-05 历史修正：作废 4 条（20210104/885842、20240102/885570、885757、885914），补录 2 条（20200407/885842、20230728/885570），原因：回测时缺年文件造成的跨年假触发；作废行保存在 scoreboard/voided_triggers.csv。
