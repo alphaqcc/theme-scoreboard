@@ -31,8 +31,8 @@ XLK,Technology Select Sector SPDR,基准对照,-3.76,29,False,False,False,202612
 BLOK,Amplify Blockchain ETF,加密与区块链,-4.5,30,False,False,False,20261204,373700
 BSKT-PQC-HW,PQC Hardware Basket (equal-weight),后量子硬件,-4.64,31,False,False,False,20261204,96307100
 REMX,VanEck Rare Earth/Strategic Metals ETF,稀土与关键金属,-4.78,32,False,False,False,20261204,701100
-SMH,VanEck Semiconductor ETF,半导体,-6.05,33,False,False,False,20261204,10878000
-BSKT-CRYPTO,Junk crypto basket (equal-weight),垃圾动量,-4.53,,False,False,True,20261203,403024600
-BSKT-QUANTUM,Junk quantum basket (equal-weight),垃圾动量,15.44,,False,False,True,20261203,228524200
-BSKT-RARE,Junk rare-earth basket (equal-weight),垃圾动量,0.02,,False,False,True,20261203,15376300
-BSKT-SPACE,Junk space basket (equal-weight),垃圾动量,2.33,,False,False,True,20261203,42619400
+BSKT-RARE,Junk rare-earth basket (equal-weight),垃圾动量,-5.02,33,False,False,False,20261204,20393800
+SMH,VanEck Semiconductor ETF,半导体,-6.05,34,False,False,False,20261204,10878000
+BSKT-SPACE,Junk space basket (equal-weight),垃圾动量,-6.12,35,False,False,False,20261204,45957400
+BSKT-CRYPTO,Junk crypto basket (equal-weight),垃圾动量,-9.69,36,False,False,False,20261204,352733600
+BSKT-QUANTUM,Junk quantum basket (equal-weight),垃圾动量,-10.44,37,False,False,False,20261204,170279500

@@ -128,25 +128,25 @@
       "theme_code": "BSKT-CRYPTO",
       "theme_name": "Junk crypto basket (equal-weight)",
       "window": "full",
-      "ann_ret_pct": 17.24,
-      "ann_vol_pct": 94.38,
+      "ann_ret_pct": 15.91,
+      "ann_vol_pct": 94.42,
       "max_dd_pct": -94.44,
-      "up_day_pct": 47.26,
-      "beta_vs_spy": 2.12,
+      "up_day_pct": 47.23,
+      "beta_vs_spy": 2.13,
       "avg_turnover_pct": null,
-      "n_days": 2242
+      "n_days": 2243
     },
     {
       "theme_code": "BSKT-CRYPTO",
       "theme_name": "Junk crypto basket (equal-weight)",
       "window": "5y",
-      "ann_ret_pct": 10.06,
-      "ann_vol_pct": 86.37,
+      "ann_ret_pct": 7.83,
+      "ann_vol_pct": 86.45,
       "max_dd_pct": -88.96,
-      "up_day_pct": 48.76,
-      "beta_vs_spy": 2.78,
+      "up_day_pct": 48.72,
+      "beta_vs_spy": 2.79,
       "avg_turnover_pct": null,
-      "n_days": 1254
+      "n_days": 1255
     },
     {
       "theme_code": "BSKT-PQC-HW",
@@ -176,73 +176,73 @@
       "theme_code": "BSKT-QUANTUM",
       "theme_name": "Junk quantum basket (equal-weight)",
       "window": "full",
-      "ann_ret_pct": 35.57,
-      "ann_vol_pct": 104.18,
+      "ann_ret_pct": 32.68,
+      "ann_vol_pct": 104.25,
       "max_dd_pct": -93.0,
-      "up_day_pct": 46.34,
+      "up_day_pct": 46.3,
       "beta_vs_spy": 2.43,
       "avg_turnover_pct": null,
-      "n_days": 1298
+      "n_days": 1299
     },
     {
       "theme_code": "BSKT-QUANTUM",
       "theme_name": "Junk quantum basket (equal-weight)",
       "window": "5y",
-      "ann_ret_pct": 26.09,
-      "ann_vol_pct": 103.69,
+      "ann_ret_pct": 23.32,
+      "ann_vol_pct": 103.76,
       "max_dd_pct": -90.16,
-      "up_day_pct": 46.13,
+      "up_day_pct": 46.09,
       "beta_vs_spy": 2.41,
       "avg_turnover_pct": null,
-      "n_days": 1254
+      "n_days": 1255
     },
     {
       "theme_code": "BSKT-RARE",
       "theme_name": "Junk rare-earth basket (equal-weight)",
       "window": "full",
-      "ann_ret_pct": 16.36,
+      "ann_ret_pct": 16.0,
       "ann_vol_pct": 63.9,
       "max_dd_pct": -94.35,
-      "up_day_pct": 48.57,
+      "up_day_pct": 48.55,
       "beta_vs_spy": 1.42,
       "avg_turnover_pct": null,
-      "n_days": 4255
+      "n_days": 4256
     },
     {
       "theme_code": "BSKT-RARE",
       "theme_name": "Junk rare-earth basket (equal-weight)",
       "window": "5y",
-      "ann_ret_pct": 9.5,
-      "ann_vol_pct": 51.47,
+      "ann_ret_pct": 8.37,
+      "ann_vol_pct": 51.51,
       "max_dd_pct": -63.93,
-      "up_day_pct": 50.04,
-      "beta_vs_spy": 1.47,
+      "up_day_pct": 50.0,
+      "beta_vs_spy": 1.48,
       "avg_turnover_pct": null,
-      "n_days": 1254
+      "n_days": 1255
     },
     {
       "theme_code": "BSKT-SPACE",
       "theme_name": "Junk space basket (equal-weight)",
       "window": "full",
-      "ann_ret_pct": 12.85,
-      "ann_vol_pct": 74.88,
+      "ann_ret_pct": 11.59,
+      "ann_vol_pct": 74.9,
       "max_dd_pct": -79.0,
-      "up_day_pct": 48.84,
+      "up_day_pct": 48.8,
       "beta_vs_spy": 2.01,
       "avg_turnover_pct": null,
-      "n_days": 1422
+      "n_days": 1423
     },
     {
       "theme_code": "BSKT-SPACE",
       "theme_name": "Junk space basket (equal-weight)",
       "window": "5y",
-      "ann_ret_pct": 18.02,
-      "ann_vol_pct": 74.14,
+      "ann_ret_pct": 16.53,
+      "ann_vol_pct": 74.17,
       "max_dd_pct": -76.56,
-      "up_day_pct": 48.92,
+      "up_day_pct": 48.88,
       "beta_vs_spy": 2.09,
       "avg_turnover_pct": null,
-      "n_days": 1254
+      "n_days": 1255
     },
     {
       "theme_code": "GDX",

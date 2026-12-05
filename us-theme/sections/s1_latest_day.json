@@ -1,7 +1,7 @@
 {
   "asof": "20261204",
   "n_themes": 37,
-  "n_live": 33,
+  "n_live": 37,
   "rows": [
     {
       "theme_code": "GDX",
@@ -388,11 +388,23 @@
       "volume": 701100
     },
     {
+      "theme_code": "BSKT-RARE",
+      "theme_name": "Junk rare-earth basket (equal-weight)",
+      "group": "垃圾动量",
+      "ret_1d_pct": -5.02,
+      "rank": 33,
+      "triggered": false,
+      "ge5_raw": false,
+      "stale": false,
+      "last_bar": "20261204",
+      "volume": 20393800
+    },
+    {
       "theme_code": "SMH",
       "theme_name": "VanEck Semiconductor ETF",
       "group": "半导体",
       "ret_1d_pct": -6.05,
-      "rank": 33,
+      "rank": 34,
       "triggered": false,
       "ge5_raw": false,
       "stale": false,
@@ -400,52 +412,40 @@
       "volume": 10878000
     },
     {
+      "theme_code": "BSKT-SPACE",
+      "theme_name": "Junk space basket (equal-weight)",
+      "group": "垃圾动量",
+      "ret_1d_pct": -6.12,
+      "rank": 35,
+      "triggered": false,
+      "ge5_raw": false,
+      "stale": false,
+      "last_bar": "20261204",
+      "volume": 45957400
+    },
+    {
       "theme_code": "BSKT-CRYPTO",
       "theme_name": "Junk crypto basket (equal-weight)",
       "group": "垃圾动量",
-      "ret_1d_pct": -4.53,
-      "rank": null,
+      "ret_1d_pct": -9.69,
+      "rank": 36,
       "triggered": false,
       "ge5_raw": false,
-      "stale": true,
-      "last_bar": "20261203",
-      "volume": 403024600
+      "stale": false,
+      "last_bar": "20261204",
+      "volume": 352733600
     },
     {
       "theme_code": "BSKT-QUANTUM",
       "theme_name": "Junk quantum basket (equal-weight)",
       "group": "垃圾动量",
-      "ret_1d_pct": 15.44,
-      "rank": null,
+      "ret_1d_pct": -10.44,
+      "rank": 37,
       "triggered": false,
       "ge5_raw": false,
-      "stale": true,
-      "last_bar": "20261203",
-      "volume": 228524200
-    },
-    {
-      "theme_code": "BSKT-RARE",
-      "theme_name": "Junk rare-earth basket (equal-weight)",
-      "group": "垃圾动量",
-      "ret_1d_pct": 0.02,
-      "rank": null,
-      "triggered": false,
-      "ge5_raw": false,
-      "stale": true,
-      "last_bar": "20261203",
-      "volume": 15376300
-    },
-    {
-      "theme_code": "BSKT-SPACE",
-      "theme_name": "Junk space basket (equal-weight)",
-      "group": "垃圾动量",
-      "ret_1d_pct": 2.33,
-      "rank": null,
-      "triggered": false,
-      "ge5_raw": false,
-      "stale": true,
-      "last_bar": "20261203",
-      "volume": 42619400
+      "stale": false,
+      "last_bar": "20261204",
+      "volume": 170279500
     }
   ]
 }
