@@ -1,23 +1,23 @@
 {
-  "asof": "20261203",
+  "asof": "20261204",
   "latest_trigger_date": "20261127",
   "field_note": "has_real_catalyst 字段自 2026-12-03 才开始记录；此前全部触发该字段均为空（未记录），不代表无催化。",
   "latest_day": {
     "n": 3,
     "with_catalyst": 0,
-    "without_catalyst": 0,
-    "unrecorded": 3,
+    "without_catalyst": 3,
+    "unrecorded": 0,
     "with_catalyst_pct": 0.0,
-    "without_catalyst_pct": 0.0,
-    "unrecorded_pct": 100.0
+    "without_catalyst_pct": 100.0,
+    "unrecorded_pct": 0.0
   },
   "all_history": {
     "n": 1606,
-    "with_catalyst": 0,
-    "without_catalyst": 0,
-    "unrecorded": 1606,
-    "with_catalyst_pct": 0.0,
-    "without_catalyst_pct": 0.0,
-    "unrecorded_pct": 100.0
+    "with_catalyst": 4,
+    "without_catalyst": 13,
+    "unrecorded": 1589,
+    "with_catalyst_pct": 0.25,
+    "without_catalyst_pct": 0.81,
+    "unrecorded_pct": 98.94
   }
 }

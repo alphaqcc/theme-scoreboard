@@ -247,3 +247,13 @@ manifest.json、space_data.json、monthly/*.md）同步到 public/；
 push_to_github.sh 把 public/ 推到 GitHub 仓库（默认子目录 us-theme），
 GitHub Pages 自动 serving，全程无需 qu 点批准。Muse 空间只做备份，
 更新需 qu 点批准（见 scoreboard/CRON_BODY.md）。
+
+## 美股 `data_package/schema.md` 追加
+
+### v2 变更（2026-12-05）
+- triggers.csv 新增 `recorded_at`、`detect_lag_sessions`（含义同 A股）；账本更新方式同 A股。
+- 普涨日阈值改为按题材数自动计算：ceil(25% × 题材数)（37 → 10）；12-04 前的历史行仍按 9，不改写。
+- manifest / space_data：`data_asof` = `panel_asof`，新增 `last_trigger_date`。
+- s1：`triggered` 只认账本；新增 `ge5_raw`、`stale`（该题材当日无新 bar，不参与排名）、`last_bar`。
+- s4 空头：股数来自 FINRA 官方合并空头数据（`sections/raw/finra_short_interest.csv`，全部上市地，含 NYSE Arca ETF、OTC）；结算日从数据读取；空头占比 = 空头股数 / `sections/raw/float_shares.csv` 的分母（带快照日期，每月刷新），无分母的题材只报股数；“1 个月前”= 往前数第 2 个结算期，分母仍用当前值。
+- 美股面板更新按美股交易日判断：北京时间周六晚即可入账周五收盘。

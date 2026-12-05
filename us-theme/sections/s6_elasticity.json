@@ -1,7 +1,7 @@
 {
-  "asof": "20261203",
+  "asof": "20261204",
   "n_scored_total": 1606,
-  "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 3 行）：20261127 BSKT-PQC-HW、20261127 TAN、20261127 URA。",
+  "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 0 行）：无。",
   "rows": [
     {
       "theme_code": "BSKT-QUANTUM",
@@ -32,6 +32,20 @@
       "n_excess5_scored": 9
     },
     {
+      "theme_code": "BSKT-PQC-HW",
+      "theme_name": "PQC Hardware Basket (equal-weight)",
+      "n_scored": 24,
+      "mean_fwd5_pct": 3.42,
+      "mean_excess2_pct": 1.76,
+      "mean_excess3_pct": 1.51,
+      "mean_excess5_pct": 2.52,
+      "win_excess2_pct": 58.33,
+      "win_excess3_pct": 58.33,
+      "win_excess5_pct": 58.33,
+      "beta_vs_spy": 2.19,
+      "n_excess5_scored": 24
+    },
+    {
       "theme_code": "HACK",
       "theme_name": "ETFMG Prime Cyber Security ETF",
       "n_scored": 9,
@@ -44,20 +58,6 @@
       "win_excess5_pct": 66.67,
       "beta_vs_spy": 1.03,
       "n_excess5_scored": 9
-    },
-    {
-      "theme_code": "BSKT-PQC-HW",
-      "theme_name": "PQC Hardware Basket (equal-weight)",
-      "n_scored": 24,
-      "mean_fwd5_pct": 2.48,
-      "mean_excess2_pct": 1.76,
-      "mean_excess3_pct": 1.51,
-      "mean_excess5_pct": 1.68,
-      "win_excess2_pct": 58.33,
-      "win_excess3_pct": 58.33,
-      "win_excess5_pct": 56.52,
-      "beta_vs_spy": 2.19,
-      "n_excess5_scored": 23
     },
     {
       "theme_code": "BSKT-RARE",
@@ -245,15 +245,15 @@
       "theme_code": "URA",
       "theme_name": "Global X Uranium ETF",
       "n_scored": 72,
-      "mean_fwd5_pct": 0.2,
+      "mean_fwd5_pct": 0.24,
       "mean_excess2_pct": 0.83,
       "mean_excess3_pct": 0.65,
-      "mean_excess5_pct": 0.28,
+      "mean_excess5_pct": 0.27,
       "win_excess2_pct": 58.33,
       "win_excess3_pct": 62.5,
-      "win_excess5_pct": 50.7,
+      "win_excess5_pct": 51.39,
       "beta_vs_spy": 1.18,
-      "n_excess5_scored": 71
+      "n_excess5_scored": 72
     },
     {
       "theme_code": "BSKT-CRYPTO",
@@ -273,15 +273,15 @@
       "theme_code": "TAN",
       "theme_name": "Invesco Solar ETF",
       "n_scored": 103,
-      "mean_fwd5_pct": -0.25,
+      "mean_fwd5_pct": -0.21,
       "mean_excess2_pct": 0.16,
       "mean_excess3_pct": 0.0,
       "mean_excess5_pct": 0.07,
       "win_excess2_pct": 47.57,
       "win_excess3_pct": 50.49,
-      "win_excess5_pct": 52.94,
+      "win_excess5_pct": 53.4,
       "beta_vs_spy": 1.44,
-      "n_excess5_scored": 102
+      "n_excess5_scored": 103
     },
     {
       "theme_code": "UFO",

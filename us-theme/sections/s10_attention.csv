@@ -1,6 +1,6 @@
 rank,ticker,company,mentions_24h,mentions_change_pct,sentiment,price,price_change_pct,ai_score,sa_quant_rating,sa_quant_source
-1,NVDA,NVIDIA,1567,30.4,Bullish,150.57,0.8,72,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-2,ANT,Anthropic,999,61.1,Bearish,121.04,8.3,73,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-3,SNDK,SanDisk,265,278.6,Neutral,101.12,12.3,59,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-4,GOOG,Google,233,14.3,Neutral,287.74,0.3,57,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-5,TSLA,Tesla,193,67.8,Bullish,424.76,0.0,52,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+1,NVDA,NVIDIA,2153,37.3,Neutral,138.81,7.8,72,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+2,ANT,Anthropic,901,9.7,Neutral,126.0,4.1,73,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+3,MSTR,Strategy,242,69.2,Neutral,64.4,9.2,24,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+4,GOOG,Google,204,12.5,Neutral,281.75,2.1,57,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+5,SNDK,SanDisk,179,33.0,Neutral,102.46,1.3,59,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）

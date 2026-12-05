@@ -1,21 +1,22 @@
 {
-  "version": "v1.1.1",
-  "generated_at_cst": "2026-12-04 21:49:31 CST",
-  "data_asof": "20261127",
-  "panel_asof": "20261203",
-  "panel_rows": 162564,
+  "version": "v1.1.2",
+  "generated_at_cst": "2026-12-05 21:44:12 CST",
+  "data_asof": "20261204",
+  "panel_asof": "20261204",
+  "last_trigger_date": "20261127",
+  "panel_rows": 162597,
   "panel_themes": 37,
   "files": [
     {
       "name": "triggers.csv",
-      "bytes": 121663,
-      "sha256": "9c40cdb102d13e9570cdd03eef1d9362dded00ca3050e37fe0ed3ec4dfd4a18d",
+      "bytes": 125024,
+      "sha256": "c0870ce80ecd934c2bef16d98eda823713390421decc425a75804ab3f5e2c1b1",
       "rows": 1606
     },
     {
       "name": "outcomes.csv",
-      "bytes": 121360,
-      "sha256": "919a6eb264b4b1a703d3e7acc51145249dbe392a1f1d10ddb369f71aa5a13f77",
+      "bytes": 121401,
+      "sha256": "158cf2cc9fcc2b8baf659f8ea6f4e9aee9323b027fbac0f3694ec20c75f2c1e9",
       "rows": 1606
     },
     {
@@ -38,8 +39,8 @@
     },
     {
       "name": "schema.md",
-      "bytes": 18834,
-      "sha256": "4f18b993e4e3f3519544fa9bc2a0412a9eb1988c550b0695509e1eeb3effb6c5"
+      "bytes": 19855,
+      "sha256": "74523bd40b5eca1f4c670deef0ab38987d915da4113f4d452a968618e8766571"
     },
     {
       "name": "README_FOR_OTHER_LLMS.md",
@@ -67,5 +68,5 @@
       "sha256": "94a168dac11659a81a66afe6845ecf9ae2ff0aff0ee4a8b160d912ab9498dd4f"
     }
   ],
-  "notes": "data_asof = latest trigger_date in triggers.csv; panel_asof = latest date in data/theme_panel.csv. Panel (161k+ rows) is NOT in this package, see panel_pointer.md. Version bumps patch on trigger/outcome content change; schema changes bump major/minor by hand."
+  "notes": "data_asof = panel_asof = latest date in data/theme_panel.csv (行情截至); last_trigger_date = latest trigger_date in triggers.csv (v1 called it data_asof). Panel (161k+ rows) is NOT in this package, see panel_pointer.md. Version bumps patch on trigger/outcome content change; schema changes bump major/minor by hand."
 }
