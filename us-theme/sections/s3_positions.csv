@@ -20,10 +20,10 @@ IYT,iShares Transportation Average ETF,etf_proxy,etf,1,1,2026-12-04,0.0,0.0,0.0,
 BOTZ,Global X Robotics & AI ETF,etf_proxy,etf,1,1,2026-12-04,0.0,0.0,0.0,0.0,11.1558,0.0,24.8935,0.0
 ARKG,ARK Genomic Revolution ETF,etf_proxy,etf,1,1,2026-12-04,0.0,0.0,0.0,0.0,82.7558,0.0,147.3282,0.0
 XME,SPDR S&P Metals & Mining ETF,etf_proxy,etf,1,1,2026-12-04,0.0,0.0,0.0,0.0,13.5616,0.0,89.1725,0.0
-BSKT-QUANTUM,Junk quantum basket (equal-weight),junk_basket,basket,4,4,2026-12-04,0.0,0.0,0.0,0.0,65.1858,0.0,1415.049,0.0
-BSKT-RARE,Junk rare-earth basket (equal-weight),junk_basket,basket,3,3,2026-12-04,0.0,0.0,0.0,0.0,27.4869,0.0,168.3195,0.0
-BSKT-CRYPTO,Junk crypto basket (equal-weight),junk_basket,basket,9,9,2026-12-04,0.0,0.0,0.0,0.0,30.9645,22.2222,224.4833,11.1111
-BSKT-SPACE,Junk space basket (equal-weight),junk_basket,basket,5,5,2026-12-04,0.0,0.0,0.0,0.0,30.5973,0.0,621.3018,0.0
+BSKT-QUANTUM,Junk quantum basket (equal-weight),junk_basket,basket,4,4,2026-12-04,0.0,0.0,0.0,0.0,47.4755,0.0,1263.6018,0.0
+BSKT-RARE,Junk rare-earth basket (equal-weight),junk_basket,basket,3,3,2026-12-04,0.0,0.0,0.0,0.0,18.5484,0.0,168.3195,0.0
+BSKT-CRYPTO,Junk crypto basket (equal-weight),junk_basket,basket,9,9,2026-12-04,0.0,0.0,0.0,0.0,11.9797,44.4444,196.1844,33.3333
+BSKT-SPACE,Junk space basket (equal-weight),junk_basket,basket,5,5,2026-12-04,0.0,0.0,0.0,0.0,21.4617,20.0,569.2308,0.0
 XLB,Materials Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-04,0.0,0.0,0.0,0.0,23.3933,0.0,45.5997,0.0
 XLC,Communication Services Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-04,0.0,0.0,0.0,0.0,8.1381,100.0,62.7597,0.0
 XLE,Energy Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-04,0.0,0.0,0.0,0.0,47.6916,0.0,72.1263,0.0
@@ -35,4 +35,4 @@ XLRE,Real Estate Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-04,0.0,0.0,0.
 XLU,Utilities Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-04,0.0,0.0,0.0,0.0,13.1465,0.0,60.51,0.0
 XLV,Health Care Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-04,0.0,0.0,0.0,0.0,30.8528,0.0,48.413,0.0
 XLY,Consumer Discretionary Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-04,0.0,0.0,0.0,0.0,14.0013,0.0,45.7183,0.0
-BSKT-PQC-HW,PQC Hardware Basket (equal-weight),theme_basket,basket,7,7,2026-12-04,0.0,0.0,0.0,0.0,54.2708,0.0,122.0549,0.0
+BSKT-PQC-HW,PQC Hardware Basket (equal-weight),theme_basket,basket,7,7,2026-12-04,0.0,0.0,0.0,0.0,44.4708,0.0,105.0185,0.0
