@@ -1,9 +1,9 @@
 {
   "sections_version": 2,
-  "panel_asof": "2026-12-04",
+  "panel_asof": "2026-12-07",
   "stock_asof": "2026-11-24",
-  "stock_lag_sessions": 8,
-  "hit_max": "2026-11-26",
+  "stock_lag_sessions": 9,
+  "hit_max": "2026-12-07",
   "hs300_end": "2026-11-27",
   "n_concepts": 385,
   "n_panel_day": 385,
@@ -16,24 +16,23 @@
     "ret2d": 539,
     "n_stocks": 375,
     "vol_ratio": 536,
-    "limit_up_ratio": 162,
+    "limit_up_ratio": 340,
     "main_net_inflow": 0
   },
   "s8_days": 1,
   "s8_first": "2026-12-04",
   "s8_latest": "2026-12-04",
   "s8_skipped": [
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-07"
   ],
   "s9_trigger_date": "20261127",
   "s9_n": 307,
   "s9_with_catalyst": 60,
   "s10_pending": 0,
   "s10_pending_dates": [],
-  "s10_completed_today": 307,
-  "s10_completed_windows": [
-    "fwd5"
-  ],
+  "s10_completed_today": 0,
+  "s10_completed_windows": [],
   "has_real_catalyst_recorded": 318,
   "top_theme": {
     "bk_code": "885771",
@@ -50,7 +49,7 @@
     "section7_rows": 1,
     "section8_rows": 382,
     "section9_rows": 307,
-    "section10_rows": 307
+    "section10_rows": 0
   },
-  "generated_at": "2026-12-05 21:17 CST"
+  "generated_at": "2026-12-07 21:50 CST"
 }
