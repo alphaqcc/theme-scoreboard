@@ -1,5 +1,5 @@
 {
-  "asof": "20261204",
+  "asof": "20261207",
   "n_scored_total": 1606,
   "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 0 行）：无。",
   "rows": [
@@ -490,7 +490,7 @@
       "win_excess2_pct": 33.78,
       "win_excess3_pct": 36.49,
       "win_excess5_pct": 36.49,
-      "beta_vs_spy": 2.01,
+      "beta_vs_spy": 2.02,
       "n_excess5_scored": 74
     },
     {

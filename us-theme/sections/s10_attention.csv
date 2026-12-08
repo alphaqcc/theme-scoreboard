@@ -1,6 +1,6 @@
 rank,ticker,company,mentions_24h,mentions_change_pct,sentiment,price,price_change_pct,ai_score,sa_quant_rating,sa_quant_source
-1,NVDA,NVDA 英伟达,1584,35.7,Bullish,,,72,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-2,ANT,ANT Anthropic,1014,69.9,Bearish,,,73,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-3,SNDK,SNDK SanDisk,263,270.4,Neutral,,,59,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-4,GOOG,GOOG 谷歌,242,8.3,Neutral,,,57,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-5,TSLA,TSLA 特斯拉,188,59.3,Bullish,,,52,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+1,NVDA,NVIDIA,2124,74.4,Neutral,130.87,5.7,73,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+2,TSLA,Tesla,384,48.8,Neutral,368.12,10.4,54,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+3,ANT,Anthropic,290,5.5,Bearish,115.68,8.2,73,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+4,SPCX,SpaceX,176,63.0,Bullish,128.2,2.9,52,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+5,GOOG,Google,117,6.4,Neutral,283.98,0.9,55,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）

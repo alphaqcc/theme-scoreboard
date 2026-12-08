@@ -1,41 +1,7 @@
 {
-  "asof": "20261204",
+  "asof": "20261207",
   "n_pending": 0,
   "pending": [],
-  "just_completed_5d": [
-    {
-      "trigger_date": "20261127",
-      "theme_code": "BSKT-PQC-HW",
-      "theme_name": "PQC Hardware Basket (equal-weight)",
-      "excess2": 12.22,
-      "excess3": 15.8,
-      "excess5": 21.88,
-      "win2": true,
-      "win3": true,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261127",
-      "theme_code": "TAN",
-      "theme_name": "Invesco Solar ETF",
-      "excess2": 1.86,
-      "excess3": 0.91,
-      "excess5": 0.22,
-      "win2": true,
-      "win3": true,
-      "win5": true
-    },
-    {
-      "trigger_date": "20261127",
-      "theme_code": "URA",
-      "theme_name": "Global X Uranium ETF",
-      "excess2": 1.67,
-      "excess3": 1.67,
-      "excess5": 0.08,
-      "win2": true,
-      "win3": true,
-      "win5": true
-    }
-  ],
+  "just_completed_5d": [],
   "note": "elapsed_trading_days 按面板交易日历计；expiry_* 为触发日后第 2/3/5 个面板交易日；胜负以 excess>0 计。"
 }
