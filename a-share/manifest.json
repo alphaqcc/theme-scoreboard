@@ -1,23 +1,23 @@
 {
-  "version": "v1.0.3",
-  "generated_at_cst": "2026-12-07 21:47:07 CST",
-  "data_asof": "20261207",
-  "panel_asof": "20261207",
-  "last_trigger_date": "20261127",
-  "panel_rows": 702869,
+  "version": "v1.0.4",
+  "generated_at_cst": "2026-12-08 21:50:27 CST",
+  "data_asof": "20261208",
+  "panel_asof": "20261208",
+  "last_trigger_date": "20261208",
+  "panel_rows": 703253,
   "panel_concepts": 385,
   "files": [
     {
       "name": "triggers.csv",
-      "bytes": 322994,
-      "sha256": "8c4db0a62c2a3980c3556b75bccbb850f6f999cdcdf3334da71847611118f3fb",
-      "rows": 4721
+      "bytes": 323133,
+      "sha256": "362cce20188ed6863be20696443369dcc453e8a99a8f61570cf42691893862bf",
+      "rows": 4722
     },
     {
       "name": "outcomes.csv",
-      "bytes": 355448,
-      "sha256": "b43ed5eb144ac521294fd8ec34a18ead87ace2136079da52b1e08614e5cd7c2c",
-      "rows": 4721
+      "bytes": 355481,
+      "sha256": "ad33948cebcd9a19b174e48ee8c5946cb50a22e871d32b61142f090183b206a7",
+      "rows": 4722
     },
     {
       "name": "theme_library.csv",

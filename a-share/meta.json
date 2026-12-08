@@ -1,21 +1,21 @@
 {
   "sections_version": 2,
-  "panel_asof": "2026-12-07",
+  "panel_asof": "2026-12-08",
   "stock_asof": "2026-11-24",
-  "stock_lag_sessions": 9,
+  "stock_lag_sessions": 10,
   "hit_max": "2026-12-07",
   "hs300_end": "2026-11-27",
   "n_concepts": 385,
-  "n_panel_day": 385,
-  "n_triggered_today": 0,
-  "n_ge5_today": 0,
+  "n_panel_day": 384,
+  "n_triggered_today": 1,
+  "n_ge5_today": 5,
   "n_cons_concepts": 265,
   "stock_cache_hit": false,
-  "s2_n_sample": 540,
+  "s2_n_sample": 541,
   "s2_coverage": {
-    "ret2d": 539,
-    "n_stocks": 375,
-    "vol_ratio": 536,
+    "ret2d": 540,
+    "n_stocks": 376,
+    "vol_ratio": 537,
     "limit_up_ratio": 340,
     "main_net_inflow": 0
   },
@@ -24,16 +24,19 @@
   "s8_latest": "2026-12-04",
   "s8_skipped": [
     "2026-12-03",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
-  "s9_trigger_date": "20261127",
-  "s9_n": 307,
-  "s9_with_catalyst": 60,
-  "s10_pending": 0,
-  "s10_pending_dates": [],
+  "s9_trigger_date": "20261208",
+  "s9_n": 1,
+  "s9_with_catalyst": 1,
+  "s10_pending": 1,
+  "s10_pending_dates": [
+    "20261208"
+  ],
   "s10_completed_today": 0,
   "s10_completed_windows": [],
-  "has_real_catalyst_recorded": 318,
+  "has_real_catalyst_recorded": 319,
   "top_theme": {
     "bk_code": "885771",
     "name": "智能音箱",
@@ -48,8 +51,8 @@
     "section6_rows": 19,
     "section7_rows": 1,
     "section8_rows": 382,
-    "section9_rows": 307,
-    "section10_rows": 0
+    "section9_rows": 1,
+    "section10_rows": 1
   },
-  "generated_at": "2026-12-07 21:50 CST"
+  "generated_at": "2026-12-08 21:55 CST"
 }
