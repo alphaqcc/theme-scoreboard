@@ -1,19 +1,19 @@
 {
-  "theme_code": "XLC",
-  "theme_name": "Communication Services Select Sector SPDR",
-  "ret_1d_pct": 1.7403,
-  "asof": "2026-12-07",
+  "theme_code": "HACK",
+  "theme_name": "ETFMG Prime Cyber Security ETF",
+  "ret_1d_pct": 4.5458,
+  "asof": "2026-12-08",
   "holdings_source": "no data",
   "holdings_asof": null,
   "holdings": [],
   "etf_self": {
-    "ticker": "XLC",
+    "ticker": "HACK",
     "price_source": "theme_panel (Yahoo adjClose)",
-    "ret_1d_pct": 1.7403,
+    "ret_1d_pct": 4.5458,
     "ann_vol_pct": null,
     "beta_vs_spy": null,
-    "dist_52w_low_pct": 10.02,
-    "boll_position": 0.7705,
-    "td_count": 2
+    "dist_52w_low_pct": 104.9653,
+    "boll_position": 1.0042,
+    "td_count": 0
   }
 }
