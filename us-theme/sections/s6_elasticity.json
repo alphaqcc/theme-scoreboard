@@ -1,7 +1,7 @@
 {
-  "asof": "20261208",
-  "n_scored_total": 1606,
-  "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 0 行）：无。",
+  "asof": "20261209",
+  "n_scored_total": 1607,
+  "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 1 行）：20261209 BSKT-CRYPTO。",
   "rows": [
     {
       "theme_code": "BSKT-QUANTUM",
@@ -258,7 +258,7 @@
     {
       "theme_code": "BSKT-CRYPTO",
       "theme_name": "Junk crypto basket (equal-weight)",
-      "n_scored": 137,
+      "n_scored": 138,
       "mean_fwd5_pct": 0.36,
       "mean_excess2_pct": -0.2,
       "mean_excess3_pct": -0.07,

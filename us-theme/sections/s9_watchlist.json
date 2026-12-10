@@ -1,7 +1,17 @@
 {
-  "asof": "20261208",
-  "n_pending": 0,
-  "pending": [],
+  "asof": "20261209",
+  "n_pending": 1,
+  "pending": [
+    {
+      "trigger_date": "20261209",
+      "theme_code": "BSKT-CRYPTO",
+      "theme_name": "Junk crypto basket (equal-weight)",
+      "elapsed_trading_days": 0,
+      "expiry_2d": null,
+      "expiry_3d": null,
+      "expiry_5d": null
+    }
+  ],
   "just_completed_5d": [],
   "note": "elapsed_trading_days 按面板交易日历计；expiry_* 为触发日后第 2/3/5 个面板交易日；胜负以 excess>0 计。"
 }

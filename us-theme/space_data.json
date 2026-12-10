@@ -1,47 +1,29 @@
 {
-  "generated_at_cst": "2026-12-09 21:45:45 CST",
-  "data_asof": "20261208",
-  "panel_asof": "20261208",
-  "last_trigger_date": "20261127",
-  "panel_rows": 162675,
+  "generated_at_cst": "2026-12-10 21:45:24 CST",
+  "data_asof": "20261209",
+  "panel_asof": "20261209",
+  "last_trigger_date": "20261209",
+  "panel_rows": 162712,
   "panel_themes": 37,
   "counts": {
-    "triggers_total": 1606,
+    "triggers_total": 1607,
     "scored_total": 1606,
-    "pending_total": 0
+    "pending_total": 1
   },
-  "latest_trigger_date": "20261127",
+  "latest_trigger_date": "20261209",
   "latest_triggers_top10_by_ret": [
     {
-      "trigger_date": "20261127",
-      "theme_code": "BSKT-PQC-HW",
-      "theme_name": "PQC Hardware Basket (equal-weight)",
-      "group": "后量子硬件",
-      "ret_1d": 7.65,
+      "trigger_date": "20261209",
+      "theme_code": "BSKT-CRYPTO",
+      "theme_name": "Junk crypto basket (equal-weight)",
+      "group": "垃圾动量",
+      "ret_1d": 10.42,
       "rank_all": 1,
-      "is_broad_day": false
-    },
-    {
-      "trigger_date": "20261127",
-      "theme_code": "TAN",
-      "theme_name": "Invesco Solar ETF",
-      "group": "能源转型",
-      "ret_1d": 5.38,
-      "rank_all": 5,
-      "is_broad_day": false
-    },
-    {
-      "trigger_date": "20261127",
-      "theme_code": "URA",
-      "theme_name": "Global X Uranium ETF",
-      "group": "能源转型",
-      "ret_1d": 5.27,
-      "rank_all": 6,
       "is_broad_day": false
     }
   ],
   "recent_30d": {
-    "n_triggers": 24,
+    "n_triggers": 25,
     "n_scored": 24,
     "mean_excess5_pct": 1.97,
     "win_rate_excess5_pct": 66.7
@@ -63,16 +45,16 @@
   "broad_day_rule": "triggers on the day >= ceil(25% x themes) = 10 from 2026-12-04; >= 9 before (36-theme universe)",
   "feature_coverage": {
     "volume": {
-      "first_filled": null,
-      "n_filled": 0
+      "first_filled": "20261209",
+      "n_filled": 1
     },
     "leader": {
-      "first_filled": null,
-      "n_filled": 0
+      "first_filled": "20261209",
+      "n_filled": 1
     },
     "has_real_catalyst": {
       "first_filled": "20261123",
-      "n_filled": 17
+      "n_filled": 18
     }
   },
   "disclaimer": "记录与评分，不构成买卖建议。公开页为静态快照，可能滞后；最新数据以工作区数据包为准。"

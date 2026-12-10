@@ -1605,3 +1605,4 @@ trigger_date,theme_code,theme_name,group,ret_1d,rank_all,is_broad_day,quiet_days
 20261127,BSKT-PQC-HW,PQC Hardware Basket (equal-weight),后量子硬件,7.65,1,0,13,,,0,,,
 20261127,TAN,Invesco Solar ETF,能源转型,5.38,5,0,16,,,0,,,
 20261127,URA,Global X Uranium ETF,能源转型,5.27,6,0,13,,,0,,,
+20261209,BSKT-CRYPTO,Junk crypto basket (equal-weight),垃圾动量,10.42,1,0,11,337361300.0,MARA,1,news/美股/2026-12-09.md,2026-12-10T21:45:22+08:00,0
