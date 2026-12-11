@@ -1,118 +1,19 @@
 {
-  "theme_code": "BSKT-CRYPTO",
-  "theme_name": "Junk crypto basket (equal-weight)",
-  "ret_1d_pct": 10.4248,
-  "asof": "2026-12-09",
-  "holdings_source": "basket members (theme_library.csv / baskets.csv); equal-weight basket",
-  "holdings_asof": "2026-12-09",
-  "holdings": [
-    {
-      "ticker": "CIFR",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-04",
-      "ret_1d_pct": -5.2774,
-      "ann_vol_pct": 114.2009,
-      "beta_vs_spy": 3.7895,
-      "dist_52w_low_pct": 28.7948,
-      "boll_position": 0.7162,
-      "td_count": 0,
-      "weight_pct": 11.1111
-    },
-    {
-      "ticker": "COIN",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-04",
-      "ret_1d_pct": -6.223,
-      "ann_vol_pct": 72.8504,
-      "beta_vs_spy": 2.6514,
-      "dist_52w_low_pct": 0.0,
-      "boll_position": 0.0877,
-      "td_count": 2,
-      "weight_pct": 11.1111
-    },
-    {
-      "ticker": "HUT",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-04",
-      "ret_1d_pct": -7.9689,
-      "ann_vol_pct": 111.1244,
-      "beta_vs_spy": 3.9337,
-      "dist_52w_low_pct": 66.8454,
-      "boll_position": 0.6208,
-      "td_count": 0,
-      "weight_pct": 11.1111
-    },
-    {
-      "ticker": "RIOT",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-04",
-      "ret_1d_pct": -8.7212,
-      "ann_vol_pct": 90.4698,
-      "beta_vs_spy": 3.4033,
-      "dist_52w_low_pct": 57.481,
-      "boll_position": 0.638,
-      "td_count": 1,
-      "weight_pct": 11.1111
-    },
-    {
-      "ticker": "MSTR",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-04",
-      "ret_1d_pct": -9.2446,
-      "ann_vol_pct": 84.8752,
-      "beta_vs_spy": 3.0177,
-      "dist_52w_low_pct": 0.0,
-      "boll_position": 0.1218,
-      "td_count": 2,
-      "weight_pct": 11.1111
-    },
-    {
-      "ticker": "IREN",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-04",
-      "ret_1d_pct": -11.1656,
-      "ann_vol_pct": 112.7881,
-      "beta_vs_spy": 3.9721,
-      "dist_52w_low_pct": 22.5042,
-      "boll_position": 0.3423,
-      "td_count": 1,
-      "weight_pct": 11.1111
-    },
-    {
-      "ticker": "CLSK",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-04",
-      "ret_1d_pct": -11.4082,
-      "ann_vol_pct": 93.9872,
-      "beta_vs_spy": 3.5935,
-      "dist_52w_low_pct": 1.636,
-      "boll_position": 0.1754,
-      "td_count": 1,
-      "weight_pct": 11.1111
-    },
-    {
-      "ticker": "MARA",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-04",
-      "ret_1d_pct": -12.7148,
-      "ann_vol_pct": 89.4649,
-      "beta_vs_spy": 3.3381,
-      "dist_52w_low_pct": 0.0,
-      "boll_position": 0.1168,
-      "td_count": 1,
-      "weight_pct": 11.1111
-    },
-    {
-      "ticker": "WULF",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-04",
-      "ret_1d_pct": -14.4961,
-      "ann_vol_pct": 96.125,
-      "beta_vs_spy": 3.7064,
-      "dist_52w_low_pct": 11.9797,
-      "boll_position": 0.3254,
-      "td_count": 1,
-      "weight_pct": 11.1111
-    }
-  ]
+  "theme_code": "UFO",
+  "theme_name": "Procure Space ETF",
+  "ret_1d_pct": -1.2779,
+  "asof": "2026-12-10",
+  "holdings_source": "no data",
+  "holdings_asof": null,
+  "holdings": [],
+  "etf_self": {
+    "ticker": "UFO",
+    "price_source": "theme_panel (Yahoo adjClose)",
+    "ret_1d_pct": -1.2779,
+    "ann_vol_pct": null,
+    "beta_vs_spy": null,
+    "dist_52w_low_pct": 11.4563,
+    "boll_position": 0.5527,
+    "td_count": 4
+  }
 }

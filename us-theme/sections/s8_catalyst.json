@@ -1,5 +1,5 @@
 {
-  "asof": "20261209",
+  "asof": "20261210",
   "latest_trigger_date": "20261209",
   "field_note": "has_real_catalyst 字段自 2026-12-03 才开始记录；此前全部触发该字段均为空（未记录），不代表无催化。",
   "latest_day": {

@@ -1,12 +1,12 @@
 {
-  "asof": "20261209",
+  "asof": "20261210",
   "n_pending": 1,
   "pending": [
     {
       "trigger_date": "20261209",
       "theme_code": "BSKT-CRYPTO",
       "theme_name": "Junk crypto basket (equal-weight)",
-      "elapsed_trading_days": 0,
+      "elapsed_trading_days": 1,
       "expiry_2d": null,
       "expiry_3d": null,
       "expiry_5d": null
