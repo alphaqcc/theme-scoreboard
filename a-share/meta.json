@@ -1,8 +1,8 @@
 {
   "sections_version": 2,
-  "panel_asof": "2026-12-10",
+  "panel_asof": "2026-12-11",
   "stock_asof": "2026-11-24",
-  "stock_lag_sessions": 12,
+  "stock_lag_sessions": 13,
   "hit_max": "2026-12-07",
   "hs300_end": "2026-11-27",
   "n_concepts": 385,
@@ -19,9 +19,9 @@
     "limit_up_ratio": 340,
     "main_net_inflow": 0
   },
-  "s8_days": 1,
+  "s8_days": 2,
   "s8_first": "2026-12-04",
-  "s8_latest": "2026-12-04",
+  "s8_latest": "2026-12-11",
   "s8_skipped": [
     "2026-12-03",
     "2026-12-07",
@@ -38,7 +38,7 @@
   ],
   "s10_completed_today": 1,
   "s10_completed_windows": [
-    "fwd2"
+    "fwd3"
   ],
   "has_real_catalyst_recorded": 319,
   "top_theme": {
@@ -58,5 +58,5 @@
     "section9_rows": 1,
     "section10_rows": 2
   },
-  "generated_at": "2026-12-10 21:48 CST"
+  "generated_at": "2026-12-11 21:47 CST"
 }
