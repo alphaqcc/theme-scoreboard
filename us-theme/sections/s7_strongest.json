@@ -1,19 +1,94 @@
 {
-  "theme_code": "UFO",
-  "theme_name": "Procure Space ETF",
-  "ret_1d_pct": -1.2779,
-  "asof": "2026-12-10",
-  "holdings_source": "no data",
-  "holdings_asof": null,
-  "holdings": [],
-  "etf_self": {
-    "ticker": "UFO",
-    "price_source": "theme_panel (Yahoo adjClose)",
-    "ret_1d_pct": -1.2779,
-    "ann_vol_pct": null,
-    "beta_vs_spy": null,
-    "dist_52w_low_pct": 11.4563,
-    "boll_position": 0.5527,
-    "td_count": 4
-  }
+  "theme_code": "BSKT-PQC-HW",
+  "theme_name": "PQC Hardware Basket (equal-weight)",
+  "ret_1d_pct": 3.5739,
+  "asof": "2026-12-11",
+  "holdings_source": "basket members (theme_library.csv / baskets.csv); equal-weight basket",
+  "holdings_asof": "2026-12-11",
+  "holdings": [
+    {
+      "ticker": "LSCC",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": 8.9799,
+      "ann_vol_pct": 71.7398,
+      "beta_vs_spy": 2.99,
+      "dist_52w_low_pct": 107.3894,
+      "boll_position": 0.9132,
+      "td_count": 0,
+      "weight_pct": 14.2857
+    },
+    {
+      "ticker": "RMBS",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": 6.2019,
+      "ann_vol_pct": 83.1021,
+      "beta_vs_spy": 3.3512,
+      "dist_52w_low_pct": 24.6571,
+      "boll_position": 0.7998,
+      "td_count": 0,
+      "weight_pct": 14.2857
+    },
+    {
+      "ticker": "STM",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": 4.215,
+      "ann_vol_pct": 65.2001,
+      "beta_vs_spy": 2.7589,
+      "dist_52w_low_pct": 62.5347,
+      "boll_position": 0.3791,
+      "td_count": 0,
+      "weight_pct": 14.2857
+    },
+    {
+      "ticker": "MCHP",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": 4.021,
+      "ann_vol_pct": 55.2628,
+      "beta_vs_spy": 2.2397,
+      "dist_52w_low_pct": 8.2113,
+      "boll_position": 0.4535,
+      "td_count": 5,
+      "weight_pct": 14.2857
+    },
+    {
+      "ticker": "IFNNY",
+      "price_source": "yahoo",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": 1.8946,
+      "ann_vol_pct": 60.6124,
+      "beta_vs_spy": 2.7022,
+      "dist_52w_low_pct": 20.1977,
+      "boll_position": 0.3258,
+      "td_count": 3,
+      "weight_pct": 14.2857
+    },
+    {
+      "ticker": "NXPI",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": 0.2945,
+      "ann_vol_pct": 52.4473,
+      "beta_vs_spy": 1.8166,
+      "dist_52w_low_pct": 36.0832,
+      "boll_position": 0.4217,
+      "td_count": 5,
+      "weight_pct": 14.2857
+    },
+    {
+      "ticker": "LAES",
+      "price_source": "yahoo",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": -0.59,
+      "ann_vol_pct": 107.2669,
+      "beta_vs_spy": 3.0191,
+      "dist_52w_low_pct": 250.3118,
+      "boll_position": 0.8012,
+      "td_count": 1,
+      "weight_pct": 14.2857
+    }
+  ]
 }
