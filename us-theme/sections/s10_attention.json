@@ -1,76 +1,10 @@
 {
   "asof": "20261211",
-  "fetched_at_cst": "2026-12-12T21:45:20+08:00",
-  "source": "altindex_live",
+  "fetched_at_cst": "2026-12-13T21:44:44+08:00",
+  "source": "unavailable",
   "source_url": "https://altindex.com/wallstreetbets",
-  "snapshot_label": "December 12, 2026 at 5:45 AM PST",
-  "fetch_error": null,
+  "snapshot_label": null,
+  "fetch_error": "AltIndex live fetch failed: AltIndex page fetched but no table rows parsed",
   "note": "AltIndex WSB 热榜：过去 24h 提及量排名，约每 15 分钟更新；页面显示价为滞后收盘价。SA Quant 评分：Seeking Alpha 正文付费、评分不在文字层，抓取不到时写“未查到”，不编数。",
-  "rows": [
-    {
-      "rank": 1,
-      "company": "NVIDIA",
-      "ticker": "NVDA",
-      "mentions_24h": 1112,
-      "mentions_change_pct": 45.9,
-      "sentiment": "Bearish",
-      "price": 127.53,
-      "price_change_pct": 1.6,
-      "ai_score": 62,
-      "sa_quant_rating": null,
-      "sa_quant_source": "未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）"
-    },
-    {
-      "rank": 2,
-      "company": "Anthropic",
-      "ticker": "ANT",
-      "mentions_24h": 731,
-      "mentions_change_pct": 17.0,
-      "sentiment": "Neutral",
-      "price": 121.64,
-      "price_change_pct": 4.7,
-      "ai_score": 76,
-      "sa_quant_rating": null,
-      "sa_quant_source": "未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）"
-    },
-    {
-      "rank": 3,
-      "company": "Google",
-      "ticker": "GOOG",
-      "mentions_24h": 489,
-      "mentions_change_pct": 57.2,
-      "sentiment": "Bearish",
-      "price": 264.8,
-      "price_change_pct": 1.3,
-      "ai_score": 53,
-      "sa_quant_rating": null,
-      "sa_quant_source": "未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）"
-    },
-    {
-      "rank": 4,
-      "company": "Oracle",
-      "ticker": "ORCL",
-      "mentions_24h": 169,
-      "mentions_change_pct": 56.5,
-      "sentiment": "Neutral",
-      "price": 97.18,
-      "price_change_pct": 0.4,
-      "ai_score": 48,
-      "sa_quant_rating": null,
-      "sa_quant_source": "未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）"
-    },
-    {
-      "rank": 5,
-      "company": "Meta",
-      "ticker": "META",
-      "mentions_24h": 135,
-      "mentions_change_pct": 68.8,
-      "sentiment": "Bullish",
-      "price": 687.34,
-      "price_change_pct": 5.9,
-      "ai_score": 48,
-      "sa_quant_rating": null,
-      "sa_quant_source": "未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）"
-    }
-  ]
+  "rows": []
 }
