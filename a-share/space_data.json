@@ -1,14 +1,14 @@
 {
-  "generated_at_cst": "2026-12-14 21:49:20 CST",
-  "data_asof": "20261214",
-  "panel_asof": "20261214",
+  "generated_at_cst": "2026-12-15 21:48:37 CST",
+  "data_asof": "20261215",
+  "panel_asof": "20261215",
   "last_trigger_date": "20261208",
-  "panel_rows": 704793,
+  "panel_rows": 705177,
   "panel_concepts": 385,
   "counts": {
     "triggers_total": 4722,
-    "scored_total": 4721,
-    "pending_total": 1
+    "scored_total": 4722,
+    "pending_total": 0
   },
   "latest_trigger_date": "20261208",
   "latest_triggers_top10_by_ret": [
@@ -24,9 +24,9 @@
   ],
   "recent_30d": {
     "n_triggers": 319,
-    "n_scored": 318,
+    "n_scored": 319,
     "mean_excess5_pct": 1.06,
-    "win_rate_excess5_pct": 60.7
+    "win_rate_excess5_pct": 60.8
   },
   "latest_monthly": {
     "month": "2026-11",
