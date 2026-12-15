@@ -1,5 +1,5 @@
 {
-  "asof": "20261211",
+  "asof": "20261214",
   "n_scored_total": 1607,
   "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 1 行）：20261209 BSKT-CRYPTO。",
   "rows": [
@@ -196,7 +196,7 @@
       "win_excess2_pct": 52.24,
       "win_excess3_pct": 59.7,
       "win_excess5_pct": 59.7,
-      "beta_vs_spy": 1.39,
+      "beta_vs_spy": 1.4,
       "n_excess5_scored": 67
     },
     {
@@ -261,12 +261,12 @@
       "n_scored": 138,
       "mean_fwd5_pct": 0.36,
       "mean_excess2_pct": -0.27,
-      "mean_excess3_pct": -0.07,
+      "mean_excess3_pct": -0.17,
       "mean_excess5_pct": 0.19,
       "win_excess2_pct": 42.03,
-      "win_excess3_pct": 43.8,
+      "win_excess3_pct": 43.48,
       "win_excess5_pct": 44.53,
-      "beta_vs_spy": 2.12,
+      "beta_vs_spy": 2.13,
       "n_excess5_scored": 137
     },
     {

@@ -1,10 +1,10 @@
 {
-  "version": "v1.1.5",
-  "generated_at_cst": "2026-12-14 21:46:24 CST",
-  "data_asof": "20261211",
-  "panel_asof": "20261211",
+  "version": "v1.1.6",
+  "generated_at_cst": "2026-12-15 21:45:23 CST",
+  "data_asof": "20261214",
+  "panel_asof": "20261214",
   "last_trigger_date": "20261209",
-  "panel_rows": 162786,
+  "panel_rows": 162823,
   "panel_themes": 37,
   "files": [
     {
@@ -15,8 +15,8 @@
     },
     {
       "name": "outcomes.csv",
-      "bytes": 121457,
-      "sha256": "84b184dd40f0417ce229eb934f2b96b39d19de3efba09b726a56e7bb03829761",
+      "bytes": 121475,
+      "sha256": "da932e1971d1f96387258c88efbb654dafefe0ffd7fcbdccfaf04e4156133e14",
       "rows": 1607
     },
     {
