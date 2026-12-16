@@ -1,2 +1,1 @@
 kind,trigger_date,bk_code,concept_name,family,ret_1d_pct,days_elapsed_trading,window_completed_on_panel_asof,excess2_pct,excess3_pct,excess5_pct,win2,win3,win5
-newly_completed,20261208,886008,减速器,机器人与低空,5.09,,fwd5,0.55,0.85,3.99,1,1,1
