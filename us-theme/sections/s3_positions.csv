@@ -1,38 +1,38 @@
 theme_code,theme_name,kind,level,n_members,n_covered,asof,pct_near_lower_band,pct_below_lower_band,pct_td8,pct_td9,median_dist_52w_low_pct,pct_within10pct_52w_low,median_dist_3y_low_pct,pct_within10pct_3y_low
-QTUM,Defiance Quantum ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,19.0059,0.0,142.0038,0.0
-REMX,VanEck Rare Earth/Strategic Metals ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,5.1355,100.0,37.9084,0.0
-BLOK,Amplify Blockchain ETF,etf_proxy,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,0.0,100.0,70.7959,0.0
-UFO,Procure Space ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,10.8056,0.0,166.844,0.0
-ARKX,ARK Space Exploration & Innovation ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,11.339,0.0,98.0687,0.0
-XBI,SPDR S&P Biotech ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,31.3715,0.0,124.3794,0.0
-SMH,VanEck Semiconductor ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,22.6774,0.0,158.8227,0.0
-TAN,Invesco Solar ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,8.6547,100.0,41.7979,0.0
-LIT,Global X Lithium & Battery Tech ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,3.9631,100.0,71.6303,0.0
-URA,Global X Uranium ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,7.2042,100.0,48.5242,0.0
-HACK,ETFMG Prime Cyber Security ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,89.8854,0.0,133.7558,0.0
-ICLN,iShares Global Clean Energy ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,4.263,100.0,39.5494,0.0
-ARKK,ARK Innovation ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,8.8161,100.0,75.1203,0.0
-XOP,SPDR S&P Oil & Gas Exploration ETF,etf_proxy,etf,1,1,2026-12-14,100.0,100.0,0.0,0.0,27.2251,0.0,57.8271,0.0
-GDX,VanEck Gold Miners ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,10.9795,0.0,200.0736,0.0
-KRE,SPDR S&P Regional Banking ETF,etf_proxy,etf,1,1,2026-12-14,100.0,100.0,0.0,100.0,0.0067,100.0,43.5715,0.0
-XRT,SPDR S&P Retail ETF,etf_proxy,etf,1,1,2026-12-14,100.0,0.0,0.0,100.0,9.6412,100.0,39.5273,0.0
-IYT,iShares Transportation Average ETF,etf_proxy,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,9.293,100.0,44.4718,0.0
-BOTZ,Global X Robotics & AI ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,7.5347,100.0,20.8249,0.0
-ARKG,ARK Genomic Revolution ETF,etf_proxy,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,69.8227,0.0,129.8255,0.0
-XME,SPDR S&P Metals & Mining ETF,etf_proxy,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,2.7273,100.0,71.1244,0.0
-BSKT-QUANTUM,Junk quantum basket (equal-weight),junk_basket,basket,4,4,2026-12-14,0.0,0.0,0.0,0.0,36.2384,0.0,1179.8841,0.0
-BSKT-RARE,Junk rare-earth basket (equal-weight),junk_basket,basket,3,3,2026-12-14,0.0,0.0,0.0,0.0,7.0564,66.6667,168.595,0.0
-BSKT-CRYPTO,Junk crypto basket (equal-weight),junk_basket,basket,9,9,2026-12-14,11.1111,0.0,0.0,0.0,2.0305,66.6667,161.8442,33.3333
-BSKT-SPACE,Junk space basket (equal-weight),junk_basket,basket,5,5,2026-12-14,0.0,0.0,0.0,0.0,9.1647,60.0,601.1835,20.0
-XLB,Materials Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,11.0828,0.0,35.9374,0.0
-XLC,Communication Services Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,0.0,0.0,0.0,0.0,8.959,100.0,61.111,0.0
-XLE,Energy Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,100.0,0.0,0.0,36.8219,0.0,59.4583,0.0
-XLF,Financial Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,100.0,100.0,0.0,13.0277,0.0,55.589,0.0
-XLI,Industrial Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,6.8218,100.0,55.1727,0.0
-XLK,Technology Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,20.4327,0.0,71.8457,0.0
-XLP,Consumer Staples Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,18.4621,0.0,37.7723,0.0
-XLRE,Real Estate Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,11.7685,0.0,32.7296,0.0
-XLU,Utilities Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,7.3885,100.0,52.3417,0.0
-XLV,Health Care Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,25.9259,0.0,42.1763,0.0
-XLY,Consumer Discretionary Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-14,100.0,0.0,0.0,0.0,9.7054,100.0,38.8663,0.0
-BSKT-PQC-HW,PQC Hardware Basket (equal-weight),theme_basket,basket,7,7,2026-12-14,14.2857,0.0,0.0,0.0,36.0832,14.2857,118.4628,0.0
+QTUM,Defiance Quantum ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,19.3894,0.0,139.4746,0.0
+REMX,VanEck Rare Earth/Strategic Metals ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,4.7076,100.0,37.3471,0.0
+BLOK,Amplify Blockchain ETF,etf_proxy,etf,1,1,2026-12-15,100.0,0.0,100.0,0.0,0.0,100.0,69.2786,0.0
+UFO,Procure Space ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,10.6925,0.0,166.5715,0.0
+ARKX,ARK Space Exploration & Innovation ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,10.4544,0.0,96.495,0.0
+XBI,SPDR S&P Biotech ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,30.6299,0.0,123.1127,0.0
+SMH,VanEck Semiconductor ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,21.1103,0.0,150.1215,0.0
+TAN,Invesco Solar ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,7.7421,100.0,40.607,0.0
+LIT,Global X Lithium & Battery Tech ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,100.0,0.0,3.6745,100.0,71.1539,0.0
+URA,Global X Uranium ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,6.7936,100.0,47.9553,0.0
+HACK,ETFMG Prime Cyber Security ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,93.6059,0.0,135.961,0.0
+ICLN,iShares Global Clean Energy ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,3.4682,100.0,38.4856,0.0
+ARKK,ARK Innovation ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,9.3199,100.0,75.9311,0.0
+XOP,SPDR S&P Oil & Gas Exploration ETF,etf_proxy,etf,1,1,2026-12-15,100.0,100.0,100.0,0.0,24.2669,0.0,54.1574,0.0
+GDX,VanEck Gold Miners ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,11.7982,0.0,202.2872,0.0
+KRE,SPDR S&P Regional Banking ETF,etf_proxy,etf,1,1,2026-12-15,100.0,100.0,0.0,100.0,0.0,100.0,40.5158,0.0
+XRT,SPDR S&P Retail ETF,etf_proxy,etf,1,1,2026-12-15,100.0,100.0,0.0,100.0,6.5401,100.0,35.5809,0.0
+IYT,iShares Transportation Average ETF,etf_proxy,etf,1,1,2026-12-15,100.0,100.0,0.0,0.0,6.6918,100.0,41.0333,0.0
+BOTZ,Global X Robotics & AI ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,100.0,0.0,7.3153,100.0,20.5783,0.0
+ARKG,ARK Genomic Revolution ETF,etf_proxy,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,67.083,0.0,126.1178,0.0
+XME,SPDR S&P Metals & Mining ETF,etf_proxy,etf,1,1,2026-12-15,100.0,0.0,0.0,0.0,1.3076,100.0,68.7595,0.0
+BSKT-QUANTUM,Junk quantum basket (equal-weight),junk_basket,basket,4,4,2026-12-15,0.0,0.0,0.0,0.0,36.2384,0.0,1179.8841,0.0
+BSKT-RARE,Junk rare-earth basket (equal-weight),junk_basket,basket,3,3,2026-12-15,0.0,0.0,0.0,0.0,7.0564,66.6667,160.6061,0.0
+BSKT-CRYPTO,Junk crypto basket (equal-weight),junk_basket,basket,9,9,2026-12-15,11.1111,0.0,0.0,0.0,2.0305,66.6667,161.8442,33.3333
+BSKT-SPACE,Junk space basket (equal-weight),junk_basket,basket,5,5,2026-12-15,0.0,0.0,0.0,0.0,9.1647,60.0,601.1835,20.0
+XLB,Materials Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,100.0,0.0,0.0,8.5942,100.0,32.892,0.0
+XLC,Communication Services Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,0.0,0.0,0.0,0.0,8.1181,100.0,59.8677,0.0
+XLE,Energy Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,100.0,0.0,0.0,33.723,0.0,55.8467,0.0
+XLF,Financial Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,100.0,0.0,100.0,11.2373,0.0,52.1976,0.0
+XLI,Industrial Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,0.0,0.0,0.0,4.8719,100.0,50.8998,0.0
+XLK,Technology Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,0.0,100.0,0.0,19.4971,0.0,70.5108,0.0
+XLP,Consumer Staples Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,100.0,0.0,0.0,16.9322,0.0,34.8161,0.0
+XLRE,Real Estate Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,0.0,0.0,0.0,11.6915,0.0,32.6381,0.0
+XLU,Utilities Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,0.0,0.0,0.0,6.7261,100.0,51.402,0.0
+XLV,Health Care Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,0.0,0.0,0.0,24.1542,0.0,40.176,0.0
+XLY,Consumer Discretionary Select Sector SPDR,benchmark_spdr,etf,1,1,2026-12-15,100.0,0.0,100.0,0.0,8.0232,100.0,36.737,0.0
+BSKT-PQC-HW,PQC Hardware Basket (equal-weight),theme_basket,basket,7,7,2026-12-15,0.0,0.0,0.0,0.0,36.0832,14.2857,118.4628,0.0

@@ -1,46 +1,58 @@
 {
-  "theme_code": "BSKT-RARE",
-  "theme_name": "Junk rare-earth basket (equal-weight)",
-  "ret_1d_pct": 1.0927,
-  "asof": "2026-12-14",
+  "theme_code": "BSKT-QUANTUM",
+  "theme_name": "Junk quantum basket (equal-weight)",
+  "ret_1d_pct": 3.032,
+  "asof": "2026-12-15",
   "holdings_source": "basket members (theme_library.csv / baskets.csv); equal-weight basket",
-  "holdings_asof": "2026-12-14",
+  "holdings_asof": "2026-12-15",
   "holdings": [
     {
-      "ticker": "LYSCF",
-      "price_source": "yahoo",
-      "last_price_date": "2026-12-14",
-      "ret_1d_pct": 3.9446,
-      "ann_vol_pct": 58.7296,
-      "beta_vs_spy": 1.4352,
-      "dist_52w_low_pct": 27.6178,
-      "boll_position": 0.787,
-      "td_count": 0,
-      "weight_pct": 33.3333
-    },
-    {
-      "ticker": "UUUU",
+      "ticker": "QUBT",
       "price_source": "dataset",
       "last_price_date": "2026-12-11",
-      "ret_1d_pct": 1.3359,
-      "ann_vol_pct": 83.6062,
-      "beta_vs_spy": 2.8626,
-      "dist_52w_low_pct": 7.0564,
-      "boll_position": 0.2843,
-      "td_count": 6,
-      "weight_pct": 33.3333
+      "ret_1d_pct": -1.087,
+      "ann_vol_pct": 88.1855,
+      "beta_vs_spy": 3.2646,
+      "dist_52w_low_pct": 24.9428,
+      "boll_position": 0.6227,
+      "td_count": 4,
+      "weight_pct": 25.0
     },
     {
-      "ticker": "MP",
+      "ticker": "IONQ",
       "price_source": "dataset",
       "last_price_date": "2026-12-11",
-      "ret_1d_pct": -2.9209,
-      "ann_vol_pct": 68.0224,
-      "beta_vs_spy": 2.0905,
-      "dist_52w_low_pct": 4.4161,
-      "boll_position": 0.2783,
-      "td_count": 5,
-      "weight_pct": 33.3333
+      "ret_1d_pct": -3.3977,
+      "ann_vol_pct": 96.6935,
+      "beta_vs_spy": 3.3244,
+      "dist_52w_low_pct": 39.9614,
+      "boll_position": 0.619,
+      "td_count": 3,
+      "weight_pct": 25.0
+    },
+    {
+      "ticker": "RGTI",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": -3.6585,
+      "ann_vol_pct": 98.0482,
+      "beta_vs_spy": 3.6138,
+      "dist_52w_low_pct": 43.4358,
+      "boll_position": 0.6484,
+      "td_count": 3,
+      "weight_pct": 25.0
+    },
+    {
+      "ticker": "QBTS",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": -6.4935,
+      "ann_vol_pct": 105.0472,
+      "beta_vs_spy": 3.8107,
+      "dist_52w_low_pct": 32.5153,
+      "boll_position": 0.5255,
+      "td_count": 3,
+      "weight_pct": 25.0
     }
   ]
 }
