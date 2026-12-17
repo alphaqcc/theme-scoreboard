@@ -1,2 +1,3 @@
 trigger_date,theme_code,theme_name,elapsed_trading_days,expiry_2d,expiry_3d,expiry_5d
-20261209,BSKT-CRYPTO,Junk crypto basket (equal-weight),4,20261211,20261214,
+20261216,ARKG,ARK Genomic Revolution ETF,0,,,
+20261216,SMH,VanEck Semiconductor ETF,0,,,

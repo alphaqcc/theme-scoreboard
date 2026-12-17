@@ -1,32 +1,41 @@
 {
-  "generated_at_cst": "2026-12-16 21:45:49 CST",
-  "data_asof": "20261215",
-  "panel_asof": "20261215",
-  "last_trigger_date": "20261209",
-  "panel_rows": 162860,
+  "generated_at_cst": "2026-12-17 21:45:47 CST",
+  "data_asof": "20261216",
+  "panel_asof": "20261216",
+  "last_trigger_date": "20261216",
+  "panel_rows": 162897,
   "panel_themes": 37,
   "counts": {
-    "triggers_total": 1607,
-    "scored_total": 1606,
-    "pending_total": 1
+    "triggers_total": 1609,
+    "scored_total": 1607,
+    "pending_total": 2
   },
-  "latest_trigger_date": "20261209",
+  "latest_trigger_date": "20261216",
   "latest_triggers_top10_by_ret": [
     {
-      "trigger_date": "20261209",
-      "theme_code": "BSKT-CRYPTO",
-      "theme_name": "Junk crypto basket (equal-weight)",
-      "group": "垃圾动量",
-      "ret_1d": 10.42,
+      "trigger_date": "20261216",
+      "theme_code": "ARKG",
+      "theme_name": "ARK Genomic Revolution ETF",
+      "group": "生物科技",
+      "ret_1d": 5.86,
       "rank_all": 1,
+      "is_broad_day": false
+    },
+    {
+      "trigger_date": "20261216",
+      "theme_code": "SMH",
+      "theme_name": "VanEck Semiconductor ETF",
+      "group": "半导体",
+      "ret_1d": 5.54,
+      "rank_all": 2,
       "is_broad_day": false
     }
   ],
   "recent_30d": {
-    "n_triggers": 19,
-    "n_scored": 18,
-    "mean_excess5_pct": 3.19,
-    "win_rate_excess5_pct": 77.8
+    "n_triggers": 21,
+    "n_scored": 19,
+    "mean_excess5_pct": 2.42,
+    "win_rate_excess5_pct": 73.7
   },
   "latest_monthly": {
     "month": "2026-11",
@@ -46,7 +55,7 @@
   "feature_coverage": {
     "volume": {
       "first_filled": "20261209",
-      "n_filled": 1
+      "n_filled": 3
     },
     "leader": {
       "first_filled": "20261209",
@@ -54,7 +63,7 @@
     },
     "has_real_catalyst": {
       "first_filled": "20261123",
-      "n_filled": 18
+      "n_filled": 20
     }
   },
   "disclaimer": "记录与评分，不构成买卖建议。公开页为静态快照，可能滞后；最新数据以工作区数据包为准。"

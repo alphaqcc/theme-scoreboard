@@ -1,17 +1,38 @@
 {
-  "asof": "20261215",
-  "n_pending": 1,
+  "asof": "20261216",
+  "n_pending": 2,
   "pending": [
+    {
+      "trigger_date": "20261216",
+      "theme_code": "ARKG",
+      "theme_name": "ARK Genomic Revolution ETF",
+      "elapsed_trading_days": 0,
+      "expiry_2d": null,
+      "expiry_3d": null,
+      "expiry_5d": null
+    },
+    {
+      "trigger_date": "20261216",
+      "theme_code": "SMH",
+      "theme_name": "VanEck Semiconductor ETF",
+      "elapsed_trading_days": 0,
+      "expiry_2d": null,
+      "expiry_3d": null,
+      "expiry_5d": null
+    }
+  ],
+  "just_completed_5d": [
     {
       "trigger_date": "20261209",
       "theme_code": "BSKT-CRYPTO",
       "theme_name": "Junk crypto basket (equal-weight)",
-      "elapsed_trading_days": 4,
-      "expiry_2d": "20261211",
-      "expiry_3d": "20261214",
-      "expiry_5d": null
+      "excess2": -10.75,
+      "excess3": -13.52,
+      "excess5": -11.5,
+      "win2": false,
+      "win3": false,
+      "win5": false
     }
   ],
-  "just_completed_5d": [],
   "note": "elapsed_trading_days 按面板交易日历计；expiry_* 为触发日后第 2/3/5 个面板交易日；胜负以 excess>0 计。"
 }

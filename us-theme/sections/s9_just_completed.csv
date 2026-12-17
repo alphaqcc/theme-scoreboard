@@ -1,4 +1,2 @@
 trigger_date,theme_code,theme_name,excess2,excess3,excess5,win2,win3,win5
-20261127,BSKT-PQC-HW,PQC Hardware Basket (equal-weight),12.22,15.8,21.88,True,True,True
-20261127,TAN,Invesco Solar ETF,1.86,0.91,0.22,True,True,True
-20261127,URA,Global X Uranium ETF,1.67,1.67,0.08,True,True,True
+20261209,BSKT-CRYPTO,Junk crypto basket (equal-weight),-10.75,-13.52,-11.5,False,False,False

@@ -1,7 +1,7 @@
 {
-  "asof": "20261215",
-  "n_scored_total": 1607,
-  "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 1 行）：20261209 BSKT-CRYPTO。",
+  "asof": "20261216",
+  "n_scored_total": 1609,
+  "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 2 行）：20261216 ARKG、20261216 SMH。",
   "rows": [
     {
       "theme_code": "BSKT-QUANTUM",
@@ -76,7 +76,7 @@
     {
       "theme_code": "ARKG",
       "theme_name": "ARK Genomic Revolution ETF",
-      "n_scored": 61,
+      "n_scored": 62,
       "mean_fwd5_pct": 1.54,
       "mean_excess2_pct": 1.02,
       "mean_excess3_pct": 0.75,
@@ -259,15 +259,15 @@
       "theme_code": "BSKT-CRYPTO",
       "theme_name": "Junk crypto basket (equal-weight)",
       "n_scored": 138,
-      "mean_fwd5_pct": 0.36,
+      "mean_fwd5_pct": 0.24,
       "mean_excess2_pct": -0.27,
       "mean_excess3_pct": -0.17,
-      "mean_excess5_pct": 0.19,
+      "mean_excess5_pct": 0.1,
       "win_excess2_pct": 42.03,
       "win_excess3_pct": 43.48,
-      "win_excess5_pct": 44.53,
+      "win_excess5_pct": 44.2,
       "beta_vs_spy": 2.12,
-      "n_excess5_scored": 137
+      "n_excess5_scored": 138
     },
     {
       "theme_code": "TAN",
@@ -308,7 +308,7 @@
       "win_excess2_pct": 33.33,
       "win_excess3_pct": 33.33,
       "win_excess5_pct": 44.44,
-      "beta_vs_spy": 1.31,
+      "beta_vs_spy": 1.3,
       "n_excess5_scored": 9
     },
     {
@@ -370,7 +370,7 @@
     {
       "theme_code": "SMH",
       "theme_name": "VanEck Semiconductor ETF",
-      "n_scored": 80,
+      "n_scored": 81,
       "mean_fwd5_pct": -0.68,
       "mean_excess2_pct": -0.12,
       "mean_excess3_pct": -0.58,
@@ -490,7 +490,7 @@
       "win_excess2_pct": 33.78,
       "win_excess3_pct": 36.49,
       "win_excess5_pct": 36.49,
-      "beta_vs_spy": 2.01,
+      "beta_vs_spy": 2.0,
       "n_excess5_scored": 74
     },
     {

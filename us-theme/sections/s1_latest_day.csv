@@ -1,38 +1,38 @@
 theme_code,theme_name,group,ret_1d_pct,rank,triggered,ge5_raw,stale,last_bar,volume
-BSKT-QUANTUM,Junk quantum basket (equal-weight),垃圾动量,3.03,1,False,False,False,20261215,63495100
-HACK,ETFMG Prime Cyber Security ETF,网络安全,1.96,2,False,False,False,20261215,757000
-BSKT-PQC-HW,PQC Hardware Basket (equal-weight),后量子硬件,1.08,3,False,False,False,20261215,103686000
-GDX,VanEck Gold Miners ETF,贵金属,0.74,4,False,False,False,20261215,24504700
-ARKK,ARK Innovation ETF,创新成长,0.46,5,False,False,False,20261215,2867900
-QTUM,Defiance Quantum ETF,量子计算,0.32,6,False,False,False,20261215,234400
-BSKT-CRYPTO,Junk crypto basket (equal-weight),垃圾动量,0.13,7,False,False,False,20261215,245105300
-XLRE,Real Estate Select Sector SPDR,基准对照,-0.07,8,False,False,False,20261215,6315600
-UFO,Procure Space ETF,商业航天,-0.1,9,False,False,False,20261215,208100
-BOTZ,Global X Robotics & AI ETF,机器人,-0.2,10,False,False,False,20261215,1152700
-LIT,Global X Lithium & Battery Tech ETF,稀土与关键金属,-0.28,11,False,False,False,20261215,183200
-ICLN,iShares Global Clean Energy ETF,能源转型,-0.35,12,False,False,False,20261215,5320400
-URA,Global X Uranium ETF,能源转型,-0.38,13,False,False,False,20261215,3251200
-REMX,VanEck Rare Earth/Strategic Metals ETF,稀土与关键金属,-0.41,14,False,False,False,20261215,783300
-XBI,SPDR S&P Biotech ETF,生物科技,-0.56,15,False,False,False,20261215,10168000
-XLU,Utilities Select Sector SPDR,基准对照,-0.62,16,False,False,False,20261215,27858400
-BSKT-SPACE,Junk space basket (equal-weight),垃圾动量,-0.68,17,False,False,False,20261215,57688500
-XLC,Communication Services Select Sector SPDR,基准对照,-0.77,18,False,False,False,20261215,4836300
-XLK,Technology Select Sector SPDR,基准对照,-0.78,19,False,False,False,20261215,12005400
-ARKX,ARK Space Exploration & Innovation ETF,商业航天,-0.79,20,False,False,False,20261215,304000
-TAN,Invesco Solar ETF,能源转型,-0.84,21,False,False,False,20261215,1687700
-BLOK,Amplify Blockchain ETF,加密与区块链,-0.89,22,False,False,False,20261215,273800
-SMH,VanEck Semiconductor ETF,半导体,-1.28,23,False,False,False,20261215,7581400
-XLP,Consumer Staples Select Sector SPDR,基准对照,-1.29,24,False,False,False,20261215,17352600
-XME,SPDR S&P Metals & Mining ETF,稀土与关键金属,-1.38,25,False,False,False,20261215,1668900
-XLV,Health Care Select Sector SPDR,基准对照,-1.41,26,False,False,False,20261215,14720400
-XLY,Consumer Discretionary Select Sector SPDR,基准对照,-1.53,27,False,False,False,20261215,6019800
-XLF,Financial Select Sector SPDR,基准对照,-1.58,28,False,False,False,20261215,79872000
-ARKG,ARK Genomic Revolution ETF,生物科技,-1.61,29,False,False,False,20261215,2064800
-XLI,Industrial Select Sector SPDR,基准对照,-1.83,30,False,False,False,20261215,9729500
-KRE,SPDR S&P Regional Banking ETF,金融,-2.13,31,False,False,False,20261215,41377900
-IYT,iShares Transportation Average ETF,运输,-2.15,32,False,False,False,20261215,618400
-XLB,Materials Select Sector SPDR,基准对照,-2.24,33,False,False,False,20261215,13639300
-XLE,Energy Select Sector SPDR,基准对照,-2.26,34,False,False,False,20261215,49496000
-XOP,SPDR S&P Oil & Gas Exploration ETF,传统能源,-2.33,35,False,False,False,20261215,4149200
-XRT,SPDR S&P Retail ETF,消费与零售,-2.83,36,False,False,False,20261215,5097700
-BSKT-RARE,Junk rare-earth basket (equal-weight),垃圾动量,-3.44,37,False,False,False,20261215,16047800
+ARKG,ARK Genomic Revolution ETF,生物科技,5.86,1,True,True,False,20261216,1862900
+SMH,VanEck Semiconductor ETF,半导体,5.54,2,True,True,False,20261216,11124700
+XLK,Technology Select Sector SPDR,基准对照,2.99,3,False,False,False,20261216,14774200
+QTUM,Defiance Quantum ETF,量子计算,2.77,4,False,False,False,20261216,556100
+ARKK,ARK Innovation ETF,创新成长,2.3,5,False,False,False,20261216,2706500
+BSKT-CRYPTO,Junk crypto basket (equal-weight),垃圾动量,2.08,6,False,False,False,20261216,292947000
+BSKT-PQC-HW,PQC Hardware Basket (equal-weight),后量子硬件,1.97,7,False,False,False,20261216,118029400
+LIT,Global X Lithium & Battery Tech ETF,稀土与关键金属,1.73,8,False,False,False,20261216,120500
+REMX,VanEck Rare Earth/Strategic Metals ETF,稀土与关键金属,1.73,9,False,False,False,20261216,665700
+BOTZ,Global X Robotics & AI ETF,机器人,1.57,10,False,False,False,20261216,1361700
+HACK,ETFMG Prime Cyber Security ETF,网络安全,1.57,11,False,False,False,20261216,1009600
+ICLN,iShares Global Clean Energy ETF,能源转型,1.33,12,False,False,False,20261216,5523700
+BLOK,Amplify Blockchain ETF,加密与区块链,1.28,13,False,False,False,20261216,266200
+TAN,Invesco Solar ETF,能源转型,1.26,14,False,False,False,20261216,504000
+XBI,SPDR S&P Biotech ETF,生物科技,0.96,15,False,False,False,20261216,7521200
+XRT,SPDR S&P Retail ETF,消费与零售,0.75,16,False,False,False,20261216,4740600
+XLC,Communication Services Select Sector SPDR,基准对照,0.73,17,False,False,False,20261216,7511300
+XLF,Financial Select Sector SPDR,基准对照,0.68,18,False,False,False,20261216,55855800
+XLI,Industrial Select Sector SPDR,基准对照,0.58,19,False,False,False,20261216,11191800
+XLRE,Real Estate Select Sector SPDR,基准对照,0.57,20,False,False,False,20261216,6743000
+KRE,SPDR S&P Regional Banking ETF,金融,0.5,21,False,False,False,20261216,48914500
+XOP,SPDR S&P Oil & Gas Exploration ETF,传统能源,0.46,22,False,False,False,20261216,2805800
+XLE,Energy Select Sector SPDR,基准对照,0.4,23,False,False,False,20261216,27835800
+XLV,Health Care Select Sector SPDR,基准对照,0.26,24,False,False,False,20261216,13838700
+XLU,Utilities Select Sector SPDR,基准对照,0.17,25,False,False,False,20261216,22450200
+URA,Global X Uranium ETF,能源转型,0.14,26,False,False,False,20261216,3292300
+XME,SPDR S&P Metals & Mining ETF,稀土与关键金属,0.05,27,False,False,False,20261216,1291400
+XLB,Materials Select Sector SPDR,基准对照,-0.13,28,False,False,False,20261216,13146700
+XLP,Consumer Staples Select Sector SPDR,基准对照,-0.2,29,False,False,False,20261216,18934100
+XLY,Consumer Discretionary Select Sector SPDR,基准对照,-0.29,30,False,False,False,20261216,7861000
+IYT,iShares Transportation Average ETF,运输,-0.48,31,False,False,False,20261216,1144200
+BSKT-RARE,Junk rare-earth basket (equal-weight),垃圾动量,-0.49,32,False,False,False,20261216,17735300
+ARKX,ARK Space Exploration & Innovation ETF,商业航天,-0.55,33,False,False,False,20261216,185000
+UFO,Procure Space ETF,商业航天,-0.61,34,False,False,False,20261216,230000
+GDX,VanEck Gold Miners ETF,贵金属,-0.9,35,False,False,False,20261216,18549400
+BSKT-SPACE,Junk space basket (equal-weight),垃圾动量,-1.36,36,False,False,False,20261216,85713700
+BSKT-QUANTUM,Junk quantum basket (equal-weight),垃圾动量,-1.4,37,False,False,False,20261216,58156100
