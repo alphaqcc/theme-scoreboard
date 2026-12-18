@@ -1,9 +1,9 @@
 {
-  "generated_at_cst": "2026-12-17 21:47:40 CST",
-  "data_asof": "20261217",
-  "panel_asof": "20261217",
+  "generated_at_cst": "2026-12-18 21:48:18 CST",
+  "data_asof": "20261218",
+  "panel_asof": "20261218",
   "last_trigger_date": "20261208",
-  "panel_rows": 705949,
+  "panel_rows": 706334,
   "panel_concepts": 385,
   "counts": {
     "triggers_total": 4722,

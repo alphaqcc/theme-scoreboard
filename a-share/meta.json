@@ -1,10 +1,10 @@
 {
   "sections_version": 2,
-  "panel_asof": "2026-12-17",
+  "panel_asof": "2026-12-18",
   "stock_asof": "2026-11-24",
-  "stock_lag_sessions": 17,
+  "stock_lag_sessions": 18,
   "hit_max": "2026-12-11",
-  "hs300_end": "2026-12-17",
+  "hs300_end": "2026-12-18",
   "n_concepts": 385,
   "n_panel_day": 385,
   "n_triggered_today": 0,
@@ -19,9 +19,9 @@
     "limit_up_ratio": 375,
     "main_net_inflow": 0
   },
-  "s8_days": 6,
+  "s8_days": 7,
   "s8_first": "2026-12-04",
-  "s8_latest": "2026-12-17",
+  "s8_latest": "2026-12-18",
   "s8_skipped": [
     "2026-12-03",
     "2026-12-07",
@@ -54,5 +54,5 @@
     "section9_rows": 1,
     "section10_rows": 0
   },
-  "generated_at": "2026-12-17 21:51 CST"
+  "generated_at": "2026-12-18 21:52 CST"
 }
