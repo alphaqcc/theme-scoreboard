@@ -1,6 +1,6 @@
 {
-  "asof": "20261216",
-  "n_triggers": 1609,
+  "asof": "20261217",
+  "n_triggers": 1617,
   "note": "只报告、不推荐；分组按触发时点特征，超额直接复用 outcomes.csv，绝不重算。",
   "features": {
     "ret_2d_pct": {

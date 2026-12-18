@@ -1,6 +1,6 @@
 rank,ticker,company,mentions_24h,mentions_change_pct,sentiment,price,price_change_pct,ai_score,sa_quant_rating,sa_quant_source
-1,ANT,Anthropic,14,98.3,Bullish,131.4,1.7,72,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-2,GRAL,Grail,3,50.0,N/A,99.33,14.2,52,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-3,NVDA,NVIDIA,3,99.6,N/A,123.28,3.4,64,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-4,NDAQ,Nasdaq,2,93.9,N/A,109.27,0.5,51,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-5,GOOG,Google,2,98.8,N/A,261.96,1.2,55,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+1,AAPL,Apple,6,200.0,N/A,328.73,0.7,63,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+2,NVDA,NVIDIA,4,33.3,N/A,137.77,11.8,68,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+3,SKYH,Sky Harbour Group,3,,N/A,10.29,1.0,58,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+4,SPCX,SpaceX,3,,N/A,152.41,3.5,66,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+5,COMP,Compass,2,,N/A,10.27,0.1,51,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）

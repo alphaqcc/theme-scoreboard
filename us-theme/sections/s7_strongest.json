@@ -1,19 +1,58 @@
 {
-  "theme_code": "ARKG",
-  "theme_name": "ARK Genomic Revolution ETF",
-  "ret_1d_pct": 5.8597,
-  "asof": "2026-12-16",
-  "holdings_source": "no data",
-  "holdings_asof": null,
-  "holdings": [],
-  "etf_self": {
-    "ticker": "ARKG",
-    "price_source": "theme_panel (Yahoo adjClose)",
-    "ret_1d_pct": 5.8597,
-    "ann_vol_pct": null,
-    "beta_vs_spy": null,
-    "dist_52w_low_pct": 76.8735,
-    "boll_position": 0.6302,
-    "td_count": 0
-  }
+  "theme_code": "BSKT-QUANTUM",
+  "theme_name": "Junk quantum basket (equal-weight)",
+  "ret_1d_pct": 9.2443,
+  "asof": "2026-12-17",
+  "holdings_source": "basket members (theme_library.csv / baskets.csv); equal-weight basket",
+  "holdings_asof": "2026-12-17",
+  "holdings": [
+    {
+      "ticker": "QUBT",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": -1.087,
+      "ann_vol_pct": 88.1855,
+      "beta_vs_spy": 3.2646,
+      "dist_52w_low_pct": 24.9428,
+      "boll_position": 0.6227,
+      "td_count": 4,
+      "weight_pct": 25.0
+    },
+    {
+      "ticker": "IONQ",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": -3.3977,
+      "ann_vol_pct": 96.6935,
+      "beta_vs_spy": 3.3244,
+      "dist_52w_low_pct": 39.9614,
+      "boll_position": 0.619,
+      "td_count": 3,
+      "weight_pct": 25.0
+    },
+    {
+      "ticker": "RGTI",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": -3.6585,
+      "ann_vol_pct": 98.0482,
+      "beta_vs_spy": 3.6138,
+      "dist_52w_low_pct": 43.4358,
+      "boll_position": 0.6484,
+      "td_count": 3,
+      "weight_pct": 25.0
+    },
+    {
+      "ticker": "QBTS",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-11",
+      "ret_1d_pct": -6.4935,
+      "ann_vol_pct": 105.0472,
+      "beta_vs_spy": 3.8107,
+      "dist_52w_low_pct": 32.5153,
+      "boll_position": 0.5255,
+      "td_count": 3,
+      "weight_pct": 25.0
+    }
+  ]
 }

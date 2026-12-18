@@ -1,38 +1,92 @@
 {
-  "generated_at_cst": "2026-12-17 21:45:47 CST",
-  "data_asof": "20261216",
-  "panel_asof": "20261216",
-  "last_trigger_date": "20261216",
-  "panel_rows": 162897,
+  "generated_at_cst": "2026-12-18 21:46:01 CST",
+  "data_asof": "20261217",
+  "panel_asof": "20261217",
+  "last_trigger_date": "20261217",
+  "panel_rows": 162934,
   "panel_themes": 37,
   "counts": {
-    "triggers_total": 1609,
+    "triggers_total": 1617,
     "scored_total": 1607,
-    "pending_total": 2
+    "pending_total": 10
   },
-  "latest_trigger_date": "20261216",
+  "latest_trigger_date": "20261217",
   "latest_triggers_top10_by_ret": [
     {
-      "trigger_date": "20261216",
-      "theme_code": "ARKG",
-      "theme_name": "ARK Genomic Revolution ETF",
-      "group": "生物科技",
-      "ret_1d": 5.86,
+      "trigger_date": "20261217",
+      "theme_code": "BSKT-QUANTUM",
+      "theme_name": "Junk quantum basket (equal-weight)",
+      "group": "垃圾动量",
+      "ret_1d": 9.24,
       "rank_all": 1,
       "is_broad_day": false
     },
     {
-      "trigger_date": "20261216",
-      "theme_code": "SMH",
-      "theme_name": "VanEck Semiconductor ETF",
-      "group": "半导体",
-      "ret_1d": 5.54,
-      "rank_all": 2,
+      "trigger_date": "20261217",
+      "theme_code": "BSKT-SPACE",
+      "theme_name": "Junk space basket (equal-weight)",
+      "group": "垃圾动量",
+      "ret_1d": 6.6,
+      "rank_all": 4,
+      "is_broad_day": false
+    },
+    {
+      "trigger_date": "20261217",
+      "theme_code": "BLOK",
+      "theme_name": "Amplify Blockchain ETF",
+      "group": "加密与区块链",
+      "ret_1d": 5.76,
+      "rank_all": 6,
+      "is_broad_day": false
+    },
+    {
+      "trigger_date": "20261217",
+      "theme_code": "XLK",
+      "theme_name": "Technology Select Sector SPDR",
+      "group": "基准对照",
+      "ret_1d": 5.71,
+      "rank_all": 7,
+      "is_broad_day": false
+    },
+    {
+      "trigger_date": "20261217",
+      "theme_code": "ARKK",
+      "theme_name": "ARK Innovation ETF",
+      "group": "创新成长",
+      "ret_1d": 5.53,
+      "rank_all": 8,
+      "is_broad_day": false
+    },
+    {
+      "trigger_date": "20261217",
+      "theme_code": "BSKT-PQC-HW",
+      "theme_name": "PQC Hardware Basket (equal-weight)",
+      "group": "后量子硬件",
+      "ret_1d": 5.42,
+      "rank_all": 9,
+      "is_broad_day": false
+    },
+    {
+      "trigger_date": "20261217",
+      "theme_code": "QTUM",
+      "theme_name": "Defiance Quantum ETF",
+      "group": "量子计算",
+      "ret_1d": 5.35,
+      "rank_all": 10,
+      "is_broad_day": false
+    },
+    {
+      "trigger_date": "20261217",
+      "theme_code": "URA",
+      "theme_name": "Global X Uranium ETF",
+      "group": "能源转型",
+      "ret_1d": 5.03,
+      "rank_all": 11,
       "is_broad_day": false
     }
   ],
   "recent_30d": {
-    "n_triggers": 21,
+    "n_triggers": 29,
     "n_scored": 19,
     "mean_excess5_pct": 2.42,
     "win_rate_excess5_pct": 73.7
@@ -55,15 +109,15 @@
   "feature_coverage": {
     "volume": {
       "first_filled": "20261209",
-      "n_filled": 3
+      "n_filled": 11
     },
     "leader": {
       "first_filled": "20261209",
-      "n_filled": 1
+      "n_filled": 4
     },
     "has_real_catalyst": {
       "first_filled": "20261123",
-      "n_filled": 20
+      "n_filled": 28
     }
   },
   "disclaimer": "记录与评分，不构成买卖建议。公开页为静态快照，可能滞后；最新数据以工作区数据包为准。"
