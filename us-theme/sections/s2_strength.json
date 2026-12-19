@@ -1,5 +1,5 @@
 {
-  "asof": "20261217",
+  "asof": "20261218",
   "n_triggers": 1617,
   "note": "只报告、不推荐；分组按触发时点特征，超额直接复用 outcomes.csv，绝不重算。",
   "features": {
@@ -8,27 +8,27 @@
       "windows": {
         "excess2": {
           "baseline": {
-            "n": 1603,
-            "mean_excess_pct": 0.26,
-            "win_rate_pct": 49.66
+            "n": 1605,
+            "mean_excess_pct": 0.27,
+            "win_rate_pct": 49.72
           },
           "split_edges": [
-            4.46,
+            4.45,
             7.6
           ],
           "groups": [
             {
               "group": "low_tertile",
-              "n": 535,
-              "mean_excess_pct": 0.29,
-              "win_rate_pct": 50.65,
+              "n": 536,
+              "mean_excess_pct": 0.3,
+              "win_rate_pct": 50.93,
               "note": null
             },
             {
               "group": "mid_tertile",
-              "n": 534,
-              "mean_excess_pct": 0.39,
-              "win_rate_pct": 52.25,
+              "n": 535,
+              "mean_excess_pct": 0.38,
+              "win_rate_pct": 52.15,
               "note": null
             },
             {
@@ -222,9 +222,9 @@
       "windows": {
         "excess2": {
           "baseline": {
-            "n": 1595,
+            "n": 1597,
             "mean_excess_pct": 0.26,
-            "win_rate_pct": 49.59
+            "win_rate_pct": 49.66
           },
           "split_edges": [
             1.05,
@@ -233,9 +233,9 @@
           "groups": [
             {
               "group": "low_tertile",
-              "n": 532,
-              "mean_excess_pct": 0.19,
-              "win_rate_pct": 51.5,
+              "n": 534,
+              "mean_excess_pct": 0.21,
+              "win_rate_pct": 51.69,
               "note": null
             },
             {

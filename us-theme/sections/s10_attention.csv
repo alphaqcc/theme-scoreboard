@@ -1,6 +1,6 @@
 rank,ticker,company,mentions_24h,mentions_change_pct,sentiment,price,price_change_pct,ai_score,sa_quant_rating,sa_quant_source
-1,AAPL,Apple,6,200.0,N/A,328.73,0.7,63,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-2,NVDA,NVIDIA,4,33.3,N/A,137.77,11.8,68,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-3,SKYH,Sky Harbour Group,3,,N/A,10.29,1.0,58,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-4,SPCX,SpaceX,3,,N/A,152.41,3.5,66,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-5,COMP,Compass,2,,N/A,10.27,0.1,51,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+1,ANT,Anthropic,21,950.0,Bearish,155.07,12.8,72,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+2,ONDS,Ondas,9,,Bullish,4.68,10.9,37,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+3,PTON,Peloton,3,,N/A,5.81,3.8,46,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+4,SOFI,SoFi,3,,N/A,13.13,4.1,56,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+5,NVDA,NVIDIA,2,50.0,N/A,141.22,2.5,68,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
