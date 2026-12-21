@@ -1,6 +1,6 @@
 rank,ticker,company,mentions_24h,mentions_change_pct,sentiment,price,price_change_pct,ai_score,sa_quant_rating,sa_quant_source
-1,ANT,Anthropic,16,23.8,Bearish,155.07,12.8,72,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-2,SOFI,SoFi,8,166.7,N/A,13.13,4.1,56,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-3,CRWD,CrowdStrike,2,,N/A,255.14,5.8,67,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-4,TSLA,Tesla,1,0.0,N/A,393.33,4.6,53,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
-5,NVDA,NVIDIA,1,50.0,N/A,141.22,2.5,74,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+1,ANT,Anthropic,360,48.8,Neutral,155.07,12.8,72,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+2,NVDA,NVIDIA,239,350.9,Bullish,141.22,2.5,71,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+3,GOOG,Google,117,265.6,Bullish,278.61,1.2,56,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+4,MU,Micron Technology,70,600.0,Bullish,806.37,6.2,76,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
+5,GOOGL,Google,34,580.0,Neutral,282.49,0.9,46,,未查到（抓取失败：HTTPError；SA Quant 正文付费、评分不在文字层）
