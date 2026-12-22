@@ -10,7 +10,7 @@
   "n_triggered_today": 0,
   "n_ge5_today": 0,
   "n_cons_concepts": 265,
-  "stock_cache_hit": false,
+  "stock_cache_hit": true,
   "s2_n_sample": 564,
   "s2_coverage": {
     "ret2d": 563,
@@ -56,5 +56,5 @@
     "section9_rows": 23,
     "section10_rows": 23
   },
-  "generated_at": "2026-12-22 21:51 CST"
+  "generated_at": "2026-12-22 21:52 CST"
 }
