@@ -1,14 +1,14 @@
 {
   "sections_version": 2,
-  "panel_asof": "2026-12-21",
+  "panel_asof": "2026-12-22",
   "stock_asof": "2026-12-18",
-  "stock_lag_sessions": 1,
+  "stock_lag_sessions": 2,
   "hit_max": "2026-12-18",
-  "hs300_end": "2026-12-21",
+  "hs300_end": "2026-12-22",
   "n_concepts": 385,
-  "n_panel_day": 383,
-  "n_triggered_today": 23,
-  "n_ge5_today": 23,
+  "n_panel_day": 385,
+  "n_triggered_today": 0,
+  "n_ge5_today": 0,
   "n_cons_concepts": 265,
   "stock_cache_hit": false,
   "s2_n_sample": 564,
@@ -19,9 +19,9 @@
     "limit_up_ratio": 376,
     "main_net_inflow": 23
   },
-  "s8_days": 8,
+  "s8_days": 9,
   "s8_first": "2026-12-04",
-  "s8_latest": "2026-12-21",
+  "s8_latest": "2026-12-22",
   "s8_skipped": [
     "2026-12-03",
     "2026-12-07",
@@ -56,5 +56,5 @@
     "section9_rows": 23,
     "section10_rows": 23
   },
-  "generated_at": "2026-12-21 21:50 CST"
+  "generated_at": "2026-12-22 21:51 CST"
 }
