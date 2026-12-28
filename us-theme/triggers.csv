@@ -1616,3 +1616,4 @@ trigger_date,theme_code,theme_name,group,ret_1d,rank_all,is_broad_day,quiet_days
 20261217,QTUM,Defiance Quantum ETF,量子计算,5.35,10,0,27,482000.0,,0,,2026-12-18T21:45:58+08:00,0
 20261217,URA,Global X Uranium ETF,能源转型,5.03,11,0,14,3978600.0,,0,,2026-12-18T21:45:58+08:00,0
 20261217,XLK,Technology Select Sector SPDR,基准对照,5.71,7,0,17,15244600.0,,0,,2026-12-18T21:45:58+08:00,0
+20261222,BSKT-RARE,Junk rare-earth basket (equal-weight),垃圾动量,7.68,1,0,20,56944600.0,MP,0,,2026-12-27T22:42:13+08:00,2

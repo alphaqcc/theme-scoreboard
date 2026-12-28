@@ -1,2 +1,9 @@
 trigger_date,theme_code,theme_name,excess2,excess3,excess5,win2,win3,win5
-20261209,BSKT-CRYPTO,Junk crypto basket (equal-weight),-10.75,-13.52,-11.5,False,False,False
+20261217,ARKK,ARK Innovation ETF,1.56,-0.26,0.4,True,False,True
+20261217,BLOK,Amplify Blockchain ETF,-1.09,-1.7,0.73,False,False,True
+20261217,BSKT-PQC-HW,PQC Hardware Basket (equal-weight),0.51,-2.14,-4.76,True,False,False
+20261217,BSKT-QUANTUM,Junk quantum basket (equal-weight),9.11,-0.58,-5.87,True,False,False
+20261217,BSKT-SPACE,Junk space basket (equal-weight),13.97,5.52,1.83,True,True,True
+20261217,QTUM,Defiance Quantum ETF,-0.7,-3.6,-4.5,False,False,False
+20261217,URA,Global X Uranium ETF,-1.25,-1.45,-0.51,False,False,False
+20261217,XLK,Technology Select Sector SPDR,0.22,-1.55,-1.16,True,False,False

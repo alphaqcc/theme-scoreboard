@@ -1,98 +1,106 @@
 {
-  "asof": "20261218",
-  "n_pending": 10,
+  "asof": "20261224",
+  "n_pending": 1,
   "pending": [
     {
-      "trigger_date": "20261216",
-      "theme_code": "ARKG",
-      "theme_name": "ARK Genomic Revolution ETF",
+      "trigger_date": "20261222",
+      "theme_code": "BSKT-RARE",
+      "theme_name": "Junk rare-earth basket (equal-weight)",
       "elapsed_trading_days": 2,
-      "expiry_2d": "20261218",
+      "expiry_2d": "20261224",
       "expiry_3d": null,
       "expiry_5d": null
-    },
-    {
-      "trigger_date": "20261216",
-      "theme_code": "SMH",
-      "theme_name": "VanEck Semiconductor ETF",
-      "elapsed_trading_days": 2,
-      "expiry_2d": "20261218",
-      "expiry_3d": null,
-      "expiry_5d": null
-    },
+    }
+  ],
+  "just_completed_5d": [
     {
       "trigger_date": "20261217",
       "theme_code": "ARKK",
       "theme_name": "ARK Innovation ETF",
-      "elapsed_trading_days": 1,
-      "expiry_2d": null,
-      "expiry_3d": null,
-      "expiry_5d": null
+      "excess2": 1.56,
+      "excess3": -0.26,
+      "excess5": 0.4,
+      "win2": true,
+      "win3": false,
+      "win5": true
     },
     {
       "trigger_date": "20261217",
       "theme_code": "BLOK",
       "theme_name": "Amplify Blockchain ETF",
-      "elapsed_trading_days": 1,
-      "expiry_2d": null,
-      "expiry_3d": null,
-      "expiry_5d": null
+      "excess2": -1.09,
+      "excess3": -1.7,
+      "excess5": 0.73,
+      "win2": false,
+      "win3": false,
+      "win5": true
     },
     {
       "trigger_date": "20261217",
       "theme_code": "BSKT-PQC-HW",
       "theme_name": "PQC Hardware Basket (equal-weight)",
-      "elapsed_trading_days": 1,
-      "expiry_2d": null,
-      "expiry_3d": null,
-      "expiry_5d": null
+      "excess2": 0.51,
+      "excess3": -2.14,
+      "excess5": -4.76,
+      "win2": true,
+      "win3": false,
+      "win5": false
     },
     {
       "trigger_date": "20261217",
       "theme_code": "BSKT-QUANTUM",
       "theme_name": "Junk quantum basket (equal-weight)",
-      "elapsed_trading_days": 1,
-      "expiry_2d": null,
-      "expiry_3d": null,
-      "expiry_5d": null
+      "excess2": 9.11,
+      "excess3": -0.58,
+      "excess5": -5.87,
+      "win2": true,
+      "win3": false,
+      "win5": false
     },
     {
       "trigger_date": "20261217",
       "theme_code": "BSKT-SPACE",
       "theme_name": "Junk space basket (equal-weight)",
-      "elapsed_trading_days": 1,
-      "expiry_2d": null,
-      "expiry_3d": null,
-      "expiry_5d": null
+      "excess2": 13.97,
+      "excess3": 5.52,
+      "excess5": 1.83,
+      "win2": true,
+      "win3": true,
+      "win5": true
     },
     {
       "trigger_date": "20261217",
       "theme_code": "QTUM",
       "theme_name": "Defiance Quantum ETF",
-      "elapsed_trading_days": 1,
-      "expiry_2d": null,
-      "expiry_3d": null,
-      "expiry_5d": null
+      "excess2": -0.7,
+      "excess3": -3.6,
+      "excess5": -4.5,
+      "win2": false,
+      "win3": false,
+      "win5": false
     },
     {
       "trigger_date": "20261217",
       "theme_code": "URA",
       "theme_name": "Global X Uranium ETF",
-      "elapsed_trading_days": 1,
-      "expiry_2d": null,
-      "expiry_3d": null,
-      "expiry_5d": null
+      "excess2": -1.25,
+      "excess3": -1.45,
+      "excess5": -0.51,
+      "win2": false,
+      "win3": false,
+      "win5": false
     },
     {
       "trigger_date": "20261217",
       "theme_code": "XLK",
       "theme_name": "Technology Select Sector SPDR",
-      "elapsed_trading_days": 1,
-      "expiry_2d": null,
-      "expiry_3d": null,
-      "expiry_5d": null
+      "excess2": 0.22,
+      "excess3": -1.55,
+      "excess5": -1.16,
+      "win2": true,
+      "win3": false,
+      "win5": false
     }
   ],
-  "just_completed_5d": [],
   "note": "elapsed_trading_days 按面板交易日历计；expiry_* 为触发日后第 2/3/5 个面板交易日；胜负以 excess>0 计。"
 }
