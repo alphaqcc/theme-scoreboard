@@ -1,2 +1,2 @@
 trigger_date,theme_code,theme_name,elapsed_trading_days,expiry_2d,expiry_3d,expiry_5d
-20261222,BSKT-RARE,Junk rare-earth basket (equal-weight),2,20261224,,
+20261222,BSKT-RARE,Junk rare-earth basket (equal-weight),3,20261224,20261228,
