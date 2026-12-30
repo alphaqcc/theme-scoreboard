@@ -1,12 +1,12 @@
 {
-  "asof": "20261228",
+  "asof": "20261229",
   "n_pending": 1,
   "pending": [
     {
       "trigger_date": "20261222",
       "theme_code": "BSKT-RARE",
       "theme_name": "Junk rare-earth basket (equal-weight)",
-      "elapsed_trading_days": 3,
+      "elapsed_trading_days": 4,
       "expiry_2d": "20261224",
       "expiry_3d": "20261228",
       "expiry_5d": null

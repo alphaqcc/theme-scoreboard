@@ -1,46 +1,58 @@
 {
-  "theme_code": "BSKT-RARE",
-  "theme_name": "Junk rare-earth basket (equal-weight)",
-  "ret_1d_pct": 4.3587,
-  "asof": "2026-12-28",
+  "theme_code": "BSKT-QUANTUM",
+  "theme_name": "Junk quantum basket (equal-weight)",
+  "ret_1d_pct": 4.0106,
+  "asof": "2026-12-29",
   "holdings_source": "basket members (theme_library.csv / baskets.csv); equal-weight basket",
-  "holdings_asof": "2026-12-28",
+  "holdings_asof": "2026-12-29",
   "holdings": [
     {
-      "ticker": "LYSCF",
-      "price_source": "yahoo",
-      "last_price_date": "2026-12-28",
-      "ret_1d_pct": 6.0229,
-      "ann_vol_pct": 59.3189,
-      "beta_vs_spy": 1.3597,
-      "dist_52w_low_pct": 45.1571,
-      "boll_position": 1.0598,
-      "td_count": 0,
-      "weight_pct": 33.3333
-    },
-    {
-      "ticker": "MP",
+      "ticker": "QBTS",
       "price_source": "dataset",
       "last_price_date": "2026-12-24",
-      "ret_1d_pct": 3.6926,
-      "ann_vol_pct": 69.3241,
-      "beta_vs_spy": 1.9841,
-      "dist_52w_low_pct": 27.7983,
-      "boll_position": 0.8668,
-      "td_count": 0,
-      "weight_pct": 33.3333
+      "ret_1d_pct": 2.3982,
+      "ann_vol_pct": 102.6809,
+      "beta_vs_spy": 3.6317,
+      "dist_52w_low_pct": 40.7976,
+      "boll_position": 0.473,
+      "td_count": 2,
+      "weight_pct": 25.0
     },
     {
-      "ticker": "UUUU",
+      "ticker": "RGTI",
       "price_source": "dataset",
       "last_price_date": "2026-12-24",
-      "ret_1d_pct": 3.0534,
-      "ann_vol_pct": 83.7796,
-      "beta_vs_spy": 2.7805,
-      "dist_52w_low_pct": 36.0887,
-      "boll_position": 0.989,
-      "td_count": 0,
-      "weight_pct": 33.3333
+      "ret_1d_pct": 1.1257,
+      "ann_vol_pct": 99.198,
+      "beta_vs_spy": 3.4878,
+      "dist_52w_low_pct": 50.5587,
+      "boll_position": 0.4996,
+      "td_count": 2,
+      "weight_pct": 25.0
+    },
+    {
+      "ticker": "QUBT",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-24",
+      "ret_1d_pct": 0.6358,
+      "ann_vol_pct": 87.372,
+      "beta_vs_spy": 3.1792,
+      "dist_52w_low_pct": 26.7735,
+      "boll_position": 0.5062,
+      "td_count": 2,
+      "weight_pct": 25.0
+    },
+    {
+      "ticker": "IONQ",
+      "price_source": "dataset",
+      "last_price_date": "2026-12-24",
+      "ret_1d_pct": -0.6088,
+      "ann_vol_pct": 96.6777,
+      "beta_vs_spy": 3.2327,
+      "dist_52w_low_pct": 49.7104,
+      "boll_position": 0.5182,
+      "td_count": 2,
+      "weight_pct": 25.0
     }
   ]
 }
