@@ -1,2 +1,2 @@
 date,limit_up_total,limit_up_source_note,lianban_total,max_board,max_board_stock,n_2board,n_3board,n_4board_plus,distribution_check,seal_rate_pct,bomb_rate_pct,source,raw_excerpt
-2026-12-23,32,复盘汇总（同花顺/东财涨停池口径）,5,5,粤宏远A,4,0,1,分布合计与来源总数一致,64.00,36.00,news/A股/2026-12-23.md,frontmatter lianban block
+2026-12-31,76,复盘汇总（同花顺/东财涨停池口径，2026-12-31收盘；炸板18只；另一口径涨停80只、跌停28只，两口径并列不合并）,7,3,中新赛克、吉大正元、天普股份,4,3,0,分布合计与来源总数一致,80.85,19.15,news/A股/2026-12-31.md,frontmatter lianban block
