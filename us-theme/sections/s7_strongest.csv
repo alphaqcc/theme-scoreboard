@@ -1,5 +1,1 @@
-ticker,ret_1d_pct,ann_vol_pct,beta_vs_spy,dist_52w_low_pct,boll_position,td_count,weight_pct,price_source,last_price_date
-QBTS,2.3982,102.6809,3.6317,40.7976,0.473,2,25.0,dataset,2026-12-24
-RGTI,1.1257,99.198,3.4878,50.5587,0.4996,2,25.0,dataset,2026-12-24
-QUBT,0.6358,87.372,3.1792,26.7735,0.5062,2,25.0,dataset,2026-12-24
-IONQ,-0.6088,96.6777,3.2327,49.7104,0.5182,2,25.0,dataset,2026-12-24
+

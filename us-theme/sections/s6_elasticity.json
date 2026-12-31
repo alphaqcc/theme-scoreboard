@@ -1,7 +1,7 @@
 {
-  "asof": "20261229",
+  "asof": "20261230",
   "n_scored_total": 1618,
-  "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 1 行）：20261222 BSKT-RARE。",
+  "note": "直接汇总 outcomes.csv，绝不重算口径；beta_vs_spy 引用 s5 full 窗口值（同一数字）。n_scored 为该题材在 outcomes.csv 中的行数；各窗口均值/胜率按该窗口非空值计算。尚待评分（excess5 缺失 0 行）：无。",
   "rows": [
     {
       "theme_code": "BSKT-QUANTUM",
@@ -63,15 +63,15 @@
       "theme_code": "BSKT-RARE",
       "theme_name": "Junk rare-earth basket (equal-weight)",
       "n_scored": 175,
-      "mean_fwd5_pct": 1.56,
+      "mean_fwd5_pct": 1.58,
       "mean_excess2_pct": 0.7,
       "mean_excess3_pct": 1.38,
-      "mean_excess5_pct": 1.35,
+      "mean_excess5_pct": 1.37,
       "win_excess2_pct": 58.86,
       "win_excess3_pct": 51.43,
-      "win_excess5_pct": 51.15,
+      "win_excess5_pct": 51.43,
       "beta_vs_spy": 1.42,
-      "n_excess5_scored": 174
+      "n_excess5_scored": 175
     },
     {
       "theme_code": "GDX",

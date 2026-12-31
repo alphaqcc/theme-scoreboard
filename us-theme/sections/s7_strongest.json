@@ -1,58 +1,19 @@
 {
-  "theme_code": "BSKT-QUANTUM",
-  "theme_name": "Junk quantum basket (equal-weight)",
-  "ret_1d_pct": 4.0106,
-  "asof": "2026-12-29",
-  "holdings_source": "basket members (theme_library.csv / baskets.csv); equal-weight basket",
-  "holdings_asof": "2026-12-29",
-  "holdings": [
-    {
-      "ticker": "QBTS",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-24",
-      "ret_1d_pct": 2.3982,
-      "ann_vol_pct": 102.6809,
-      "beta_vs_spy": 3.6317,
-      "dist_52w_low_pct": 40.7976,
-      "boll_position": 0.473,
-      "td_count": 2,
-      "weight_pct": 25.0
-    },
-    {
-      "ticker": "RGTI",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-24",
-      "ret_1d_pct": 1.1257,
-      "ann_vol_pct": 99.198,
-      "beta_vs_spy": 3.4878,
-      "dist_52w_low_pct": 50.5587,
-      "boll_position": 0.4996,
-      "td_count": 2,
-      "weight_pct": 25.0
-    },
-    {
-      "ticker": "QUBT",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-24",
-      "ret_1d_pct": 0.6358,
-      "ann_vol_pct": 87.372,
-      "beta_vs_spy": 3.1792,
-      "dist_52w_low_pct": 26.7735,
-      "boll_position": 0.5062,
-      "td_count": 2,
-      "weight_pct": 25.0
-    },
-    {
-      "ticker": "IONQ",
-      "price_source": "dataset",
-      "last_price_date": "2026-12-24",
-      "ret_1d_pct": -0.6088,
-      "ann_vol_pct": 96.6777,
-      "beta_vs_spy": 3.2327,
-      "dist_52w_low_pct": 49.7104,
-      "boll_position": 0.5182,
-      "td_count": 2,
-      "weight_pct": 25.0
-    }
-  ]
+  "theme_code": "HACK",
+  "theme_name": "ETFMG Prime Cyber Security ETF",
+  "ret_1d_pct": 3.6992,
+  "asof": "2026-12-30",
+  "holdings_source": "no data",
+  "holdings_asof": null,
+  "holdings": [],
+  "etf_self": {
+    "ticker": "HACK",
+    "price_source": "theme_panel (Yahoo adjClose)",
+    "ret_1d_pct": 3.6992,
+    "ann_vol_pct": null,
+    "beta_vs_spy": null,
+    "dist_52w_low_pct": 129.212,
+    "boll_position": 1.0141,
+    "td_count": 0
+  }
 }
