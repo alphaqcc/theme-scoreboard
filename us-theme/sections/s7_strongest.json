@@ -1,19 +1,19 @@
 {
-  "theme_code": "HACK",
-  "theme_name": "ETFMG Prime Cyber Security ETF",
-  "ret_1d_pct": 3.6992,
-  "asof": "2026-12-30",
+  "theme_code": "REMX",
+  "theme_name": "VanEck Rare Earth/Strategic Metals ETF",
+  "ret_1d_pct": 2.4132,
+  "asof": "2026-12-31",
   "holdings_source": "no data",
   "holdings_asof": null,
   "holdings": [],
   "etf_self": {
-    "ticker": "HACK",
+    "ticker": "REMX",
     "price_source": "theme_panel (Yahoo adjClose)",
-    "ret_1d_pct": 3.6992,
+    "ret_1d_pct": 2.4132,
     "ann_vol_pct": null,
     "beta_vs_spy": null,
-    "dist_52w_low_pct": 129.212,
-    "boll_position": 1.0141,
+    "dist_52w_low_pct": 17.6198,
+    "boll_position": 0.887,
     "td_count": 0
   }
 }

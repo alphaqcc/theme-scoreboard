@@ -1,19 +1,7 @@
 {
-  "asof": "20261230",
+  "asof": "20261231",
   "n_pending": 0,
   "pending": [],
-  "just_completed_5d": [
-    {
-      "trigger_date": "20261222",
-      "theme_code": "BSKT-RARE",
-      "theme_name": "Junk rare-earth basket (equal-weight)",
-      "excess2": 2.61,
-      "excess3": 7.34,
-      "excess5": 5.8,
-      "win2": true,
-      "win3": true,
-      "win5": true
-    }
-  ],
+  "just_completed_5d": [],
   "note": "elapsed_trading_days 按面板交易日历计；expiry_* 为触发日后第 2/3/5 个面板交易日；胜负以 excess>0 计。"
 }
