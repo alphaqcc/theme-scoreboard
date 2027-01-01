@@ -1,5 +1,5 @@
 {
-  "generated_at_cst": "2026-12-31 21:47:59 CST",
+  "generated_at_cst": "2027-01-01 21:44:08 CST",
   "data_asof": "20261231",
   "panel_asof": "20261231",
   "last_trigger_date": "20261231",
@@ -47,11 +47,11 @@
     "win_rate_excess5_pct": 37.5
   },
   "latest_monthly": {
-    "month": "2026-11",
-    "n_triggers": 418,
-    "n_scored": 418,
-    "mean_excess5_pct": 1.04,
-    "win_rate_excess5_pct": 62.7
+    "month": "2026-12",
+    "n_triggers": 27,
+    "n_scored": 24,
+    "mean_excess5_pct": -0.31,
+    "win_rate_excess5_pct": 37.5
   },
   "broad_days_recent5": [
     "20261127",
